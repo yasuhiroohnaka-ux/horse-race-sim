@@ -24,7 +24,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 10,
         "horses": [
           {
             "id": "1",
@@ -369,7 +369,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 16,
         "horses": [
           {
             "id": "1",
@@ -906,7 +906,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 17,
         "horses": [
           {
             "id": "1",
@@ -1596,7 +1596,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 14,
         "horses": [
           {
             "id": "1",
@@ -2069,7 +2069,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 21,
         "horses": [
           {
             "id": "1",
@@ -2766,7 +2766,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 20,
         "horses": [
           {
             "id": "1",
@@ -3552,7 +3552,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 8,
         "horses": [
           {
             "id": "1",
@@ -3833,7 +3833,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 26,
         "horses": [
           {
             "id": "1",
@@ -4690,7 +4690,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 15,
         "horses": [
           {
             "id": "1",
@@ -5316,7 +5316,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 38,
         "horses": [
           {
             "id": "1",
@@ -6557,7 +6557,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 15,
         "horses": [
           {
             "id": "1",
@@ -7062,7 +7062,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 19,
         "horses": [
           {
             "id": "1",
@@ -7695,7 +7695,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 35,
         "horses": [
           {
             "id": "1",
@@ -8840,7 +8840,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 8,
         "horses": [
           {
             "id": "1",
@@ -9121,7 +9121,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 15,
         "horses": [
           {
             "id": "1",
@@ -9626,7 +9626,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 21,
         "horses": [
           {
             "id": "1",
@@ -10444,7 +10444,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 9,
         "horses": [
           {
             "id": "1",
@@ -10757,7 +10757,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 12,
         "horses": [
           {
             "id": "1",
@@ -11166,7 +11166,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 19,
         "horses": [
           {
             "id": "1",
