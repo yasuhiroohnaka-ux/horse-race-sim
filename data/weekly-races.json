@@ -24,7 +24,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 9,
         "horses": [
           {
             "id": "1",
@@ -337,7 +337,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 11,
         "horses": [
           {
             "id": "1",
@@ -714,7 +714,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 15,
         "horses": [
           {
             "id": "1",
@@ -1219,7 +1219,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": 13,
+        "expectedFieldSize": 16,
         "horses": [
           {
             "id": "1",
@@ -2206,7 +2206,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "nakayama-dirt-1800-202606050210",
@@ -2743,7 +2744,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "nakayama-turf-1200-202606050211",
@@ -2766,7 +2768,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 16,
         "horses": [
           {
             "id": "1",
@@ -3303,7 +3305,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": 14,
+        "expectedFieldSize": 15,
         "horses": [
           {
             "id": "1",
@@ -3808,7 +3810,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 8,
         "horses": [
           {
             "id": "1",
@@ -4089,7 +4091,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 16,
         "horses": [
           {
             "id": "1",
@@ -5012,7 +5014,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "chukyo-turf-1400-202607040112",
@@ -5035,7 +5038,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": 8,
+        "expectedFieldSize": 18,
         "horses": [
           {
             "id": "1",
@@ -5636,7 +5639,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 18,
         "horses": [
           {
             "id": "1",
@@ -6237,7 +6240,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 12,
         "horses": [
           {
             "id": "1",
@@ -7183,7 +7186,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 16,
         "horses": [
           {
             "id": "1",
@@ -7978,7 +7981,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "hanshin-dirt-1200-202609050110",
@@ -8483,7 +8487,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "hanshin-turf-1800-202609050111",
@@ -8506,7 +8511,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 18,
         "horses": [
           {
             "id": "1",
@@ -9107,7 +9112,7 @@
         "hasRace": true,
         "raceDate": "2026-12-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": 16,
+        "expectedFieldSize": 14,
         "horses": [
           {
             "id": "1",
@@ -9580,7 +9585,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 8,
         "horses": [
           {
             "id": "1",
@@ -10183,7 +10188,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "hanshin-dirt-1200-202609050211",
@@ -10720,7 +10726,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "hanshin-turf-1400-202609050212",
@@ -10743,7 +10750,7 @@
         "hasRace": true,
         "raceDate": "2026-12-06",
         "oddsSource": "forecast",
-        "expectedFieldSize": 13,
+        "expectedFieldSize": 18,
         "horses": [
           {
             "id": "1",
