@@ -5,6 +5,7 @@ on:
     branches: [main]
   push:
     branches: [main]
+  workflow_dispatch:
   workflow_call:
     inputs:
       revision:
@@ -19,7 +20,7 @@ permissions:
 
 jobs:
   build:
-    if: github.event_name == 'pull_request' || vars.CLOUDFLARE_SITE_DEPLOY_ENABLED == 'true'
+    if: github.event_name == 'pull_request' || (github.ref == 'refs/heads/main' && vars.CLOUDFLARE_SITE_DEPLOY_ENABLED == 'true')
     runs-on: ubuntu-latest
     concurrency:
       group: ${{ github.event_name == 'pull_request' && format('keiba-cloudflare-pr-{0}', github.event.pull_request.number) || 'keiba-cloudflare-production' }}
