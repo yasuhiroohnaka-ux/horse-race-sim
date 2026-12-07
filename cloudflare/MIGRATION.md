@@ -18,7 +18,7 @@
 
 1. `npx wrangler whoami` が対象アカウントを表示することを確認する。アカウント、Workers/R2 契約と費用、実際の `workers.dev` サブドメイン、既存リソースを確定してから配置する。Site Worker 名は `horse-race-sim`、dispatcher は `horse-race-sim-dispatcher`。R2 bucket が存在しなければ、承認されたアカウントで `npx wrangler r2 bucket create horse-race-sim-data` を実行する。
 2. `npm ci && npm run build:vinext && npm run deploy:vinext` でサイトを配置する。`*.workers.dev` の4画面と主要 API を実際に確認する。
-3. Cloudflare Workers Builds で GitHub の `main` をサイト Worker に接続する。Root directory はリポジトリ直下、Build command は `npm run build:vinext`、Deploy command は `npm run deploy:vinext`。`data/` の定期コミットでも再配置されることを確認する。
+3. GitHub Actions の Cloudflare Site ワークフローで PR のビルドと dry run を確認する。自動公開には、Cloudflare で `horse-race-sim` だけを編集できるデプロイトークンを作り、GitHub Actions secret `CLOUDFLARE_API_TOKEN` に設定する。それから Actions variable `CLOUDFLARE_SITE_DEPLOY_ENABLED=true` を設定する。`main` への通常 push と、既存ワークフローによるデータの push 成功後に再配置されることを確認する。
 4. Vercel CLI にログインして接続済み Blob store とオブジェクトを一覧する。コードが使う private Blob は `horse-race-sim/running-style-overrides.json`。実在する場合は `vercel blob get ... --access private --output <backup>` でローカル退避し、R2 の `data/running-style-overrides.json` にアップロードする。R2 から再ダウンロードし、退避ファイルとの SHA-256 一致を確認する。追加の Blob があれば用途を調べ、個別に退避する。秘密の内容とトークンは Git に含めない。
    手動保存の取り込み用には、`horse-race-sim-data` に限定した R2 **Object Read only** の S3 資格情報を使う。権限の作成と GitHub への秘密情報の登録は事前に確認する。以下を設定し、手動保存 → workflow 取り込み → 後日の review 評価を確認してから URL を切り替える。
    - GitHub Actions variables: `CLOUDFLARE_R2_ENDPOINT`（`https://<account-id>.r2.cloudflarestorage.com`、jurisdiction がある場合は対応する endpoint）、`CLOUDFLARE_R2_BUCKET=horse-race-sim-data`、`CLOUDFLARE_SNAPSHOT_SYNC_ENABLED=true`。

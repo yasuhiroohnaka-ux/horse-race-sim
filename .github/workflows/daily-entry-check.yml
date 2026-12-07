@@ -17,6 +17,8 @@ concurrency:
 jobs:
   daily-check:
     runs-on: ubuntu-latest
+    outputs:
+      pushed_revision: ${{ steps.push-data.outputs.revision }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -43,6 +45,7 @@ jobs:
         run: node scripts/sync-race-schedule.mjs
 
       - name: Commit and push if changed
+        id: push-data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -54,6 +57,7 @@ jobs:
           git commit -m "chore: daily 7am entry/training sync"
           for attempt in 1 2 3; do
             if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
@@ -79,3 +83,14 @@ jobs:
             lib/generatedNetkeibaData.ts
             lib/generatedRaceSchedule.ts
             lib/generatedDrawOverrides.ts
+
+  publish-site:
+    needs: daily-check
+    if: github.ref == 'refs/heads/main' && vars.CLOUDFLARE_SITE_DEPLOY_ENABLED == 'true' && needs.daily-check.outputs.pushed_revision != ''
+    uses: ./.github/workflows/cloudflare-site.yml
+    permissions:
+      contents: read
+    with:
+      revision: ${{ needs.daily-check.outputs.pushed_revision }}
+    secrets:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

@@ -38,6 +38,8 @@ concurrency:
 jobs:
   routine:
     runs-on: ubuntu-latest
+    outputs:
+      pushed_revision: ${{ steps.push-data.outputs.revision }}
     env:
       X_POST_WEBHOOK_URL: ${{ secrets.X_POST_WEBHOOK_URL }}
     steps:
@@ -118,6 +120,7 @@ jobs:
         run: npm run review:pipeline -- --include-archives
 
       - name: Commit and push changes
+        id: push-data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -129,6 +132,7 @@ jobs:
           git commit -m "chore: routine keiba update"
           for attempt in 1 2 3; do
             if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
@@ -163,3 +167,14 @@ jobs:
             lib/generatedRaceSchedule.ts
             lib/generatedRaceVolatility.ts
             lib/generatedDrawOverrides.ts
+
+  publish-site:
+    needs: routine
+    if: github.ref == 'refs/heads/main' && vars.CLOUDFLARE_SITE_DEPLOY_ENABLED == 'true' && needs.routine.outputs.pushed_revision != ''
+    uses: ./.github/workflows/cloudflare-site.yml
+    permissions:
+      contents: read
+    with:
+      revision: ${{ needs.routine.outputs.pushed_revision }}
+    secrets:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
