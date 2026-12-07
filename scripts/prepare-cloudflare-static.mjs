@@ -1,13 +1,14 @@
 import fs from "node:fs/promises";
+import os from "node:os";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import { spawn } from 'node:child_process';
 import { build } from 'esbuild';
-import { unstable_dev } from "wrangler";
+import { getPlatformProxy, unstable_dev } from "wrangler";
 import { createCanonicalRscRequestUrl, createCanonicalRscRequestHeaders } from "vinext/internal/server/app-rsc-cache-busting";
 
 // Run after the regular vinext build. The short-lived local Worker uses local,
-// in-memory R2 only. It never reads credentials or contacts production storage.
+// temporary R2 storage only. Build inputs stay outside the Worker assets.
 const root = process.cwd();
 const server = path.join(root, "dist/server");
 const configPath = path.join(server, "wrangler.json");
@@ -20,12 +21,25 @@ const routes = {
   calibration: "/api/calibration-report", summary: "/api/performance/summary",
 };
 const manifest = {};
-const worker = await unstable_dev(path.join(server, "index.js"), {
-  config: configPath, local: true, persist: false, port: 0, inspectorPort: 0,
-  logLevel: "error", experimental: { disableExperimentalWarning: true,
-    disableDevRegistry: true, watch: false, enableContainers: false },
-});
+const localState = await fs.mkdtemp(path.join(os.tmpdir(), "horse-race-sim-build-"));
+let worker;
 try {
+  const { env, dispose } = await getPlatformProxy({
+    configPath, persist: { path: path.join(localState, "v3") }, remoteBindings: false, envFiles: [],
+  });
+  try {
+    for (const file of ["data/review-records.json", "data/prediction-snapshots.jsonl"]) {
+      await env.APP_DATA.put(file, await fs.readFile(path.join(root, file)));
+    }
+  } finally {
+    await dispose();
+  }
+
+  worker = await unstable_dev(path.join(server, "index.js"), {
+    config: configPath, local: true, persistTo: localState, port: 0, inspectorPort: 0,
+    logLevel: "error", experimental: { disableExperimentalWarning: true,
+      disableDevRegistry: true, watch: false, enableContainers: false },
+  });
   const requests = Object.entries(routes).map(([key, route]) => ({ key, route, rsc: false }));
   requests.push(...Object.entries(routes).filter(([, route]) => !route.startsWith("/api/"))
     .map(([key, route]) => ({ key: `${key}-rsc`, route, rsc: true })));
@@ -50,19 +64,16 @@ try {
     console.log(`${route}${rsc ? ' (RSC)' : ''}: ${body.length} bytes precomputed`);
   }
 } finally {
-  await worker.stop();
+  try {
+    await worker?.stop();
+  } finally {
+    await fs.rm(localState, { recursive: true, force: true });
+  }
 }
 await new Promise((resolve,reject)=>{
   const child=spawn(process.execPath,['node_modules/tsx/dist/cli.mjs','scripts/prepare-cloudflare-data.ts'],{stdio:'inherit',windowsHide:true});
   child.on('error',reject);child.on('exit',code=>code===0?resolve():reject(new Error(`Data preparation failed: ${code}`)));
 });
-// These files are build inputs only. Exclude their generated deployment copies;
-// the canonical data/ files and saved R2 objects are retained unchanged.
-for (const name of ['review-records.json', 'prediction-snapshots.jsonl']) {
-  const target = path.resolve(root, 'dist/client/__data/data', name);
-  if (!target.startsWith(path.resolve(root, 'dist/client') + path.sep)) throw new Error('Unexpected generated asset path');
-  await fs.unlink(target);
-}
 await build({entryPoints:['cloudflare/data-response.mjs'],outfile:path.join(server,'data-response.mjs'),bundle:true,format:'esm',platform:'neutral',packages:'bundle',external:['node:*','cloudflare:*'],target:'es2022',minify:true});
 await fs.copyFile("cloudflare/static-response.mjs", path.join(server, "static-response.mjs"));
 await fs.writeFile(path.join(server, "static-manifest.mjs"), `export default ${JSON.stringify(manifest)};\n`);

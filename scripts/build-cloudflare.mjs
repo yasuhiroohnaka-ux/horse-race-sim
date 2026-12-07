@@ -5,8 +5,6 @@ import { fileURLToPath } from "node:url";
 
 const files = [
   "data/weekly-races.json",
-  "data/review-records.json",
-  "data/prediction-snapshots.jsonl",
   "data/analysis/calibration-report.json",
 ];
 const assetsRoot = path.resolve("public", "__data");

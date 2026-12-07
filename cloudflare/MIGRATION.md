@@ -6,13 +6,13 @@
 
 ## 実装済みの経路
 
-- サイト: `npm run build:vinext` が公開リポジトリで追跡されている7個の表示用データファイルを一時的に静的資産へコピーし、ビルド後に作業コピーを削除する。Cloudflare 実行時は `lib/dataFile.worker.mjs` が資産を読み取る。
+- サイト: `npm run build:vinext` が開催データと校正レポートを一時的に静的資産へコピーする。回顧原本と保存予想の全履歴は、集計・個別予想の生成に使う。画面の事前生成では専用のローカル R2 に読み込む。Cloudflare 実行時は `lib/dataFile.worker.mjs` が資産を読み取る。
 - 保存: `APP_DATA` R2 bucket の `data/running-style-overrides.json` が脚質補正の保存先。診断の保存と、スナップショットの個別追記も R2 を使う。
 - 手動保存の評価: `npm run sync:cloudflare-snapshots` が R2 の `snapshots/<UUID>.json` を `data/prediction-snapshots.jsonl` に取り込む。週次 workflow では予測保存・review 処理の前に実行する。既存 ID の同一データは再追記せず、内容不一致・不正データ・取得失敗では停止する。取り込み完了までローカルファイルを書き換えず、R2 オブジェクトを削除しない。
 - 定時実行: `keiba-dispatcher` Worker が GitHub Actions の `workflow_dispatch` を呼ぶ。GitHub の schedule はバックアップとして残す。
 - 従来の Next.js ビルドは移行期間中も利用できる。Vercel Blob の読み書きは Cloudflare へ切り替えるまで維持する。
 
-`deploy:vinext` は Wrangler で、直前の `build:vinext` が作った Vite 成果物を直接配置する。`vinext-cloudflare deploy` の既定の再ビルドでは、一時配置した公開データ7種が既に片付けられているため資産に含まれなくなる。また adapter beta.10 の ISR 検出は `revalidate = 0` まで検出して永続キャッシュを要求するが、本アプリの該当3 API はすべて `force-dynamic` で ISR を使わない。KVを追加せず、Vite pluginの生成済みconfigをWranglerへ渡す。配置前には必ず `build:vinext` を完了し、`dist/client/__data/` の7ファイルと生成された Wrangler 設定の対象を確認する。
+`deploy:vinext` は Wrangler で、直前の `build:vinext` が作った Vite 成果物を直接配置する。`vinext-cloudflare deploy` の既定の再ビルドでは、一時配置した公開データが既に片付けられているため資産に含まれなくなる。また adapter beta.10 の ISR 検出は `revalidate = 0` まで検出して永続キャッシュを要求するが、本アプリの該当3 API はすべて `force-dynamic` で ISR を使わない。KVを追加せず、Vite pluginの生成済みconfigをWranglerへ渡す。配置前には必ず `build:vinext` を完了し、`dist/client/__data/` の開催データ・校正レポートと生成された Wrangler 設定の対象を確認する。回顧原本と保存予想の全履歴は配布資産に含めない。
 
 ## 配置の順序
 
