@@ -1,7 +1,7 @@
 {
   "currentWeek": {
     "weekOf": "2026-12-14",
-    "updatedAt": "2026-12-14T09:47:28.338Z",
+    "updatedAt": "2026-12-14T15:21:24.960Z",
     "races": [
       {
         "courseId": "nakayama-turf-1600-202606050509",
@@ -857,10 +857,10 @@
             "gateNumber": 1,
             "sex": "F",
             "weight": 53,
-            "favoriteCount": 6,
+            "favoriteCount": 8,
             "xBuzzScore": 0,
-            "predictionCount": 21,
-            "realOdds": 68.5,
+            "predictionCount": 23,
+            "realOdds": 62,
             "oddsSource": "forecast",
             "speed": 69,
             "stamina": 76,
@@ -889,10 +889,10 @@
             "gateNumber": 2,
             "sex": "F",
             "weight": 53,
-            "favoriteCount": 17,
+            "favoriteCount": 18,
             "xBuzzScore": 0,
-            "predictionCount": 47,
-            "realOdds": 22.1,
+            "predictionCount": 46,
+            "realOdds": 23.4,
             "oddsSource": "forecast",
             "speed": 73,
             "stamina": 67,
@@ -921,7 +921,7 @@
             "gateNumber": 3,
             "sex": "F",
             "weight": 56,
-            "favoriteCount": 123,
+            "favoriteCount": 140,
             "xBuzzScore": 0,
             "predictionCount": 89,
             "realOdds": 3.7,
@@ -953,10 +953,10 @@
             "gateNumber": 4,
             "sex": "F",
             "weight": 50,
-            "favoriteCount": 3,
+            "favoriteCount": 2,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 114.1,
+            "realOdds": 155,
             "oddsSource": "forecast",
             "speed": 76,
             "stamina": 67,
@@ -985,10 +985,10 @@
             "gateNumber": 5,
             "sex": "F",
             "weight": 53,
-            "favoriteCount": 5,
+            "favoriteCount": 7,
             "xBuzzScore": 0,
-            "predictionCount": 17,
-            "realOdds": 82,
+            "predictionCount": 20,
+            "realOdds": 71.4,
             "oddsSource": "forecast",
             "speed": 69,
             "stamina": 72,
@@ -1019,8 +1019,8 @@
             "weight": 51,
             "favoriteCount": 4,
             "xBuzzScore": 0,
-            "predictionCount": 13,
-            "realOdds": 95.4,
+            "predictionCount": 12,
+            "realOdds": 105.6,
             "oddsSource": "forecast",
             "speed": 73,
             "stamina": 70,
@@ -1049,10 +1049,10 @@
             "gateNumber": 7,
             "sex": "F",
             "weight": 55,
-            "favoriteCount": 199,
+            "favoriteCount": 223,
             "xBuzzScore": 0,
-            "predictionCount": 99,
-            "realOdds": 2.5,
+            "predictionCount": 98,
+            "realOdds": 2.6,
             "oddsSource": "forecast",
             "speed": 76,
             "stamina": 70,
@@ -1081,10 +1081,10 @@
             "gateNumber": 8,
             "sex": "F",
             "weight": 55,
-            "favoriteCount": 7,
+            "favoriteCount": 8,
             "xBuzzScore": 0,
-            "predictionCount": 30,
-            "realOdds": 45.8,
+            "predictionCount": 29,
+            "realOdds": 47.7,
             "oddsSource": "forecast",
             "speed": 72,
             "stamina": 69,
@@ -1113,10 +1113,10 @@
             "gateNumber": 9,
             "sex": "F",
             "weight": 54,
-            "favoriteCount": 65,
+            "favoriteCount": 77,
             "xBuzzScore": 0,
-            "predictionCount": 76,
-            "realOdds": 6.4,
+            "predictionCount": 77,
+            "realOdds": 6.2,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 72,
@@ -1147,8 +1147,8 @@
             "weight": 53,
             "favoriteCount": 6,
             "xBuzzScore": 0,
-            "predictionCount": 24,
-            "realOdds": 60,
+            "predictionCount": 21,
+            "realOdds": 67,
             "oddsSource": "forecast",
             "speed": 69,
             "stamina": 74,
@@ -1177,10 +1177,10 @@
             "gateNumber": 11,
             "sex": "F",
             "weight": 56.5,
-            "favoriteCount": 27,
+            "favoriteCount": 29,
             "xBuzzScore": 0,
-            "predictionCount": 56,
-            "realOdds": 15,
+            "predictionCount": 55,
+            "realOdds": 15.7,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 72,
@@ -1209,10 +1209,10 @@
             "gateNumber": 12,
             "sex": "F",
             "weight": 53,
-            "favoriteCount": 4,
+            "favoriteCount": 5,
             "xBuzzScore": 0,
-            "predictionCount": 17,
-            "realOdds": 79.7,
+            "predictionCount": 18,
+            "realOdds": 78.1,
             "oddsSource": "forecast",
             "speed": 74,
             "stamina": 69,
@@ -1241,10 +1241,10 @@
             "gateNumber": 13,
             "sex": "F",
             "weight": 53,
-            "favoriteCount": 0,
+            "favoriteCount": 1,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 176.2,
+            "realOdds": 148.1,
             "oddsSource": "forecast",
             "speed": 69,
             "stamina": 74,
@@ -1276,7 +1276,7 @@
             "favoriteCount": 2,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 102.1,
+            "realOdds": 112.7,
             "oddsSource": "forecast",
             "speed": 68,
             "stamina": 76,
@@ -1305,7 +1305,7 @@
             "gateNumber": 15,
             "sex": "F",
             "weight": 54,
-            "favoriteCount": 67,
+            "favoriteCount": 76,
             "xBuzzScore": 0,
             "predictionCount": 75,
             "realOdds": 6.8,
@@ -1337,10 +1337,10 @@
             "gateNumber": 16,
             "sex": "F",
             "weight": 55,
-            "favoriteCount": 11,
+            "favoriteCount": 12,
             "xBuzzScore": 0,
-            "predictionCount": 37,
-            "realOdds": 34,
+            "predictionCount": 36,
+            "realOdds": 36.2,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 76,
@@ -1369,10 +1369,10 @@
             "gateNumber": 17,
             "sex": "F",
             "weight": 55,
-            "favoriteCount": 24,
+            "favoriteCount": 25,
             "xBuzzScore": 0,
-            "predictionCount": 51,
-            "realOdds": 18.6,
+            "predictionCount": 50,
+            "realOdds": 19.9,
             "oddsSource": "forecast",
             "speed": 75,
             "stamina": 68,
@@ -1401,10 +1401,10 @@
             "gateNumber": 18,
             "sex": "F",
             "weight": 54,
-            "favoriteCount": 3,
+            "favoriteCount": 4,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 123.8,
+            "realOdds": 105.6,
             "oddsSource": "forecast",
             "speed": 73,
             "stamina": 72,
@@ -1436,7 +1436,7 @@
             "favoriteCount": 3,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 135.3,
+            "realOdds": 125.6,
             "oddsSource": "forecast",
             "speed": 76,
             "stamina": 69,
@@ -1468,7 +1468,7 @@
             "favoriteCount": 2,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 157.2,
+            "realOdds": 155,
             "oddsSource": "forecast",
             "speed": 67,
             "stamina": 72,
@@ -1497,10 +1497,10 @@
             "gateNumber": 21,
             "sex": "F",
             "weight": 54,
-            "favoriteCount": 4,
+            "favoriteCount": 5,
             "xBuzzScore": 0,
-            "predictionCount": 13,
-            "realOdds": 95.4,
+            "predictionCount": 14,
+            "realOdds": 91,
             "oddsSource": "forecast",
             "speed": 74,
             "stamina": 72,
@@ -1529,10 +1529,10 @@
             "gateNumber": 22,
             "sex": "F",
             "weight": 54,
-            "favoriteCount": 13,
+            "favoriteCount": 17,
             "xBuzzScore": 0,
-            "predictionCount": 38,
-            "realOdds": 32.5,
+            "predictionCount": 41,
+            "realOdds": 29.4,
             "oddsSource": "forecast",
             "speed": 68,
             "stamina": 73,
@@ -1564,7 +1564,7 @@
             "favoriteCount": 3,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 123.8,
+            "realOdds": 135.9,
             "oddsSource": "forecast",
             "speed": 67,
             "stamina": 72,
@@ -1593,10 +1593,10 @@
             "gateNumber": 24,
             "sex": "F",
             "weight": 53,
-            "favoriteCount": 4,
+            "favoriteCount": 6,
             "xBuzzScore": 0,
-            "predictionCount": 12,
-            "realOdds": 102.1,
+            "predictionCount": 17,
+            "realOdds": 80,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 70,
@@ -2950,8 +2950,8 @@
             "weight": 55,
             "favoriteCount": 3,
             "xBuzzScore": 0,
-            "predictionCount": 25,
-            "realOdds": 56.4,
+            "predictionCount": 20,
+            "realOdds": 70.4,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 71,
@@ -2980,10 +2980,10 @@
             "gateNumber": 2,
             "sex": "F",
             "weight": 56,
-            "favoriteCount": 46,
+            "favoriteCount": 52,
             "xBuzzScore": 0,
-            "predictionCount": 87,
-            "realOdds": 4,
+            "predictionCount": 88,
+            "realOdds": 3.9,
             "oddsSource": "forecast",
             "speed": 73,
             "stamina": 69,
@@ -3014,8 +3014,8 @@
             "weight": 58,
             "favoriteCount": 13,
             "xBuzzScore": 0,
-            "predictionCount": 57,
-            "realOdds": 14.8,
+            "predictionCount": 54,
+            "realOdds": 16.7,
             "oddsSource": "forecast",
             "speed": 73,
             "stamina": 69,
@@ -3044,10 +3044,10 @@
             "gateNumber": 4,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 31,
+            "favoriteCount": 36,
             "xBuzzScore": 0,
-            "predictionCount": 76,
-            "realOdds": 6.4,
+            "predictionCount": 77,
+            "realOdds": 6.2,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 73,
@@ -3076,10 +3076,10 @@
             "gateNumber": 5,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 87,
+            "favoriteCount": 108,
             "xBuzzScore": 0,
-            "predictionCount": 98,
-            "realOdds": 2.6,
+            "predictionCount": 99,
+            "realOdds": 2.4,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 68,
@@ -3108,10 +3108,10 @@
             "gateNumber": 6,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 0,
+            "favoriteCount": 1,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 175.5,
+            "realOdds": 115.3,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 68,
@@ -3140,10 +3140,10 @@
             "gateNumber": 7,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 10,
+            "favoriteCount": 12,
             "xBuzzScore": 0,
             "predictionCount": 51,
-            "realOdds": 19.2,
+            "realOdds": 18.6,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 71,
@@ -3172,10 +3172,10 @@
             "gateNumber": 8,
             "sex": "M",
             "weight": 57,
-            "favoriteCount": 8,
+            "favoriteCount": 7,
             "xBuzzScore": 0,
-            "predictionCount": 48,
-            "realOdds": 21.1,
+            "predictionCount": 43,
+            "realOdds": 26.5,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 70,
@@ -3204,10 +3204,10 @@
             "gateNumber": 9,
             "sex": "M",
             "weight": 57,
-            "favoriteCount": 5,
+            "favoriteCount": 6,
             "xBuzzScore": 0,
-            "predictionCount": 37,
-            "realOdds": 34.6,
+            "predictionCount": 38,
+            "realOdds": 33.2,
             "oddsSource": "forecast",
             "speed": 72,
             "stamina": 70,
@@ -3238,8 +3238,8 @@
             "weight": 57,
             "favoriteCount": 6,
             "xBuzzScore": 0,
-            "predictionCount": 39,
-            "realOdds": 31.9,
+            "predictionCount": 37,
+            "realOdds": 34.8,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 69,
@@ -3270,8 +3270,8 @@
             "weight": 55,
             "favoriteCount": 6,
             "xBuzzScore": 0,
-            "predictionCount": 42,
-            "realOdds": 27.7,
+            "predictionCount": 39,
+            "realOdds": 31.7,
             "oddsSource": "forecast",
             "speed": 67,
             "stamina": 73,
@@ -3302,8 +3302,8 @@
             "weight": 55,
             "favoriteCount": 2,
             "xBuzzScore": 0,
-            "predictionCount": 19,
-            "realOdds": 72.9,
+            "predictionCount": 17,
+            "realOdds": 82.4,
             "oddsSource": "forecast",
             "speed": 76,
             "stamina": 70,
@@ -3335,7 +3335,7 @@
             "favoriteCount": 1,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 123.5,
+            "realOdds": 115.3,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 76,
@@ -3366,8 +3366,8 @@
             "weight": 55,
             "favoriteCount": 5,
             "xBuzzScore": 0,
-            "predictionCount": 36,
-            "realOdds": 36.6,
+            "predictionCount": 32,
+            "realOdds": 41.8,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 73,
@@ -3398,8 +3398,8 @@
             "weight": 57,
             "favoriteCount": 3,
             "xBuzzScore": 0,
-            "predictionCount": 25,
-            "realOdds": 56.4,
+            "predictionCount": 24,
+            "realOdds": 58.9,
             "oddsSource": "forecast",
             "speed": 73,
             "stamina": 68,
@@ -3428,10 +3428,10 @@
             "gateNumber": 16,
             "sex": "M",
             "weight": 57,
-            "favoriteCount": 3,
+            "favoriteCount": 4,
             "xBuzzScore": 0,
-            "predictionCount": 25,
-            "realOdds": 56.4,
+            "predictionCount": 27,
+            "realOdds": 52.5,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 75,
@@ -3460,10 +3460,10 @@
             "gateNumber": 17,
             "sex": "F",
             "weight": 56,
-            "favoriteCount": 10,
+            "favoriteCount": 11,
             "xBuzzScore": 0,
-            "predictionCount": 55,
-            "realOdds": 16.2,
+            "predictionCount": 53,
+            "realOdds": 17.5,
             "oddsSource": "forecast",
             "speed": 73,
             "stamina": 69,
@@ -3492,10 +3492,10 @@
             "gateNumber": 18,
             "sex": "F",
             "weight": 55,
-            "favoriteCount": 17,
+            "favoriteCount": 18,
             "xBuzzScore": 0,
-            "predictionCount": 67,
-            "realOdds": 9.7,
+            "predictionCount": 65,
+            "realOdds": 10.5,
             "oddsSource": "forecast",
             "speed": 72,
             "stamina": 66,
@@ -3524,10 +3524,10 @@
             "gateNumber": 19,
             "sex": "F",
             "weight": 55,
-            "favoriteCount": 4,
+            "favoriteCount": 6,
             "xBuzzScore": 0,
-            "predictionCount": 32,
-            "realOdds": 42.9,
+            "predictionCount": 34,
+            "realOdds": 38.5,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 69,
@@ -3558,8 +3558,8 @@
             "weight": 56,
             "favoriteCount": 1,
             "xBuzzScore": 0,
-            "predictionCount": 15,
-            "realOdds": 88.5,
+            "predictionCount": 12,
+            "realOdds": 99.4,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 68,
@@ -7164,8 +7164,8 @@
             "weight": 58,
             "favoriteCount": 9,
             "xBuzzScore": 0,
-            "predictionCount": 51,
-            "realOdds": 19.1,
+            "predictionCount": 47,
+            "realOdds": 22.8,
             "oddsSource": "forecast",
             "speed": 74,
             "stamina": 66,
@@ -7196,8 +7196,8 @@
             "weight": 58,
             "favoriteCount": 12,
             "xBuzzScore": 0,
-            "predictionCount": 55,
-            "realOdds": 16.1,
+            "predictionCount": 51,
+            "realOdds": 18.6,
             "oddsSource": "forecast",
             "speed": 74,
             "stamina": 68,
@@ -7228,8 +7228,8 @@
             "weight": 58,
             "favoriteCount": 4,
             "xBuzzScore": 0,
-            "predictionCount": 36,
-            "realOdds": 35.9,
+            "predictionCount": 32,
+            "realOdds": 42.4,
             "oddsSource": "forecast",
             "speed": 67,
             "stamina": 73,
@@ -7260,8 +7260,8 @@
             "weight": 56,
             "favoriteCount": 6,
             "xBuzzScore": 0,
-            "predictionCount": 41,
-            "realOdds": 28.5,
+            "predictionCount": 37,
+            "realOdds": 33.8,
             "oddsSource": "forecast",
             "speed": 68,
             "stamina": 73,
@@ -7292,8 +7292,8 @@
             "weight": 58,
             "favoriteCount": 3,
             "xBuzzScore": 0,
-            "predictionCount": 28,
-            "realOdds": 50.7,
+            "predictionCount": 26,
+            "realOdds": 54.6,
             "oddsSource": "forecast",
             "speed": 73,
             "stamina": 70,
@@ -7322,10 +7322,10 @@
             "gateNumber": 6,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 30,
+            "favoriteCount": 40,
             "xBuzzScore": 0,
-            "predictionCount": 78,
-            "realOdds": 6,
+            "predictionCount": 81,
+            "realOdds": 5.3,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 73,
@@ -7356,8 +7356,8 @@
             "weight": 56,
             "favoriteCount": 5,
             "xBuzzScore": 0,
-            "predictionCount": 40,
-            "realOdds": 30.9,
+            "predictionCount": 36,
+            "realOdds": 36.6,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 71,
@@ -7386,7 +7386,7 @@
             "gateNumber": 8,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 15,
+            "favoriteCount": 17,
             "xBuzzScore": 0,
             "predictionCount": 59,
             "realOdds": 13.2,
@@ -7418,10 +7418,10 @@
             "gateNumber": 9,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 7,
+            "favoriteCount": 8,
             "xBuzzScore": 0,
-            "predictionCount": 43,
-            "realOdds": 26.5,
+            "predictionCount": 42,
+            "realOdds": 28.1,
             "oddsSource": "forecast",
             "speed": 66,
             "stamina": 73,
@@ -7452,8 +7452,8 @@
             "weight": 58,
             "favoriteCount": 3,
             "xBuzzScore": 0,
-            "predictionCount": 32,
-            "realOdds": 42.9,
+            "predictionCount": 28,
+            "realOdds": 50.5,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 70,
@@ -7484,8 +7484,8 @@
             "weight": 58,
             "favoriteCount": 6,
             "xBuzzScore": 0,
-            "predictionCount": 44,
-            "realOdds": 25.9,
+            "predictionCount": 40,
+            "realOdds": 30.6,
             "oddsSource": "forecast",
             "speed": 67,
             "stamina": 73,
@@ -7514,10 +7514,10 @@
             "gateNumber": 12,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 23,
+            "favoriteCount": 30,
             "xBuzzScore": 0,
-            "predictionCount": 75,
-            "realOdds": 6.8,
+            "predictionCount": 76,
+            "realOdds": 6.5,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 73,
@@ -7548,8 +7548,8 @@
             "weight": 58,
             "favoriteCount": 3,
             "xBuzzScore": 0,
-            "predictionCount": 28,
-            "realOdds": 50.7,
+            "predictionCount": 24,
+            "realOdds": 59.6,
             "oddsSource": "forecast",
             "speed": 76,
             "stamina": 70,
@@ -7578,10 +7578,10 @@
             "gateNumber": 14,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 3,
+            "favoriteCount": 4,
             "xBuzzScore": 0,
-            "predictionCount": 28,
-            "realOdds": 50.7,
+            "predictionCount": 29,
+            "realOdds": 48.6,
             "oddsSource": "forecast",
             "speed": 69,
             "stamina": 73,
@@ -7610,10 +7610,10 @@
             "gateNumber": 15,
             "sex": "M",
             "weight": 57,
-            "favoriteCount": 56,
+            "favoriteCount": 73,
             "xBuzzScore": 0,
-            "predictionCount": 91,
-            "realOdds": 3.5,
+            "predictionCount": 93,
+            "realOdds": 3.1,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 68,
@@ -7644,8 +7644,8 @@
             "weight": 59,
             "favoriteCount": 5,
             "xBuzzScore": 0,
-            "predictionCount": 35,
-            "realOdds": 37.1,
+            "predictionCount": 31,
+            "realOdds": 43.8,
             "oddsSource": "forecast",
             "speed": 73,
             "stamina": 70,
@@ -7676,8 +7676,8 @@
             "weight": 58,
             "favoriteCount": 4,
             "xBuzzScore": 0,
-            "predictionCount": 36,
-            "realOdds": 35.9,
+            "predictionCount": 32,
+            "realOdds": 42.4,
             "oddsSource": "forecast",
             "speed": 72,
             "stamina": 69,
@@ -7706,10 +7706,10 @@
             "gateNumber": 18,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 14,
+            "favoriteCount": 15,
             "xBuzzScore": 0,
-            "predictionCount": 60,
-            "realOdds": 12.8,
+            "predictionCount": 57,
+            "realOdds": 14.4,
             "oddsSource": "forecast",
             "speed": 67,
             "stamina": 74,
@@ -7738,7 +7738,7 @@
             "gateNumber": 19,
             "sex": "F",
             "weight": 56,
-            "favoriteCount": 24,
+            "favoriteCount": 29,
             "xBuzzScore": 0,
             "predictionCount": 80,
             "realOdds": 5.5,
@@ -11250,8 +11250,8 @@
             "weight": 58,
             "favoriteCount": 2,
             "xBuzzScore": 0,
-            "predictionCount": 23,
-            "realOdds": 63.7,
+            "predictionCount": 20,
+            "realOdds": 72.5,
             "oddsSource": "forecast",
             "speed": 69,
             "stamina": 73,
@@ -11282,8 +11282,8 @@
             "weight": 59,
             "favoriteCount": 4,
             "xBuzzScore": 0,
-            "predictionCount": 31,
-            "realOdds": 44.8,
+            "predictionCount": 28,
+            "realOdds": 51.3,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 68,
@@ -11314,8 +11314,8 @@
             "weight": 57,
             "favoriteCount": 1,
             "xBuzzScore": 0,
-            "predictionCount": 12,
-            "realOdds": 100.7,
+            "predictionCount": 13,
+            "realOdds": 97.6,
             "oddsSource": "forecast",
             "speed": 68,
             "stamina": 74,
@@ -11344,10 +11344,10 @@
             "gateNumber": 4,
             "sex": "M",
             "weight": 57,
-            "favoriteCount": 20,
+            "favoriteCount": 21,
             "xBuzzScore": 0,
-            "predictionCount": 65,
-            "realOdds": 10.4,
+            "predictionCount": 63,
+            "realOdds": 11.3,
             "oddsSource": "forecast",
             "speed": 75,
             "stamina": 69,
@@ -11378,8 +11378,8 @@
             "weight": 57,
             "favoriteCount": 10,
             "xBuzzScore": 0,
-            "predictionCount": 51,
-            "realOdds": 18.6,
+            "predictionCount": 49,
+            "realOdds": 20.9,
             "oddsSource": "forecast",
             "speed": 74,
             "stamina": 71,
@@ -11408,10 +11408,10 @@
             "gateNumber": 6,
             "sex": "F",
             "weight": 56,
-            "favoriteCount": 9,
+            "favoriteCount": 10,
             "xBuzzScore": 0,
-            "predictionCount": 50,
-            "realOdds": 19.5,
+            "predictionCount": 49,
+            "realOdds": 20.3,
             "oddsSource": "forecast",
             "speed": 68,
             "stamina": 73,
@@ -11440,10 +11440,10 @@
             "gateNumber": 7,
             "sex": "M",
             "weight": 57,
-            "favoriteCount": 43,
+            "favoriteCount": 54,
             "xBuzzScore": 0,
-            "predictionCount": 85,
-            "realOdds": 4.4,
+            "predictionCount": 87,
+            "realOdds": 4,
             "oddsSource": "forecast",
             "speed": 66,
             "stamina": 72,
@@ -11474,8 +11474,8 @@
             "weight": 57,
             "favoriteCount": 5,
             "xBuzzScore": 0,
-            "predictionCount": 40,
-            "realOdds": 30.3,
+            "predictionCount": 37,
+            "realOdds": 34.8,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 75,
@@ -11504,10 +11504,10 @@
             "gateNumber": 9,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 23,
+            "favoriteCount": 27,
             "xBuzzScore": 0,
-            "predictionCount": 72,
-            "realOdds": 7.7,
+            "predictionCount": 74,
+            "realOdds": 7.2,
             "oddsSource": "forecast",
             "speed": 76,
             "stamina": 70,
@@ -11539,7 +11539,7 @@
             "favoriteCount": 1,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 100.7,
+            "realOdds": 113.3,
             "oddsSource": "forecast",
             "speed": 74,
             "stamina": 72,
@@ -11570,8 +11570,8 @@
             "weight": 56,
             "favoriteCount": 13,
             "xBuzzScore": 0,
-            "predictionCount": 57,
-            "realOdds": 14.4,
+            "predictionCount": 54,
+            "realOdds": 16.7,
             "oddsSource": "forecast",
             "speed": 72,
             "stamina": 69,
@@ -11602,8 +11602,8 @@
             "weight": 57,
             "favoriteCount": 2,
             "xBuzzScore": 0,
-            "predictionCount": 20,
-            "realOdds": 71.2,
+            "predictionCount": 17,
+            "realOdds": 80.8,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 70,
@@ -11632,10 +11632,10 @@
             "gateNumber": 13,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 26,
+            "favoriteCount": 30,
             "xBuzzScore": 0,
             "predictionCount": 73,
-            "realOdds": 7.3,
+            "realOdds": 7.4,
             "oddsSource": "forecast",
             "speed": 73,
             "stamina": 70,
@@ -11664,10 +11664,10 @@
             "gateNumber": 14,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 1,
+            "favoriteCount": 3,
             "xBuzzScore": 0,
-            "predictionCount": 12,
-            "realOdds": 120.8,
+            "predictionCount": 21,
+            "realOdds": 68.9,
             "oddsSource": "forecast",
             "speed": 68,
             "stamina": 73,
@@ -11698,8 +11698,8 @@
             "weight": 57,
             "favoriteCount": 3,
             "xBuzzScore": 0,
-            "predictionCount": 24,
-            "realOdds": 60.5,
+            "predictionCount": 21,
+            "realOdds": 68.9,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 74,
@@ -11730,8 +11730,8 @@
             "weight": 57,
             "favoriteCount": 8,
             "xBuzzScore": 0,
-            "predictionCount": 47,
-            "realOdds": 22.9,
+            "predictionCount": 43,
+            "realOdds": 26.3,
             "oddsSource": "forecast",
             "speed": 69,
             "stamina": 73,
@@ -11762,8 +11762,8 @@
             "weight": 59,
             "favoriteCount": 13,
             "xBuzzScore": 0,
-            "predictionCount": 56,
-            "realOdds": 15.1,
+            "predictionCount": 54,
+            "realOdds": 16.7,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 71,
@@ -11794,8 +11794,8 @@
             "weight": 57,
             "favoriteCount": 1,
             "xBuzzScore": 0,
-            "predictionCount": 15,
-            "realOdds": 86.4,
+            "predictionCount": 13,
+            "realOdds": 97.6,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 70,
@@ -11824,10 +11824,10 @@
             "gateNumber": 19,
             "sex": "M",
             "weight": 57,
-            "favoriteCount": 60,
+            "favoriteCount": 75,
             "xBuzzScore": 0,
-            "predictionCount": 91,
-            "realOdds": 3.5,
+            "predictionCount": 93,
+            "realOdds": 3.2,
             "oddsSource": "forecast",
             "speed": 75,
             "stamina": 69,
@@ -11858,8 +11858,8 @@
             "weight": 57,
             "favoriteCount": 2,
             "xBuzzScore": 0,
-            "predictionCount": 25,
-            "realOdds": 57.6,
+            "predictionCount": 22,
+            "realOdds": 65.7,
             "oddsSource": "forecast",
             "speed": 67,
             "stamina": 71,
@@ -11888,10 +11888,10 @@
             "gateNumber": 21,
             "sex": "M",
             "weight": 58,
-            "favoriteCount": 6,
+            "favoriteCount": 7,
             "xBuzzScore": 0,
-            "predictionCount": 43,
-            "realOdds": 26.9,
+            "predictionCount": 42,
+            "realOdds": 27.9,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 72,
@@ -11945,10 +11945,10 @@
             "gateNumber": 1,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 39,
+            "favoriteCount": 46,
             "xBuzzScore": 0,
             "predictionCount": 49,
-            "realOdds": 20.8,
+            "realOdds": 20.3,
             "oddsSource": "forecast",
             "speed": 69,
             "stamina": 71,
@@ -11977,10 +11977,10 @@
             "gateNumber": 2,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 23,
+            "favoriteCount": 26,
             "xBuzzScore": 0,
             "predictionCount": 33,
-            "realOdds": 41.4,
+            "realOdds": 40.2,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 71,
@@ -12009,10 +12009,10 @@
             "gateNumber": 3,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 56,
+            "favoriteCount": 63,
             "xBuzzScore": 0,
-            "predictionCount": 55,
-            "realOdds": 15.8,
+            "predictionCount": 56,
+            "realOdds": 15.4,
             "oddsSource": "forecast",
             "speed": 66,
             "stamina": 76,
@@ -12041,10 +12041,10 @@
             "gateNumber": 4,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 51,
+            "favoriteCount": 69,
             "xBuzzScore": 0,
-            "predictionCount": 55,
-            "realOdds": 15.9,
+            "predictionCount": 59,
+            "realOdds": 13.3,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 68,
@@ -12076,7 +12076,7 @@
             "favoriteCount": 5,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 123.4,
+            "realOdds": 137.5,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 75,
@@ -12105,10 +12105,10 @@
             "gateNumber": 6,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 5,
+            "favoriteCount": 7,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 134.8,
+            "realOdds": 105.8,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 73,
@@ -12137,10 +12137,10 @@
             "gateNumber": 7,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 116,
+            "favoriteCount": 123,
             "xBuzzScore": 0,
             "predictionCount": 71,
-            "realOdds": 8,
+            "realOdds": 8.2,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 74,
@@ -12172,7 +12172,7 @@
             "favoriteCount": 2,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 205.7,
+            "realOdds": 190.8,
             "oddsSource": "forecast",
             "speed": 68,
             "stamina": 76,
@@ -12201,10 +12201,10 @@
             "gateNumber": 9,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 39,
+            "favoriteCount": 40,
             "xBuzzScore": 0,
-            "predictionCount": 45,
-            "realOdds": 24.1,
+            "predictionCount": 44,
+            "realOdds": 25.9,
             "oddsSource": "forecast",
             "speed": 74,
             "stamina": 71,
@@ -12233,10 +12233,10 @@
             "gateNumber": 10,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 469,
+            "favoriteCount": 492,
             "xBuzzScore": 0,
-            "predictionCount": 103,
-            "realOdds": 2.1,
+            "predictionCount": 102,
+            "realOdds": 2.2,
             "oddsSource": "forecast",
             "speed": 70,
             "stamina": 72,
@@ -12265,7 +12265,7 @@
             "gateNumber": 11,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 204,
+            "favoriteCount": 222,
             "xBuzzScore": 0,
             "predictionCount": 90,
             "realOdds": 3.6,
@@ -12297,10 +12297,10 @@
             "gateNumber": 12,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 21,
+            "favoriteCount": 22,
             "xBuzzScore": 0,
             "predictionCount": 33,
-            "realOdds": 40.3,
+            "realOdds": 41.7,
             "oddsSource": "forecast",
             "speed": 72,
             "stamina": 72,
@@ -12332,7 +12332,7 @@
             "favoriteCount": 3,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 175,
+            "realOdds": 185.2,
             "oddsSource": "forecast",
             "speed": 67,
             "stamina": 72,
@@ -12361,10 +12361,10 @@
             "gateNumber": 14,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 37,
+            "favoriteCount": 43,
             "xBuzzScore": 0,
-            "predictionCount": 45,
-            "realOdds": 24.5,
+            "predictionCount": 46,
+            "realOdds": 23,
             "oddsSource": "forecast",
             "speed": 75,
             "stamina": 70,
@@ -12393,10 +12393,10 @@
             "gateNumber": 15,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 23,
+            "favoriteCount": 26,
             "xBuzzScore": 0,
-            "predictionCount": 34,
-            "realOdds": 39.2,
+            "predictionCount": 35,
+            "realOdds": 36.9,
             "oddsSource": "forecast",
             "speed": 69,
             "stamina": 73,
@@ -12425,10 +12425,10 @@
             "gateNumber": 16,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 2,
+            "favoriteCount": 3,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 221.2,
+            "realOdds": 185.2,
             "oddsSource": "forecast",
             "speed": 72,
             "stamina": 66,
@@ -12457,10 +12457,10 @@
             "gateNumber": 17,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 94,
+            "favoriteCount": 109,
             "xBuzzScore": 0,
-            "predictionCount": 68,
-            "realOdds": 9,
+            "predictionCount": 69,
+            "realOdds": 8.7,
             "oddsSource": "forecast",
             "speed": 66,
             "stamina": 73,
@@ -12489,10 +12489,10 @@
             "gateNumber": 18,
             "sex": "M",
             "weight": 56,
-            "favoriteCount": 5,
+            "favoriteCount": 4,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 148.4,
+            "realOdds": 180,
             "oddsSource": "forecast",
             "speed": 76,
             "stamina": 70,
@@ -12524,7 +12524,7 @@
             "favoriteCount": 5,
             "xBuzzScore": 0,
             "predictionCount": 12,
-            "realOdds": 118.4,
+            "realOdds": 126.7,
             "oddsSource": "forecast",
             "speed": 71,
             "stamina": 74,
@@ -13625,7 +13625,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-13T12:57:53.493Z",
+            "updatedAt": "2026-12-14T15:21:11.111Z",
             "winnerHorseId": "8",
             "winnerHorseName": "ミエノヴィヴィッド",
             "top3HorseIds": [
@@ -13650,7 +13650,10 @@
                 "margin": "",
                 "popularity": 1,
                 "odds": 1.8,
-                "passing": null,
+                "passing": [
+                  3,
+                  3
+                ],
                 "horseId": "8"
               },
               {
@@ -13664,7 +13667,10 @@
                 "margin": "1.1/4",
                 "popularity": 2,
                 "odds": 3.5,
-                "passing": null,
+                "passing": [
+                  6,
+                  5
+                ],
                 "horseId": "1"
               },
               {
@@ -13678,7 +13684,10 @@
                 "margin": "1.1/2",
                 "popularity": 4,
                 "odds": 9.6,
-                "passing": null,
+                "passing": [
+                  1,
+                  1
+                ],
                 "horseId": "4"
               },
               {
@@ -13692,7 +13701,10 @@
                 "margin": "クビ",
                 "popularity": 5,
                 "odds": 15.6,
-                "passing": null,
+                "passing": [
+                  5,
+                  5
+                ],
                 "horseId": "5"
               },
               {
@@ -13706,7 +13718,10 @@
                 "margin": "アタマ",
                 "popularity": 10,
                 "odds": 178.1,
-                "passing": null,
+                "passing": [
+                  3,
+                  3
+                ],
                 "horseId": "2"
               },
               {
@@ -13720,7 +13735,10 @@
                 "margin": "1.3/4",
                 "popularity": 8,
                 "odds": 110.4,
-                "passing": null,
+                "passing": [
+                  2,
+                  2
+                ],
                 "horseId": "6"
               },
               {
@@ -13734,7 +13752,10 @@
                 "margin": "アタマ",
                 "popularity": 7,
                 "odds": 55.7,
-                "passing": null,
+                "passing": [
+                  8,
+                  7
+                ],
                 "horseId": "3"
               },
               {
@@ -13748,7 +13769,10 @@
                 "margin": "2.1/2",
                 "popularity": 9,
                 "odds": 161,
-                "passing": null,
+                "passing": [
+                  9,
+                  9
+                ],
                 "horseId": "9"
               },
               {
@@ -13762,7 +13786,10 @@
                 "margin": "2.1/2",
                 "popularity": 3,
                 "odds": 6.4,
-                "passing": null,
+                "passing": [
+                  6,
+                  7
+                ],
                 "horseId": "7"
               },
               {
@@ -13776,7 +13803,10 @@
                 "margin": "4",
                 "popularity": 6,
                 "odds": 17.1,
-                "passing": null,
+                "passing": [
+                  9,
+                  10
+                ],
                 "horseId": "10"
               }
             ],
@@ -14300,7 +14330,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-13T12:57:53.758Z",
+            "updatedAt": "2026-12-14T15:21:11.811Z",
             "winnerHorseId": "5",
             "winnerHorseName": "モーゲンセン",
             "top3HorseIds": [
@@ -14325,7 +14355,10 @@
                 "margin": "",
                 "popularity": 2,
                 "odds": 4.5,
-                "passing": null,
+                "passing": [
+                  2,
+                  2
+                ],
                 "horseId": "5"
               },
               {
@@ -14339,7 +14372,10 @@
                 "margin": "3/4",
                 "popularity": 6,
                 "odds": 12.7,
-                "passing": null,
+                "passing": [
+                  1,
+                  1
+                ],
                 "horseId": "8"
               },
               {
@@ -14353,7 +14389,10 @@
                 "margin": "3.1/2",
                 "popularity": 3,
                 "odds": 7.3,
-                "passing": null,
+                "passing": [
+                  10,
+                  6
+                ],
                 "horseId": "3"
               },
               {
@@ -14367,7 +14406,10 @@
                 "margin": "1",
                 "popularity": 8,
                 "odds": 22.3,
-                "passing": null,
+                "passing": [
+                  8,
+                  6
+                ],
                 "horseId": "11"
               },
               {
@@ -14381,7 +14423,10 @@
                 "margin": "ハナ",
                 "popularity": 7,
                 "odds": 13.4,
-                "passing": null,
+                "passing": [
+                  2,
+                  3
+                ],
                 "horseId": "7"
               },
               {
@@ -14395,7 +14440,10 @@
                 "margin": "1.1/4",
                 "popularity": 5,
                 "odds": 11.8,
-                "passing": null,
+                "passing": [
+                  6,
+                  4
+                ],
                 "horseId": "10"
               },
               {
@@ -14409,7 +14457,10 @@
                 "margin": "1/2",
                 "popularity": 12,
                 "odds": 41.6,
-                "passing": null,
+                "passing": [
+                  13,
+                  13
+                ],
                 "horseId": "13"
               },
               {
@@ -14423,7 +14474,10 @@
                 "margin": "クビ",
                 "popularity": 10,
                 "odds": 25.8,
-                "passing": null,
+                "passing": [
+                  14,
+                  14
+                ],
                 "horseId": "6"
               },
               {
@@ -14437,7 +14491,10 @@
                 "margin": "3/4",
                 "popularity": 4,
                 "odds": 8.1,
-                "passing": null,
+                "passing": [
+                  10,
+                  11
+                ],
                 "horseId": "2"
               },
               {
@@ -14451,7 +14508,10 @@
                 "margin": "クビ",
                 "popularity": 9,
                 "odds": 23.9,
-                "passing": null,
+                "passing": [
+                  10,
+                  11
+                ],
                 "horseId": "4"
               },
               {
@@ -14465,7 +14525,10 @@
                 "margin": "5",
                 "popularity": 14,
                 "odds": 65.7,
-                "passing": null,
+                "passing": [
+                  6,
+                  9
+                ],
                 "horseId": "9"
               },
               {
@@ -14479,7 +14542,10 @@
                 "margin": "5",
                 "popularity": 1,
                 "odds": 3.1,
-                "passing": null,
+                "passing": [
+                  8,
+                  9
+                ],
                 "horseId": "14"
               },
               {
@@ -14493,7 +14559,10 @@
                 "margin": "1",
                 "popularity": 13,
                 "odds": 47.9,
-                "passing": null,
+                "passing": [
+                  4,
+                  4
+                ],
                 "horseId": "1"
               },
               {
@@ -14507,7 +14576,10 @@
                 "margin": "2",
                 "popularity": 11,
                 "odds": 29,
-                "passing": null,
+                "passing": [
+                  4,
+                  6
+                ],
                 "horseId": "12"
               }
             ],
@@ -15095,7 +15167,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-13T12:57:53.980Z",
+            "updatedAt": "2026-12-14T15:21:12.003Z",
             "winnerHorseId": "9",
             "winnerHorseName": "カナルサンマルタン",
             "top3HorseIds": [
@@ -15120,7 +15192,12 @@
                 "margin": "",
                 "popularity": 1,
                 "odds": 1.9,
-                "passing": null,
+                "passing": [
+                  4,
+                  4,
+                  4,
+                  3
+                ],
                 "horseId": "9"
               },
               {
@@ -15134,7 +15211,12 @@
                 "margin": "1.1/4",
                 "popularity": 2,
                 "odds": 5.2,
-                "passing": null,
+                "passing": [
+                  5,
+                  5,
+                  5,
+                  6
+                ],
                 "horseId": "5"
               },
               {
@@ -15148,7 +15230,12 @@
                 "margin": "3/4",
                 "popularity": 5,
                 "odds": 13.7,
-                "passing": null,
+                "passing": [
+                  11,
+                  11,
+                  11,
+                  10
+                ],
                 "horseId": "8"
               },
               {
@@ -15162,7 +15249,12 @@
                 "margin": "1",
                 "popularity": 12,
                 "odds": 39.6,
-                "passing": null,
+                "passing": [
+                  7,
+                  7,
+                  5,
+                  5
+                ],
                 "horseId": "7"
               },
               {
@@ -15176,7 +15268,12 @@
                 "margin": "1",
                 "popularity": 8,
                 "odds": 26,
-                "passing": null,
+                "passing": [
+                  10,
+                  10,
+                  9,
+                  8
+                ],
                 "horseId": "10"
               },
               {
@@ -15190,7 +15287,12 @@
                 "margin": "ハナ",
                 "popularity": 6,
                 "odds": 22.8,
-                "passing": null,
+                "passing": [
+                  5,
+                  6,
+                  7,
+                  8
+                ],
                 "horseId": "11"
               },
               {
@@ -15204,7 +15306,12 @@
                 "margin": "クビ",
                 "popularity": 7,
                 "odds": 25.4,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  3,
+                  3
+                ],
                 "horseId": "2"
               },
               {
@@ -15218,7 +15325,12 @@
                 "margin": "3/4",
                 "popularity": 4,
                 "odds": 13.1,
-                "passing": null,
+                "passing": [
+                  14,
+                  14,
+                  13,
+                  14
+                ],
                 "horseId": "13"
               },
               {
@@ -15232,7 +15344,12 @@
                 "margin": "クビ",
                 "popularity": 9,
                 "odds": 26.5,
-                "passing": null,
+                "passing": [
+                  9,
+                  9,
+                  7,
+                  7
+                ],
                 "horseId": "6"
               },
               {
@@ -15246,7 +15363,12 @@
                 "margin": "3/4",
                 "popularity": 14,
                 "odds": 91.6,
-                "passing": null,
+                "passing": [
+                  14,
+                  14,
+                  16,
+                  14
+                ],
                 "horseId": "16"
               },
               {
@@ -15260,7 +15382,12 @@
                 "margin": "クビ",
                 "popularity": 15,
                 "odds": 94.3,
-                "passing": null,
+                "passing": [
+                  11,
+                  11,
+                  13,
+                  13
+                ],
                 "horseId": "15"
               },
               {
@@ -15274,7 +15401,12 @@
                 "margin": "クビ",
                 "popularity": 3,
                 "odds": 11.9,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
                 "horseId": "1"
               },
               {
@@ -15288,7 +15420,12 @@
                 "margin": "3/4",
                 "popularity": 16,
                 "odds": 114,
-                "passing": null,
+                "passing": [
+                  16,
+                  14,
+                  13,
+                  14
+                ],
                 "horseId": "4"
               },
               {
@@ -15302,7 +15439,12 @@
                 "margin": "クビ",
                 "popularity": 11,
                 "odds": 29.4,
-                "passing": null,
+                "passing": [
+                  11,
+                  11,
+                  11,
+                  10
+                ],
                 "horseId": "3"
               },
               {
@@ -15316,7 +15458,12 @@
                 "margin": "2.1/2",
                 "popularity": 13,
                 "odds": 45.8,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2,
+                  2
+                ],
                 "horseId": "14"
               },
               {
@@ -15330,7 +15477,12 @@
                 "margin": "クビ",
                 "popularity": 10,
                 "odds": 26.9,
-                "passing": null,
+                "passing": [
+                  7,
+                  7,
+                  9,
+                  12
+                ],
                 "horseId": "12"
               }
             ],
@@ -15917,7 +16069,7 @@
             }
           ],
           "result": {
-            "updatedAt": "2026-12-13T12:57:54.167Z",
+            "updatedAt": "2026-12-14T15:21:12.278Z",
             "winnerHorseId": "16",
             "winnerHorseName": "ルクスレイモンド",
             "top3HorseIds": [
@@ -15942,7 +16094,10 @@
                 "margin": "",
                 "popularity": 3,
                 "odds": 8.3,
-                "passing": null,
+                "passing": [
+                  11,
+                  10
+                ],
                 "horseId": "16"
               },
               {
@@ -15956,7 +16111,10 @@
                 "margin": "ハナ",
                 "popularity": 1,
                 "odds": 1.7,
-                "passing": null,
+                "passing": [
+                  4,
+                  4
+                ],
                 "horseId": "10"
               },
               {
@@ -15970,7 +16128,10 @@
                 "margin": "1.1/4",
                 "popularity": 11,
                 "odds": 104.7,
-                "passing": null,
+                "passing": [
+                  2,
+                  2
+                ],
                 "horseId": "5"
               },
               {
@@ -15984,7 +16145,10 @@
                 "margin": "1.1/2",
                 "popularity": 9,
                 "odds": 51.4,
-                "passing": null,
+                "passing": [
+                  4,
+                  4
+                ],
                 "horseId": "1"
               },
               {
@@ -15998,7 +16162,10 @@
                 "margin": "3/4",
                 "popularity": 13,
                 "odds": 180.3,
-                "passing": null,
+                "passing": [
+                  10,
+                  7
+                ],
                 "horseId": "11"
               },
               {
@@ -16012,7 +16179,10 @@
                 "margin": "1",
                 "popularity": 4,
                 "odds": 10.4,
-                "passing": null,
+                "passing": [
+                  3,
+                  3
+                ],
                 "horseId": "6"
               },
               {
@@ -16026,7 +16196,10 @@
                 "margin": "クビ",
                 "popularity": 5,
                 "odds": 21.9,
-                "passing": null,
+                "passing": [
+                  6,
+                  7
+                ],
                 "horseId": "15"
               },
               {
@@ -16057,7 +16230,10 @@
                 "margin": "ハナ",
                 "popularity": 7,
                 "odds": 38.4,
-                "passing": null,
+                "passing": [
+                  13,
+                  13
+                ],
                 "horseId": "2"
               },
               {
@@ -16071,7 +16247,10 @@
                 "margin": "ハナ",
                 "popularity": 15,
                 "odds": 251.8,
-                "passing": null,
+                "passing": [
+                  12,
+                  12
+                ],
                 "horseId": "4"
               },
               {
@@ -16085,7 +16264,10 @@
                 "margin": "1",
                 "popularity": 2,
                 "odds": 3.5,
-                "passing": null,
+                "passing": [
+                  8,
+                  9
+                ],
                 "horseId": "13"
               },
               {
@@ -16099,7 +16281,10 @@
                 "margin": "1.3/4",
                 "popularity": 14,
                 "odds": 195.7,
-                "passing": null,
+                "passing": [
+                  8,
+                  10
+                ],
                 "horseId": "12"
               },
               {
@@ -16113,7 +16298,10 @@
                 "margin": "クビ",
                 "popularity": 12,
                 "odds": 108,
-                "passing": null,
+                "passing": [
+                  16,
+                  16
+                ],
                 "horseId": "14"
               },
               {
@@ -16127,7 +16315,10 @@
                 "margin": "ハナ",
                 "popularity": 8,
                 "odds": 47.3,
-                "passing": null,
+                "passing": [
+                  1,
+                  1
+                ],
                 "horseId": "3"
               },
               {
@@ -16141,7 +16332,10 @@
                 "margin": "クビ",
                 "popularity": 16,
                 "odds": 482.1,
-                "passing": null,
+                "passing": [
+                  14,
+                  14
+                ],
                 "horseId": "8"
               },
               {
@@ -16155,7 +16349,10 @@
                 "margin": "1.1/4",
                 "popularity": 10,
                 "odds": 91,
-                "passing": null,
+                "passing": [
+                  14,
+                  15
+                ],
                 "horseId": "7"
               }
             ],
@@ -16711,7 +16908,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-14T00:41:26.666Z",
+            "updatedAt": "2026-12-14T15:21:17.392Z",
             "winnerHorseId": "7",
             "winnerHorseName": "ミッドセンチュリー",
             "top3HorseIds": [
@@ -16736,7 +16933,12 @@
                 "margin": "",
                 "popularity": 6,
                 "odds": 12.9,
-                "passing": null,
+                "passing": [
+                  6,
+                  6,
+                  6,
+                  6
+                ],
                 "horseId": "7"
               },
               {
@@ -16750,7 +16952,12 @@
                 "margin": "1/2",
                 "popularity": 4,
                 "odds": 7,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2,
+                  2
+                ],
                 "horseId": "6"
               },
               {
@@ -16764,7 +16971,12 @@
                 "margin": "ハナ",
                 "popularity": 7,
                 "odds": 15.2,
-                "passing": null,
+                "passing": [
+                  9,
+                  8,
+                  6,
+                  6
+                ],
                 "horseId": "9"
               },
               {
@@ -16778,7 +16990,12 @@
                 "margin": "アタマ",
                 "popularity": 1,
                 "odds": 3.8,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
                 "horseId": "11"
               },
               {
@@ -16792,7 +17009,12 @@
                 "margin": "アタマ",
                 "popularity": 2,
                 "odds": 4.8,
-                "passing": null,
+                "passing": [
+                  10,
+                  10,
+                  10,
+                  10
+                ],
                 "horseId": "14"
               },
               {
@@ -16806,7 +17028,12 @@
                 "margin": "1",
                 "popularity": 5,
                 "odds": 8.6,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  3,
+                  3
+                ],
                 "horseId": "5"
               },
               {
@@ -16820,7 +17047,12 @@
                 "margin": "1",
                 "popularity": 10,
                 "odds": 43.8,
-                "passing": null,
+                "passing": [
+                  11,
+                  11,
+                  10,
+                  10
+                ],
                 "horseId": "2"
               },
               {
@@ -16834,7 +17066,12 @@
                 "margin": "クビ",
                 "popularity": 3,
                 "odds": 5.1,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  3,
+                  3
+                ],
                 "horseId": "13"
               },
               {
@@ -16848,7 +17085,12 @@
                 "margin": "1/2",
                 "popularity": 9,
                 "odds": 28.9,
-                "passing": null,
+                "passing": [
+                  15,
+                  15,
+                  15,
+                  13
+                ],
                 "horseId": "4"
               },
               {
@@ -16862,7 +17104,12 @@
                 "margin": "1",
                 "popularity": 13,
                 "odds": 49.9,
-                "passing": null,
+                "passing": [
+                  14,
+                  13,
+                  13,
+                  13
+                ],
                 "horseId": "12"
               },
               {
@@ -16876,7 +17123,12 @@
                 "margin": "アタマ",
                 "popularity": 11,
                 "odds": 47.5,
-                "passing": null,
+                "passing": [
+                  7,
+                  7,
+                  6,
+                  6
+                ],
                 "horseId": "8"
               },
               {
@@ -16890,7 +17142,12 @@
                 "margin": "1/2",
                 "popularity": 12,
                 "odds": 48.1,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  3,
+                  5
+                ],
                 "horseId": "1"
               },
               {
@@ -16904,7 +17161,12 @@
                 "margin": "クビ",
                 "popularity": 15,
                 "odds": 195.8,
-                "passing": null,
+                "passing": [
+                  13,
+                  13,
+                  14,
+                  15
+                ],
                 "horseId": "3"
               },
               {
@@ -16918,7 +17180,12 @@
                 "margin": "1.1/4",
                 "popularity": 14,
                 "odds": 188.2,
-                "passing": null,
+                "passing": [
+                  7,
+                  8,
+                  10,
+                  10
+                ],
                 "horseId": "15"
               },
               {
@@ -16932,7 +17199,12 @@
                 "margin": "1",
                 "popularity": 8,
                 "odds": 16,
-                "passing": null,
+                "passing": [
+                  11,
+                  11,
+                  9,
+                  9
+                ],
                 "horseId": "10"
               }
             ],
@@ -17520,7 +17792,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-14T00:41:27.208Z",
+            "updatedAt": "2026-12-14T15:21:17.632Z",
             "winnerHorseId": "13",
             "winnerHorseName": "サムシャイン",
             "top3HorseIds": [
@@ -17545,7 +17817,12 @@
                 "margin": "",
                 "popularity": 2,
                 "odds": 4,
-                "passing": null,
+                "passing": [
+                  7,
+                  7,
+                  5,
+                  6
+                ],
                 "horseId": "13"
               },
               {
@@ -17559,7 +17836,12 @@
                 "margin": "アタマ",
                 "popularity": 1,
                 "odds": 2.5,
-                "passing": null,
+                "passing": [
+                  5,
+                  5,
+                  4,
+                  4
+                ],
                 "horseId": "9"
               },
               {
@@ -17573,7 +17855,12 @@
                 "margin": "クビ",
                 "popularity": 11,
                 "odds": 43.5,
-                "passing": null,
+                "passing": [
+                  12,
+                  12,
+                  13,
+                  6
+                ],
                 "horseId": "3"
               },
               {
@@ -17587,7 +17874,12 @@
                 "margin": "2.1/2",
                 "popularity": 6,
                 "odds": 19.6,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
                 "horseId": "4"
               },
               {
@@ -17601,7 +17893,12 @@
                 "margin": "1",
                 "popularity": 10,
                 "odds": 41.7,
-                "passing": null,
+                "passing": [
+                  14,
+                  14,
+                  16,
+                  9
+                ],
                 "horseId": "11"
               },
               {
@@ -17615,7 +17912,12 @@
                 "margin": "クビ",
                 "popularity": 15,
                 "odds": 87.6,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2,
+                  2
+                ],
                 "horseId": "5"
               },
               {
@@ -17629,7 +17931,12 @@
                 "margin": "1/2",
                 "popularity": 8,
                 "odds": 37.3,
-                "passing": null,
+                "passing": [
+                  11,
+                  11,
+                  15,
+                  9
+                ],
                 "horseId": "6"
               },
               {
@@ -17643,7 +17950,12 @@
                 "margin": "クビ",
                 "popularity": 3,
                 "odds": 6.1,
-                "passing": null,
+                "passing": [
+                  10,
+                  9,
+                  8,
+                  8
+                ],
                 "horseId": "1"
               },
               {
@@ -17657,7 +17969,12 @@
                 "margin": "1/2",
                 "popularity": 12,
                 "odds": 45,
-                "passing": null,
+                "passing": [
+                  7,
+                  7,
+                  5,
+                  3
+                ],
                 "horseId": "2"
               },
               {
@@ -17671,7 +17988,12 @@
                 "margin": "5",
                 "popularity": 13,
                 "odds": 53.3,
-                "passing": null,
+                "passing": [
+                  16,
+                  16,
+                  8,
+                  11
+                ],
                 "horseId": "10"
               },
               {
@@ -17685,7 +18007,12 @@
                 "margin": "5",
                 "popularity": 4,
                 "odds": 8.7,
-                "passing": null,
+                "passing": [
+                  14,
+                  14,
+                  8,
+                  11
+                ],
                 "horseId": "12"
               },
               {
@@ -17699,7 +18026,12 @@
                 "margin": "3",
                 "popularity": 5,
                 "odds": 13.6,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  3,
+                  4
+                ],
                 "horseId": "8"
               },
               {
@@ -17714,6 +18046,7 @@
                 "popularity": 9,
                 "odds": 38.4,
                 "passing": [
+                  12,
                   13,
                   12,
                   11
@@ -17731,7 +18064,12 @@
                 "margin": "5",
                 "popularity": 16,
                 "odds": 216.2,
-                "passing": null,
+                "passing": [
+                  5,
+                  6,
+                  8,
+                  15
+                ],
                 "horseId": "16"
               },
               {
@@ -17745,7 +18083,12 @@
                 "margin": "大",
                 "popularity": 14,
                 "odds": 72.5,
-                "passing": null,
+                "passing": [
+                  4,
+                  4,
+                  5,
+                  14
+                ],
                 "horseId": "15"
               },
               {
@@ -17759,7 +18102,12 @@
                 "margin": "2",
                 "popularity": 7,
                 "odds": 27.8,
-                "passing": null,
+                "passing": [
+                  7,
+                  9,
+                  13,
+                  15
+                ],
                 "horseId": "14"
               }
             ],
@@ -18347,7 +18695,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-14T00:41:27.435Z",
+            "updatedAt": "2026-12-14T15:21:17.934Z",
             "winnerHorseId": "10",
             "winnerHorseName": "エコロレーヴ",
             "top3HorseIds": [
@@ -18372,7 +18720,10 @@
                 "margin": "",
                 "popularity": 2,
                 "odds": 4.8,
-                "passing": null,
+                "passing": [
+                  1,
+                  1
+                ],
                 "horseId": "10"
               },
               {
@@ -18386,7 +18737,10 @@
                 "margin": "3",
                 "popularity": 4,
                 "odds": 6.4,
-                "passing": null,
+                "passing": [
+                  3,
+                  3
+                ],
                 "horseId": "9"
               },
               {
@@ -18400,7 +18754,10 @@
                 "margin": "2",
                 "popularity": 8,
                 "odds": 25.9,
-                "passing": null,
+                "passing": [
+                  6,
+                  5
+                ],
                 "horseId": "16"
               },
               {
@@ -18414,7 +18771,10 @@
                 "margin": "1",
                 "popularity": 12,
                 "odds": 61.6,
-                "passing": null,
+                "passing": [
+                  3,
+                  3
+                ],
                 "horseId": "2"
               },
               {
@@ -18428,7 +18788,10 @@
                 "margin": "1/2",
                 "popularity": 5,
                 "odds": 10.1,
-                "passing": null,
+                "passing": [
+                  11,
+                  10
+                ],
                 "horseId": "8"
               },
               {
@@ -18442,7 +18805,10 @@
                 "margin": "ハナ",
                 "popularity": 3,
                 "odds": 4.8,
-                "passing": null,
+                "passing": [
+                  9,
+                  9
+                ],
                 "horseId": "14"
               },
               {
@@ -18456,7 +18822,10 @@
                 "margin": "ハナ",
                 "popularity": 7,
                 "odds": 21.4,
-                "passing": null,
+                "passing": [
+                  13,
+                  12
+                ],
                 "horseId": "5"
               },
               {
@@ -18470,7 +18839,10 @@
                 "margin": "1",
                 "popularity": 10,
                 "odds": 56.8,
-                "passing": null,
+                "passing": [
+                  7,
+                  7
+                ],
                 "horseId": "13"
               },
               {
@@ -18484,7 +18856,10 @@
                 "margin": "1",
                 "popularity": 9,
                 "odds": 45,
-                "passing": null,
+                "passing": [
+                  3,
+                  5
+                ],
                 "horseId": "6"
               },
               {
@@ -18498,7 +18873,10 @@
                 "margin": "1/2",
                 "popularity": 16,
                 "odds": 173.6,
-                "passing": null,
+                "passing": [
+                  13,
+                  15
+                ],
                 "horseId": "15"
               },
               {
@@ -18512,7 +18890,10 @@
                 "margin": "クビ",
                 "popularity": 11,
                 "odds": 60.3,
-                "passing": null,
+                "passing": [
+                  9,
+                  10
+                ],
                 "horseId": "4"
               },
               {
@@ -18526,7 +18907,10 @@
                 "margin": "ハナ",
                 "popularity": 6,
                 "odds": 15.8,
-                "passing": null,
+                "passing": [
+                  2,
+                  2
+                ],
                 "horseId": "11"
               },
               {
@@ -18540,7 +18924,10 @@
                 "margin": "1/2",
                 "popularity": 1,
                 "odds": 3,
-                "passing": null,
+                "passing": [
+                  12,
+                  13
+                ],
                 "horseId": "3"
               },
               {
@@ -18554,7 +18941,10 @@
                 "margin": "3/4",
                 "popularity": 14,
                 "odds": 77.9,
-                "passing": null,
+                "passing": [
+                  15,
+                  13
+                ],
                 "horseId": "12"
               },
               {
@@ -18568,7 +18958,10 @@
                 "margin": "3/4",
                 "popularity": 15,
                 "odds": 128.5,
-                "passing": null,
+                "passing": [
+                  7,
+                  7
+                ],
                 "horseId": "1"
               }
             ],
@@ -19155,7 +19548,7 @@
             }
           ],
           "result": {
-            "updatedAt": "2026-12-14T00:41:27.820Z",
+            "updatedAt": "2026-12-14T15:21:18.181Z",
             "winnerHorseId": "4",
             "winnerHorseName": "ホールドザデイ",
             "top3HorseIds": [
@@ -19180,7 +19573,12 @@
                 "margin": "",
                 "popularity": 1,
                 "odds": 2.3,
-                "passing": null,
+                "passing": [
+                  2,
+                  4,
+                  3,
+                  2
+                ],
                 "horseId": "4"
               },
               {
@@ -19194,7 +19592,12 @@
                 "margin": "クビ",
                 "popularity": 4,
                 "odds": 8,
-                "passing": null,
+                "passing": [
+                  15,
+                  15,
+                  15,
+                  14
+                ],
                 "horseId": "13"
               },
               {
@@ -19208,7 +19611,12 @@
                 "margin": "3/4",
                 "popularity": 5,
                 "odds": 8.7,
-                "passing": null,
+                "passing": [
+                  9,
+                  9,
+                  11,
+                  9
+                ],
                 "horseId": "6"
               },
               {
@@ -19222,7 +19630,12 @@
                 "margin": "クビ",
                 "popularity": 7,
                 "odds": 22.5,
-                "passing": null,
+                "passing": [
+                  7,
+                  7,
+                  7,
+                  7
+                ],
                 "horseId": "2"
               },
               {
@@ -19236,7 +19649,12 @@
                 "margin": "クビ",
                 "popularity": 10,
                 "odds": 69.4,
-                "passing": null,
+                "passing": [
+                  5,
+                  6,
+                  5,
+                  4
+                ],
                 "horseId": "16"
               },
               {
@@ -19250,7 +19668,12 @@
                 "margin": "2",
                 "popularity": 6,
                 "odds": 10.8,
-                "passing": null,
+                "passing": [
+                  16,
+                  16,
+                  16,
+                  16
+                ],
                 "horseId": "10"
               },
               {
@@ -19264,7 +19687,12 @@
                 "margin": "1/2",
                 "popularity": 13,
                 "odds": 101.8,
-                "passing": null,
+                "passing": [
+                  12,
+                  11,
+                  7,
+                  7
+                ],
                 "horseId": "8"
               },
               {
@@ -19278,7 +19706,12 @@
                 "margin": "クビ",
                 "popularity": 9,
                 "odds": 49.9,
-                "passing": null,
+                "passing": [
+                  11,
+                  11,
+                  12,
+                  11
+                ],
                 "horseId": "7"
               },
               {
@@ -19292,7 +19725,12 @@
                 "margin": "1",
                 "popularity": 16,
                 "odds": 470.2,
-                "passing": null,
+                "passing": [
+                  8,
+                  8,
+                  5,
+                  2
+                ],
                 "horseId": "5"
               },
               {
@@ -19306,7 +19744,12 @@
                 "margin": "アタマ",
                 "popularity": 3,
                 "odds": 7,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2,
+                  1
+                ],
                 "horseId": "14"
               },
               {
@@ -19320,7 +19763,12 @@
                 "margin": "1",
                 "popularity": 2,
                 "odds": 4.8,
-                "passing": null,
+                "passing": [
+                  4,
+                  2,
+                  3,
+                  9
+                ],
                 "horseId": "1"
               },
               {
@@ -19334,7 +19782,12 @@
                 "margin": "2",
                 "popularity": 14,
                 "odds": 242.8,
-                "passing": null,
+                "passing": [
+                  5,
+                  5,
+                  7,
+                  11
+                ],
                 "horseId": "9"
               },
               {
@@ -19348,7 +19801,12 @@
                 "margin": "3",
                 "popularity": 8,
                 "odds": 35.5,
-                "passing": null,
+                "passing": [
+                  13,
+                  13,
+                  7,
+                  4
+                ],
                 "horseId": "12"
               },
               {
@@ -19362,7 +19820,12 @@
                 "margin": "2",
                 "popularity": 11,
                 "odds": 84.2,
-                "passing": null,
+                "passing": [
+                  13,
+                  13,
+                  12,
+                  11
+                ],
                 "horseId": "3"
               },
               {
@@ -19376,7 +19839,12 @@
                 "margin": "10",
                 "popularity": 15,
                 "odds": 287.7,
-                "passing": null,
+                "passing": [
+                  9,
+                  10,
+                  12,
+                  15
+                ],
                 "horseId": "11"
               },
               {
@@ -19390,7 +19858,12 @@
                 "margin": "クビ",
                 "popularity": 12,
                 "odds": 90.8,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  1,
+                  4
+                ],
                 "horseId": "15"
               }
             ],
@@ -19946,7 +20419,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-13T12:57:54.968Z",
+            "updatedAt": "2026-12-14T15:21:12.462Z",
             "winnerHorseName": "ポップアップ",
             "top3HorseIds": [],
             "top3HorseNames": [
@@ -19966,7 +20439,12 @@
                 "margin": "",
                 "popularity": 1,
                 "odds": 3,
-                "passing": null
+                "passing": [
+                  3,
+                  3,
+                  2,
+                  2
+                ]
               },
               {
                 "position": 2,
@@ -19979,7 +20457,12 @@
                 "margin": "5",
                 "popularity": 4,
                 "odds": 7.3,
-                "passing": null
+                "passing": [
+                  6,
+                  3,
+                  5,
+                  4
+                ]
               },
               {
                 "position": 3,
@@ -19992,7 +20475,12 @@
                 "margin": "クビ",
                 "popularity": 6,
                 "odds": 9.5,
-                "passing": null
+                "passing": [
+                  2,
+                  3,
+                  2,
+                  2
+                ]
               },
               {
                 "position": 4,
@@ -20005,7 +20493,12 @@
                 "margin": "3.1/2",
                 "popularity": 5,
                 "odds": 9,
-                "passing": null
+                "passing": [
+                  11,
+                  10,
+                  9,
+                  9
+                ]
               },
               {
                 "position": 5,
@@ -20018,7 +20511,12 @@
                 "margin": "4",
                 "popularity": 9,
                 "odds": 48.2,
-                "passing": null
+                "passing": [
+                  9,
+                  8,
+                  7,
+                  7
+                ]
               },
               {
                 "position": 6,
@@ -20031,7 +20529,12 @@
                 "margin": "1/2",
                 "popularity": 2,
                 "odds": 4.4,
-                "passing": null
+                "passing": [
+                  1,
+                  2,
+                  2,
+                  1
+                ]
               },
               {
                 "position": 7,
@@ -20044,7 +20547,12 @@
                 "margin": "1.1/4",
                 "popularity": 8,
                 "odds": 32.2,
-                "passing": null
+                "passing": [
+                  9,
+                  10,
+                  7,
+                  7
+                ]
               },
               {
                 "position": 8,
@@ -20057,7 +20565,12 @@
                 "margin": "3.1/2",
                 "popularity": 10,
                 "odds": 99.2,
-                "passing": null
+                "passing": [
+                  7,
+                  9,
+                  11,
+                  11
+                ]
               },
               {
                 "position": 9,
@@ -20070,7 +20583,12 @@
                 "margin": "1.1/4",
                 "popularity": 11,
                 "odds": 287.2,
-                "passing": null
+                "passing": [
+                  7,
+                  7,
+                  9,
+                  10
+                ]
               },
               {
                 "position": 10,
@@ -20083,7 +20601,12 @@
                 "margin": "10",
                 "popularity": 3,
                 "odds": 5.4,
-                "passing": null
+                "passing": [
+                  5,
+                  6,
+                  6,
+                  5
+                ]
               },
               {
                 "position": 11,
@@ -20096,7 +20619,12 @@
                 "margin": "2.1/2",
                 "popularity": 7,
                 "odds": 10.4,
-                "passing": null
+                "passing": [
+                  3,
+                  1,
+                  1,
+                  5
+                ]
               }
             ],
             "payouts": {
@@ -20587,7 +21115,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-13T12:57:55.178Z",
+            "updatedAt": "2026-12-14T15:21:12.829Z",
             "winnerHorseId": "11",
             "winnerHorseName": "ロイドウェバー",
             "top3HorseIds": [
@@ -20612,7 +21140,12 @@
                 "margin": "",
                 "popularity": 1,
                 "odds": 2.7,
-                "passing": null,
+                "passing": [
+                  10,
+                  11,
+                  10,
+                  11
+                ],
                 "horseId": "11"
               },
               {
@@ -20626,7 +21159,12 @@
                 "margin": "3/4",
                 "popularity": 2,
                 "odds": 3.9,
-                "passing": null,
+                "passing": [
+                  5,
+                  5,
+                  5,
+                  5
+                ],
                 "horseId": "8"
               },
               {
@@ -20640,7 +21178,12 @@
                 "margin": "クビ",
                 "popularity": 7,
                 "odds": 18.1,
-                "passing": null,
+                "passing": [
+                  13,
+                  13,
+                  13,
+                  13
+                ],
                 "horseId": "9"
               },
               {
@@ -20654,7 +21197,12 @@
                 "margin": "2",
                 "popularity": 6,
                 "odds": 12.9,
-                "passing": null,
+                "passing": [
+                  6,
+                  5,
+                  5,
+                  5
+                ],
                 "horseId": "3"
               },
               {
@@ -20668,7 +21216,12 @@
                 "margin": "クビ",
                 "popularity": 3,
                 "odds": 5.6,
-                "passing": null,
+                "passing": [
+                  8,
+                  9,
+                  9,
+                  9
+                ],
                 "horseId": "7"
               },
               {
@@ -20682,7 +21235,12 @@
                 "margin": "アタマ",
                 "popularity": 5,
                 "odds": 11.5,
-                "passing": null,
+                "passing": [
+                  8,
+                  8,
+                  8,
+                  7
+                ],
                 "horseId": "1"
               },
               {
@@ -20696,7 +21254,12 @@
                 "margin": "クビ",
                 "popularity": 4,
                 "odds": 7.4,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
                 "horseId": "13"
               },
               {
@@ -20710,7 +21273,12 @@
                 "margin": "1/2",
                 "popularity": 11,
                 "odds": 141.2,
-                "passing": null,
+                "passing": [
+                  6,
+                  7,
+                  7,
+                  7
+                ],
                 "horseId": "10"
               },
               {
@@ -20724,7 +21292,12 @@
                 "margin": "1/2",
                 "popularity": 9,
                 "odds": 43.5,
-                "passing": null,
+                "passing": [
+                  12,
+                  11,
+                  12,
+                  12
+                ],
                 "horseId": "5"
               },
               {
@@ -20739,6 +21312,7 @@
                 "popularity": 8,
                 "odds": 22.1,
                 "passing": [
+                  10,
                   9,
                   10,
                   9
@@ -20756,7 +21330,12 @@
                 "margin": "1.1/4",
                 "popularity": 12,
                 "odds": 177.4,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  3,
+                  3
+                ],
                 "horseId": "4"
               },
               {
@@ -20770,7 +21349,12 @@
                 "margin": "3/4",
                 "popularity": 10,
                 "odds": 49.1,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2,
+                  2
+                ],
                 "horseId": "12"
               },
               {
@@ -20785,6 +21369,7 @@
                 "popularity": 13,
                 "odds": 338.6,
                 "passing": [
+                  3,
                   3,
                   3,
                   3
@@ -21440,7 +22025,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-13T12:57:55.565Z",
+            "updatedAt": "2026-12-14T15:21:13.781Z",
             "winnerHorseId": "12",
             "winnerHorseName": "ライヒスアドラー",
             "top3HorseIds": [
@@ -21465,7 +22050,12 @@
                 "margin": "",
                 "popularity": 2,
                 "odds": 4.2,
-                "passing": null,
+                "passing": [
+                  7,
+                  8,
+                  4,
+                  3
+                ],
                 "horseId": "12"
               },
               {
@@ -21479,7 +22069,12 @@
                 "margin": "1.3/4",
                 "popularity": 16,
                 "odds": 104,
-                "passing": null,
+                "passing": [
+                  15,
+                  15,
+                  15,
+                  14
+                ],
                 "horseId": "10"
               },
               {
@@ -21493,7 +22088,12 @@
                 "margin": "クビ",
                 "popularity": 12,
                 "odds": 55,
-                "passing": null,
+                "passing": [
+                  14,
+                  14,
+                  12,
+                  12
+                ],
                 "horseId": "1"
               },
               {
@@ -21507,7 +22107,12 @@
                 "margin": "クビ",
                 "popularity": 6,
                 "odds": 10.1,
-                "passing": null,
+                "passing": [
+                  12,
+                  12,
+                  12,
+                  12
+                ],
                 "horseId": "2"
               },
               {
@@ -21521,7 +22126,12 @@
                 "margin": "アタマ",
                 "popularity": 9,
                 "odds": 35.3,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
                 "horseId": "8"
               },
               {
@@ -21535,7 +22145,12 @@
                 "margin": "クビ",
                 "popularity": 5,
                 "odds": 9,
-                "passing": null,
+                "passing": [
+                  9,
+                  8,
+                  9,
+                  7
+                ],
                 "horseId": "5"
               },
               {
@@ -21549,7 +22164,12 @@
                 "margin": "クビ",
                 "popularity": 4,
                 "odds": 7,
-                "passing": null,
+                "passing": [
+                  4,
+                  4,
+                  4,
+                  3
+                ],
                 "horseId": "6"
               },
               {
@@ -21563,7 +22183,12 @@
                 "margin": "ハナ",
                 "popularity": 8,
                 "odds": 22,
-                "passing": null,
+                "passing": [
+                  7,
+                  7,
+                  7,
+                  7
+                ],
                 "horseId": "11"
               },
               {
@@ -21577,7 +22202,12 @@
                 "margin": "ハナ",
                 "popularity": 1,
                 "odds": 3.9,
-                "passing": null,
+                "passing": [
+                  4,
+                  4,
+                  7,
+                  7
+                ],
                 "horseId": "7"
               },
               {
@@ -21591,7 +22221,12 @@
                 "margin": "アタマ",
                 "popularity": 3,
                 "odds": 6.1,
-                "passing": null,
+                "passing": [
+                  11,
+                  11,
+                  11,
+                  10
+                ],
                 "horseId": "17"
               },
               {
@@ -21605,7 +22240,12 @@
                 "margin": "1",
                 "popularity": 11,
                 "odds": 48.4,
-                "passing": null,
+                "passing": [
+                  17,
+                  17,
+                  17,
+                  17
+                ],
                 "horseId": "15"
               },
               {
@@ -21619,7 +22259,12 @@
                 "margin": "1.1/4",
                 "popularity": 10,
                 "odds": 47.3,
-                "passing": null,
+                "passing": [
+                  4,
+                  4,
+                  2,
+                  2
+                ],
                 "horseId": "18"
               },
               {
@@ -21633,7 +22278,12 @@
                 "margin": "1.1/4",
                 "popularity": 7,
                 "odds": 18.5,
-                "passing": null,
+                "passing": [
+                  9,
+                  8,
+                  9,
+                  10
+                ],
                 "horseId": "3"
               },
               {
@@ -21648,6 +22298,7 @@
                 "popularity": 15,
                 "odds": 78.9,
                 "passing": [
+                  12,
                   13,
                   14,
                   14
@@ -21665,7 +22316,12 @@
                 "margin": "クビ",
                 "popularity": 13,
                 "odds": 61.1,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  4,
+                  6
+                ],
                 "horseId": "14"
               },
               {
@@ -21679,7 +22335,12 @@
                 "margin": "3/4",
                 "popularity": 17,
                 "odds": 211.4,
-                "passing": null,
+                "passing": [
+                  18,
+                  18,
+                  18,
+                  18
+                ],
                 "horseId": "4"
               },
               {
@@ -21693,7 +22354,12 @@
                 "margin": "2",
                 "popularity": 14,
                 "odds": 67.3,
-                "passing": null,
+                "passing": [
+                  16,
+                  16,
+                  16,
+                  14
+                ],
                 "horseId": "13"
               },
               {
@@ -21707,7 +22373,12 @@
                 "margin": "3.1/2",
                 "popularity": 18,
                 "odds": 445.1,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2,
+                  3
+                ],
                 "horseId": "16"
               }
             ],
@@ -22294,7 +22965,7 @@
             }
           ],
           "result": {
-            "updatedAt": "2026-12-13T12:57:56.341Z",
+            "updatedAt": "2026-12-14T15:21:14.558Z",
             "winnerHorseId": "14",
             "winnerHorseName": "ワイドグンサ",
             "top3HorseIds": [
@@ -22319,7 +22990,10 @@
                 "margin": "",
                 "popularity": 4,
                 "odds": 6.7,
-                "passing": null,
+                "passing": [
+                  4,
+                  4
+                ],
                 "horseId": "14"
               },
               {
@@ -22333,7 +23007,10 @@
                 "margin": "1",
                 "popularity": 2,
                 "odds": 3.9,
-                "passing": null,
+                "passing": [
+                  4,
+                  7
+                ],
                 "horseId": "3"
               },
               {
@@ -22347,7 +23024,10 @@
                 "margin": "クビ",
                 "popularity": 11,
                 "odds": 65.8,
-                "passing": null,
+                "passing": [
+                  8,
+                  8
+                ],
                 "horseId": "8"
               },
               {
@@ -22361,7 +23041,10 @@
                 "margin": "1.1/4",
                 "popularity": 3,
                 "odds": 5.5,
-                "passing": null,
+                "passing": [
+                  2,
+                  2
+                ],
                 "horseId": "12"
               },
               {
@@ -22375,7 +23058,10 @@
                 "margin": "1/2",
                 "popularity": 1,
                 "odds": 3.4,
-                "passing": null,
+                "passing": [
+                  12,
+                  11
+                ],
                 "horseId": "5"
               },
               {
@@ -22389,7 +23075,10 @@
                 "margin": "1.1/2",
                 "popularity": 14,
                 "odds": 141.8,
-                "passing": null,
+                "passing": [
+                  14,
+                  15
+                ],
                 "horseId": "7"
               },
               {
@@ -22403,7 +23092,10 @@
                 "margin": "1/2",
                 "popularity": 8,
                 "odds": 31.4,
-                "passing": null,
+                "passing": [
+                  14,
+                  14
+                ],
                 "horseId": "10"
               },
               {
@@ -22417,7 +23109,10 @@
                 "margin": "クビ",
                 "popularity": 5,
                 "odds": 7.2,
-                "passing": null,
+                "passing": [
+                  8,
+                  8
+                ],
                 "horseId": "15"
               },
               {
@@ -22431,7 +23126,10 @@
                 "margin": "アタマ",
                 "popularity": 7,
                 "odds": 23.9,
-                "passing": null,
+                "passing": [
+                  4,
+                  4
+                ],
                 "horseId": "2"
               },
               {
@@ -22445,7 +23143,10 @@
                 "margin": "クビ",
                 "popularity": 15,
                 "odds": 445.8,
-                "passing": null,
+                "passing": [
+                  10,
+                  8
+                ],
                 "horseId": "6"
               },
               {
@@ -22459,7 +23160,10 @@
                 "margin": "クビ",
                 "popularity": 6,
                 "odds": 17.1,
-                "passing": null,
+                "passing": [
+                  12,
+                  11
+                ],
                 "horseId": "9"
               },
               {
@@ -22473,7 +23177,10 @@
                 "margin": "クビ",
                 "popularity": 9,
                 "odds": 33.5,
-                "passing": null,
+                "passing": [
+                  10,
+                  11
+                ],
                 "horseId": "13"
               },
               {
@@ -22487,7 +23194,10 @@
                 "margin": "2",
                 "popularity": 12,
                 "odds": 69.7,
-                "passing": null,
+                "passing": [
+                  2,
+                  2
+                ],
                 "horseId": "16"
               },
               {
@@ -22501,7 +23211,10 @@
                 "margin": "3",
                 "popularity": 16,
                 "odds": 637.7,
-                "passing": null,
+                "passing": [
+                  16,
+                  16
+                ],
                 "horseId": "11"
               },
               {
@@ -22515,7 +23228,10 @@
                 "margin": "クビ",
                 "popularity": 13,
                 "odds": 78.8,
-                "passing": null,
+                "passing": [
+                  4,
+                  4
+                ],
                 "horseId": "1"
               },
               {
@@ -22529,7 +23245,10 @@
                 "margin": "9",
                 "popularity": 10,
                 "odds": 34.6,
-                "passing": null,
+                "passing": [
+                  1,
+                  1
+                ],
                 "horseId": "4"
               }
             ],
@@ -23149,7 +23868,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-14T00:41:28.070Z",
+            "updatedAt": "2026-12-14T15:21:18.395Z",
             "winnerHorseId": "2",
             "winnerHorseName": "ダイチノナポリ",
             "top3HorseIds": [
@@ -23174,7 +23893,12 @@
                 "margin": "",
                 "popularity": 1,
                 "odds": 2.4,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2,
+                  2
+                ],
                 "horseId": "2"
               },
               {
@@ -23188,7 +23912,12 @@
                 "margin": "クビ",
                 "popularity": 3,
                 "odds": 5.4,
-                "passing": null,
+                "passing": [
+                  13,
+                  14,
+                  12,
+                  11
+                ],
                 "horseId": "5"
               },
               {
@@ -23202,7 +23931,12 @@
                 "margin": "1",
                 "popularity": 8,
                 "odds": 29.5,
-                "passing": null,
+                "passing": [
+                  9,
+                  7,
+                  1,
+                  1
+                ],
                 "horseId": "13"
               },
               {
@@ -23216,7 +23950,12 @@
                 "margin": "3/4",
                 "popularity": 7,
                 "odds": 26.3,
-                "passing": null,
+                "passing": [
+                  8,
+                  7,
+                  8,
+                  7
+                ],
                 "horseId": "11"
               },
               {
@@ -23230,7 +23969,12 @@
                 "margin": "1.1/4",
                 "popularity": 12,
                 "odds": 48.6,
-                "passing": null,
+                "passing": [
+                  13,
+                  13,
+                  11,
+                  9
+                ],
                 "horseId": "12"
               },
               {
@@ -23244,7 +23988,12 @@
                 "margin": "アタマ",
                 "popularity": 5,
                 "odds": 11.7,
-                "passing": null,
+                "passing": [
+                  5,
+                  4,
+                  3,
+                  3
+                ],
                 "horseId": "3"
               },
               {
@@ -23258,7 +24007,12 @@
                 "margin": "1.3/4",
                 "popularity": 4,
                 "odds": 9.3,
-                "passing": null,
+                "passing": [
+                  4,
+                  4,
+                  8,
+                  3
+                ],
                 "horseId": "4"
               },
               {
@@ -23272,7 +24026,12 @@
                 "margin": "クビ",
                 "popularity": 2,
                 "odds": 4.9,
-                "passing": null,
+                "passing": [
+                  9,
+                  10,
+                  15,
+                  13
+                ],
                 "horseId": "9"
               },
               {
@@ -23286,7 +24045,12 @@
                 "margin": "ハナ",
                 "popularity": 13,
                 "odds": 82.9,
-                "passing": null,
+                "passing": [
+                  11,
+                  10,
+                  12,
+                  11
+                ],
                 "horseId": "15"
               },
               {
@@ -23300,7 +24064,12 @@
                 "margin": "3/4",
                 "popularity": 16,
                 "odds": 302.6,
-                "passing": null,
+                "passing": [
+                  5,
+                  4,
+                  6,
+                  7
+                ],
                 "horseId": "14"
               },
               {
@@ -23314,7 +24083,12 @@
                 "margin": "1/2",
                 "popularity": 11,
                 "odds": 37.4,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  3,
+                  3
+                ],
                 "horseId": "8"
               },
               {
@@ -23328,7 +24102,12 @@
                 "margin": "3/4",
                 "popularity": 10,
                 "odds": 35.8,
-                "passing": null,
+                "passing": [
+                  15,
+                  15,
+                  8,
+                  9
+                ],
                 "horseId": "10"
               },
               {
@@ -23342,7 +24121,12 @@
                 "margin": "クビ",
                 "popularity": 14,
                 "odds": 87.4,
-                "passing": null,
+                "passing": [
+                  16,
+                  16,
+                  15,
+                  14
+                ],
                 "horseId": "16"
               },
               {
@@ -23356,7 +24140,12 @@
                 "margin": "3/4",
                 "popularity": 9,
                 "odds": 33,
-                "passing": null,
+                "passing": [
+                  12,
+                  10,
+                  6,
+                  6
+                ],
                 "horseId": "7"
               },
               {
@@ -23370,7 +24159,12 @@
                 "margin": "クビ",
                 "popularity": 17,
                 "odds": 445.9,
-                "passing": null,
+                "passing": [
+                  16,
+                  16,
+                  17,
+                  15
+                ],
                 "horseId": "6"
               },
               {
@@ -23384,7 +24178,12 @@
                 "margin": "2.1/2",
                 "popularity": 6,
                 "odds": 19.4,
-                "passing": null,
+                "passing": [
+                  5,
+                  9,
+                  12,
+                  15
+                ],
                 "horseId": "1"
               },
               {
@@ -23398,7 +24197,12 @@
                 "margin": "大",
                 "popularity": 15,
                 "odds": 266.2,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  3,
+                  17
+                ],
                 "horseId": "17"
               }
             ],
@@ -23954,7 +24758,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-14T00:41:28.268Z",
+            "updatedAt": "2026-12-14T15:21:18.746Z",
             "winnerHorseId": "7",
             "winnerHorseName": "ルーナディサングエ",
             "top3HorseIds": [
@@ -23979,7 +24783,12 @@
                 "margin": "",
                 "popularity": 3,
                 "odds": 5.2,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
                 "horseId": "7"
               },
               {
@@ -23993,7 +24802,12 @@
                 "margin": "1/2",
                 "popularity": 2,
                 "odds": 3.4,
-                "passing": null,
+                "passing": [
+                  12,
+                  12,
+                  2,
+                  2
+                ],
                 "horseId": "10"
               },
               {
@@ -24007,7 +24821,12 @@
                 "margin": "5",
                 "popularity": 1,
                 "odds": 2.8,
-                "passing": null,
+                "passing": [
+                  5,
+                  6,
+                  3,
+                  3
+                ],
                 "horseId": "13"
               },
               {
@@ -24021,7 +24840,12 @@
                 "margin": "1/2",
                 "popularity": 8,
                 "odds": 37.4,
-                "passing": null,
+                "passing": [
+                  8,
+                  8,
+                  7,
+                  5
+                ],
                 "horseId": "4"
               },
               {
@@ -24035,7 +24859,12 @@
                 "margin": "クビ",
                 "popularity": 13,
                 "odds": 79.5,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  3,
+                  3
+                ],
                 "horseId": "11"
               },
               {
@@ -24049,7 +24878,12 @@
                 "margin": "1.1/2",
                 "popularity": 7,
                 "odds": 24.8,
-                "passing": null,
+                "passing": [
+                  12,
+                  13,
+                  14,
+                  14
+                ],
                 "horseId": "1"
               },
               {
@@ -24063,7 +24897,12 @@
                 "margin": "ハナ",
                 "popularity": 6,
                 "odds": 13.5,
-                "passing": null,
+                "passing": [
+                  9,
+                  9,
+                  10,
+                  9
+                ],
                 "horseId": "3"
               },
               {
@@ -24077,7 +24916,12 @@
                 "margin": "1/2",
                 "popularity": 10,
                 "odds": 59.5,
-                "passing": null,
+                "passing": [
+                  5,
+                  6,
+                  10,
+                  11
+                ],
                 "horseId": "5"
               },
               {
@@ -24091,7 +24935,12 @@
                 "margin": "1",
                 "popularity": 15,
                 "odds": 214.7,
-                "passing": null,
+                "passing": [
+                  5,
+                  5,
+                  5,
+                  5
+                ],
                 "horseId": "15"
               },
               {
@@ -24105,7 +24954,12 @@
                 "margin": "1/2",
                 "popularity": 11,
                 "odds": 64,
-                "passing": null,
+                "passing": [
+                  9,
+                  9,
+                  7,
+                  5
+                ],
                 "horseId": "12"
               },
               {
@@ -24119,7 +24973,12 @@
                 "margin": "1.1/2",
                 "popularity": 5,
                 "odds": 12.7,
-                "passing": null,
+                "passing": [
+                  12,
+                  14,
+                  10,
+                  9
+                ],
                 "horseId": "6"
               },
               {
@@ -24133,7 +24992,12 @@
                 "margin": "2",
                 "popularity": 4,
                 "odds": 9.4,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  7,
+                  11
+                ],
                 "horseId": "2"
               },
               {
@@ -24147,7 +25011,12 @@
                 "margin": "クビ",
                 "popularity": 9,
                 "odds": 40.6,
-                "passing": null,
+                "passing": [
+                  11,
+                  11,
+                  10,
+                  13
+                ],
                 "horseId": "9"
               },
               {
@@ -24161,7 +25030,12 @@
                 "margin": "ハナ",
                 "popularity": 12,
                 "odds": 79.2,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  5,
+                  8
+                ],
                 "horseId": "14"
               },
               {
@@ -24175,7 +25049,12 @@
                 "margin": "4",
                 "popularity": 14,
                 "odds": 125.8,
-                "passing": null,
+                "passing": [
+                  15,
+                  14,
+                  15,
+                  15
+                ],
                 "horseId": "8"
               }
             ],
@@ -24603,7 +25482,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-14T00:41:29.046Z",
+            "updatedAt": "2026-12-14T15:21:18.951Z",
             "winnerHorseId": "8",
             "winnerHorseName": "ノクナレア",
             "top3HorseIds": [
@@ -24628,7 +25507,10 @@
                 "margin": "",
                 "popularity": 2,
                 "odds": 4,
-                "passing": null,
+                "passing": [
+                  3,
+                  3
+                ],
                 "horseId": "8"
               },
               {
@@ -24642,7 +25524,10 @@
                 "margin": "1",
                 "popularity": 10,
                 "odds": 37.1,
-                "passing": null,
+                "passing": [
+                  2,
+                  2
+                ],
                 "horseId": "7"
               },
               {
@@ -24656,7 +25541,10 @@
                 "margin": "1/2",
                 "popularity": 7,
                 "odds": 24.2,
-                "passing": null,
+                "passing": [
+                  1,
+                  1
+                ],
                 "horseId": "4"
               },
               {
@@ -24670,7 +25558,10 @@
                 "margin": "アタマ",
                 "popularity": 6,
                 "odds": 12.7,
-                "passing": null,
+                "passing": [
+                  5,
+                  5
+                ],
                 "horseId": "3"
               },
               {
@@ -24684,7 +25575,10 @@
                 "margin": "クビ",
                 "popularity": 11,
                 "odds": 41.1,
-                "passing": null,
+                "passing": [
+                  3,
+                  3
+                ],
                 "horseId": "2"
               },
               {
@@ -24698,7 +25592,10 @@
                 "margin": "1.1/4",
                 "popularity": 3,
                 "odds": 5,
-                "passing": null,
+                "passing": [
+                  5,
+                  5
+                ],
                 "horseId": "11"
               },
               {
@@ -24712,7 +25609,10 @@
                 "margin": "1/2",
                 "popularity": 1,
                 "odds": 3.6,
-                "passing": null,
+                "passing": [
+                  7,
+                  7
+                ],
                 "horseId": "9"
               },
               {
@@ -24726,7 +25626,10 @@
                 "margin": "クビ",
                 "popularity": 9,
                 "odds": 36.1,
-                "passing": null,
+                "passing": [
+                  11,
+                  11
+                ],
                 "horseId": "6"
               },
               {
@@ -24740,7 +25643,10 @@
                 "margin": "アタマ",
                 "popularity": 5,
                 "odds": 7.3,
-                "passing": null,
+                "passing": [
+                  10,
+                  9
+                ],
                 "horseId": "5"
               },
               {
@@ -24754,7 +25660,10 @@
                 "margin": "1.1/2",
                 "popularity": 8,
                 "odds": 26.6,
-                "passing": null,
+                "passing": [
+                  7,
+                  7
+                ],
                 "horseId": "1"
               },
               {
@@ -24768,7 +25677,10 @@
                 "margin": "3/4",
                 "popularity": 4,
                 "odds": 6.3,
-                "passing": null,
+                "passing": [
+                  7,
+                  9
+                ],
                 "horseId": "10"
               }
             ],
@@ -25323,7 +26235,7 @@
             }
           ],
           "result": {
-            "updatedAt": "2026-12-14T00:41:29.373Z",
+            "updatedAt": "2026-12-14T15:21:19.141Z",
             "winnerHorseId": "15",
             "winnerHorseName": "コレオシークエンス",
             "top3HorseIds": [
@@ -25348,7 +26260,11 @@
                 "margin": "",
                 "popularity": 1,
                 "odds": 2.4,
-                "passing": null,
+                "passing": [
+                  5,
+                  2,
+                  2
+                ],
                 "horseId": "15"
               },
               {
@@ -25362,7 +26278,11 @@
                 "margin": "1.1/4",
                 "popularity": 2,
                 "odds": 4.3,
-                "passing": null,
+                "passing": [
+                  15,
+                  14,
+                  12
+                ],
                 "horseId": "1"
               },
               {
@@ -25376,7 +26296,11 @@
                 "margin": "3/4",
                 "popularity": 7,
                 "odds": 16.8,
-                "passing": null,
+                "passing": [
+                  9,
+                  11,
+                  11
+                ],
                 "horseId": "2"
               },
               {
@@ -25390,7 +26314,11 @@
                 "margin": "1/2",
                 "popularity": 4,
                 "odds": 9.9,
-                "passing": null,
+                "passing": [
+                  2,
+                  4,
+                  4
+                ],
                 "horseId": "3"
               },
               {
@@ -25404,7 +26332,11 @@
                 "margin": "1",
                 "popularity": 9,
                 "odds": 35.2,
-                "passing": null,
+                "passing": [
+                  9,
+                  14,
+                  12
+                ],
                 "horseId": "9"
               },
               {
@@ -25418,7 +26350,11 @@
                 "margin": "ハナ",
                 "popularity": 6,
                 "odds": 13.4,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  1
+                ],
                 "horseId": "5"
               },
               {
@@ -25432,7 +26368,11 @@
                 "margin": "クビ",
                 "popularity": 11,
                 "odds": 99.6,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2
+                ],
                 "horseId": "10"
               },
               {
@@ -25446,7 +26386,11 @@
                 "margin": "クビ",
                 "popularity": 3,
                 "odds": 5.9,
-                "passing": null,
+                "passing": [
+                  14,
+                  9,
+                  8
+                ],
                 "horseId": "6"
               },
               {
@@ -25460,7 +26404,11 @@
                 "margin": "アタマ",
                 "popularity": 5,
                 "odds": 11,
-                "passing": null,
+                "passing": [
+                  4,
+                  4,
+                  5
+                ],
                 "horseId": "8"
               },
               {
@@ -25474,7 +26422,11 @@
                 "margin": "クビ",
                 "popularity": 12,
                 "odds": 118,
-                "passing": null,
+                "passing": [
+                  5,
+                  4,
+                  5
+                ],
                 "horseId": "7"
               },
               {
@@ -25488,7 +26440,11 @@
                 "margin": "1/2",
                 "popularity": 13,
                 "odds": 144.2,
-                "passing": null,
+                "passing": [
+                  5,
+                  7,
+                  7
+                ],
                 "horseId": "4"
               },
               {
@@ -25502,7 +26458,11 @@
                 "margin": "3/4",
                 "popularity": 10,
                 "odds": 49.1,
-                "passing": null,
+                "passing": [
+                  9,
+                  9,
+                  8
+                ],
                 "horseId": "11"
               },
               {
@@ -25516,7 +26476,11 @@
                 "margin": "1/2",
                 "popularity": 14,
                 "odds": 184.9,
-                "passing": null,
+                "passing": [
+                  5,
+                  7,
+                  8
+                ],
                 "horseId": "14"
               },
               {
@@ -25530,7 +26494,11 @@
                 "margin": "2.1/2",
                 "popularity": 8,
                 "odds": 31.1,
-                "passing": null,
+                "passing": [
+                  9,
+                  11,
+                  12
+                ],
                 "horseId": "13"
               },
               {
@@ -25544,7 +26512,11 @@
                 "margin": "1.1/2",
                 "popularity": 15,
                 "odds": 292.6,
-                "passing": null,
+                "passing": [
+                  9,
+                  11,
+                  12
+                ],
                 "horseId": "12"
               }
             ],
@@ -25972,7 +26944,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-13T12:57:57.104Z",
+            "updatedAt": "2026-12-14T15:21:14.766Z",
             "winnerHorseId": "11",
             "winnerHorseName": "ガリアルダ",
             "top3HorseIds": [
@@ -25997,7 +26969,12 @@
                 "margin": "",
                 "popularity": 2,
                 "odds": 4.2,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
                 "horseId": "11"
               },
               {
@@ -26011,7 +26988,12 @@
                 "margin": "1/2",
                 "popularity": 3,
                 "odds": 5,
-                "passing": null,
+                "passing": [
+                  8,
+                  8,
+                  9,
+                  8
+                ],
                 "horseId": "5"
               },
               {
@@ -26025,7 +27007,12 @@
                 "margin": "1",
                 "popularity": 7,
                 "odds": 26.4,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  3,
+                  4
+                ],
                 "horseId": "10"
               },
               {
@@ -26039,7 +27026,12 @@
                 "margin": "1",
                 "popularity": 6,
                 "odds": 9.5,
-                "passing": null,
+                "passing": [
+                  9,
+                  9,
+                  6,
+                  6
+                ],
                 "horseId": "6"
               },
               {
@@ -26054,6 +27046,7 @@
                 "popularity": 4,
                 "odds": 5.3,
                 "passing": [
+                  10,
                   11,
                   11,
                   11
@@ -26071,7 +27064,12 @@
                 "margin": "ハナ",
                 "popularity": 5,
                 "odds": 6,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2,
+                  2
+                ],
                 "horseId": "9"
               },
               {
@@ -26085,7 +27083,12 @@
                 "margin": "3/4",
                 "popularity": 10,
                 "odds": 81,
-                "passing": null,
+                "passing": [
+                  4,
+                  4,
+                  6,
+                  8
+                ],
                 "horseId": "4"
               },
               {
@@ -26099,7 +27102,12 @@
                 "margin": "2",
                 "popularity": 11,
                 "odds": 121.8,
-                "passing": null,
+                "passing": [
+                  7,
+                  7,
+                  9,
+                  10
+                ],
                 "horseId": "3"
               },
               {
@@ -26113,7 +27121,12 @@
                 "margin": "2.1/2",
                 "popularity": 8,
                 "odds": 34.7,
-                "passing": null,
+                "passing": [
+                  10,
+                  9,
+                  3,
+                  4
+                ],
                 "horseId": "2"
               },
               {
@@ -26127,7 +27140,12 @@
                 "margin": "1/2",
                 "popularity": 9,
                 "odds": 57,
-                "passing": null,
+                "passing": [
+                  6,
+                  6,
+                  6,
+                  6
+                ],
                 "horseId": "7"
               },
               {
@@ -26141,7 +27159,12 @@
                 "margin": "ハナ",
                 "popularity": 1,
                 "odds": 3.9,
-                "passing": null,
+                "passing": [
+                  4,
+                  4,
+                  3,
+                  2
+                ],
                 "horseId": "8"
               }
             ],
@@ -26537,7 +27560,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-13T12:57:57.987Z",
+            "updatedAt": "2026-12-14T15:21:15.650Z",
             "winnerHorseId": "4",
             "winnerHorseName": "メイショウジンライ",
             "top3HorseIds": [
@@ -26562,7 +27585,12 @@
                 "margin": "",
                 "popularity": 3,
                 "odds": 5.9,
-                "passing": null,
+                "passing": [
+                  5,
+                  5,
+                  3,
+                  3
+                ],
                 "horseId": "4"
               },
               {
@@ -26576,7 +27604,12 @@
                 "margin": "3/4",
                 "popularity": 2,
                 "odds": 4,
-                "passing": null,
+                "passing": [
+                  9,
+                  9,
+                  9,
+                  6
+                ],
                 "horseId": "7"
               },
               {
@@ -26590,7 +27623,12 @@
                 "margin": "2",
                 "popularity": 5,
                 "odds": 9.9,
-                "passing": null,
+                "passing": [
+                  6,
+                  6,
+                  6,
+                  6
+                ],
                 "horseId": "5"
               },
               {
@@ -26604,7 +27642,12 @@
                 "margin": "クビ",
                 "popularity": 4,
                 "odds": 6.4,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2,
+                  2
+                ],
                 "horseId": "8"
               },
               {
@@ -26618,7 +27661,12 @@
                 "margin": "1",
                 "popularity": 7,
                 "odds": 18.2,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
                 "horseId": "10"
               },
               {
@@ -26632,7 +27680,12 @@
                 "margin": "3/4",
                 "popularity": 1,
                 "odds": 2.6,
-                "passing": null,
+                "passing": [
+                  6,
+                  6,
+                  6,
+                  6
+                ],
                 "horseId": "3"
               },
               {
@@ -26646,7 +27699,12 @@
                 "margin": "3/4",
                 "popularity": 6,
                 "odds": 17,
-                "passing": null,
+                "passing": [
+                  8,
+                  8,
+                  8,
+                  9
+                ],
                 "horseId": "1"
               },
               {
@@ -26660,7 +27718,12 @@
                 "margin": "3.1/2",
                 "popularity": 9,
                 "odds": 53.7,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  3,
+                  3
+                ],
                 "horseId": "2"
               },
               {
@@ -26674,7 +27737,12 @@
                 "margin": "2.1/2",
                 "popularity": 8,
                 "odds": 18.6,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  3,
+                  3
+                ],
                 "horseId": "9"
               },
               {
@@ -26688,7 +27756,12 @@
                 "margin": "5",
                 "popularity": 10,
                 "odds": 96.8,
-                "passing": null,
+                "passing": [
+                  10,
+                  10,
+                  10,
+                  10
+                ],
                 "horseId": "6"
               }
             ],
@@ -27276,7 +28349,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-13T12:57:58.173Z",
+            "updatedAt": "2026-12-14T15:21:16.004Z",
             "winnerHorseId": "10",
             "winnerHorseName": "ヤマニンサンパ",
             "top3HorseIds": [
@@ -27301,7 +28374,10 @@
                 "margin": "",
                 "popularity": 7,
                 "odds": 13.3,
-                "passing": null,
+                "passing": [
+                  8,
+                  7
+                ],
                 "horseId": "10"
               },
               {
@@ -27315,7 +28391,10 @@
                 "margin": "1.1/4",
                 "popularity": 5,
                 "odds": 8.9,
-                "passing": null,
+                "passing": [
+                  2,
+                  2
+                ],
                 "horseId": "12"
               },
               {
@@ -27329,7 +28408,10 @@
                 "margin": "クビ",
                 "popularity": 4,
                 "odds": 5.6,
-                "passing": null,
+                "passing": [
+                  11,
+                  10
+                ],
                 "horseId": "15"
               },
               {
@@ -27343,7 +28425,10 @@
                 "margin": "クビ",
                 "popularity": 9,
                 "odds": 24.1,
-                "passing": null,
+                "passing": [
+                  10,
+                  10
+                ],
                 "horseId": "3"
               },
               {
@@ -27357,7 +28442,10 @@
                 "margin": "1/2",
                 "popularity": 3,
                 "odds": 5.1,
-                "passing": null,
+                "passing": [
+                  3,
+                  4
+                ],
                 "horseId": "8"
               },
               {
@@ -27371,7 +28459,10 @@
                 "margin": "アタマ",
                 "popularity": 6,
                 "odds": 10.4,
-                "passing": null,
+                "passing": [
+                  1,
+                  1
+                ],
                 "horseId": "16"
               },
               {
@@ -27385,7 +28476,10 @@
                 "margin": "アタマ",
                 "popularity": 1,
                 "odds": 4.6,
-                "passing": null,
+                "passing": [
+                  6,
+                  7
+                ],
                 "horseId": "4"
               },
               {
@@ -27399,7 +28493,10 @@
                 "margin": "3/4",
                 "popularity": 2,
                 "odds": 5.1,
-                "passing": null,
+                "passing": [
+                  5,
+                  4
+                ],
                 "horseId": "6"
               },
               {
@@ -27413,7 +28510,10 @@
                 "margin": "1",
                 "popularity": 8,
                 "odds": 23.4,
-                "passing": null,
+                "passing": [
+                  12,
+                  10
+                ],
                 "horseId": "11"
               },
               {
@@ -27427,7 +28527,10 @@
                 "margin": "1/2",
                 "popularity": 12,
                 "odds": 66.1,
-                "passing": null,
+                "passing": [
+                  16,
+                  16
+                ],
                 "horseId": "2"
               },
               {
@@ -27441,7 +28544,10 @@
                 "margin": "ハナ",
                 "popularity": 15,
                 "odds": 163.4,
-                "passing": null,
+                "passing": [
+                  14,
+                  14
+                ],
                 "horseId": "14"
               },
               {
@@ -27455,7 +28561,10 @@
                 "margin": "クビ",
                 "popularity": 11,
                 "odds": 58.1,
-                "passing": null,
+                "passing": [
+                  12,
+                  13
+                ],
                 "horseId": "7"
               },
               {
@@ -27469,7 +28578,10 @@
                 "margin": "1.1/4",
                 "popularity": 10,
                 "odds": 27.2,
-                "passing": null,
+                "passing": [
+                  8,
+                  7
+                ],
                 "horseId": "1"
               },
               {
@@ -27483,7 +28595,10 @@
                 "margin": "クビ",
                 "popularity": 14,
                 "odds": 94,
-                "passing": null,
+                "passing": [
+                  6,
+                  4
+                ],
                 "horseId": "9"
               },
               {
@@ -27497,7 +28612,10 @@
                 "margin": "5",
                 "popularity": 16,
                 "odds": 192.7,
-                "passing": null,
+                "passing": [
+                  3,
+                  2
+                ],
                 "horseId": "13"
               },
               {
@@ -27511,7 +28629,10 @@
                 "margin": "6",
                 "popularity": 13,
                 "odds": 73.9,
-                "passing": null,
+                "passing": [
+                  14,
+                  14
+                ],
                 "horseId": "5"
               }
             ],
@@ -27874,7 +28995,7 @@
             }
           ],
           "result": {
-            "updatedAt": "2026-12-13T12:57:58.362Z",
+            "updatedAt": "2026-12-14T15:21:16.534Z",
             "winnerHorseId": "7",
             "winnerHorseName": "コニーアイランド",
             "top3HorseIds": [
@@ -27899,7 +29020,10 @@
                 "margin": "",
                 "popularity": 2,
                 "odds": 3.4,
-                "passing": null,
+                "passing": [
+                  3,
+                  3
+                ],
                 "horseId": "7"
               },
               {
@@ -27913,7 +29037,10 @@
                 "margin": "1.1/4",
                 "popularity": 3,
                 "odds": 4.1,
-                "passing": null,
+                "passing": [
+                  8,
+                  7
+                ],
                 "horseId": "9"
               },
               {
@@ -27927,7 +29054,10 @@
                 "margin": "クビ",
                 "popularity": 4,
                 "odds": 10.4,
-                "passing": null,
+                "passing": [
+                  6,
+                  6
+                ],
                 "horseId": "5"
               },
               {
@@ -27941,7 +29071,10 @@
                 "margin": "3",
                 "popularity": 5,
                 "odds": 13.1,
-                "passing": null,
+                "passing": [
+                  5,
+                  4
+                ],
                 "horseId": "3"
               },
               {
@@ -27955,7 +29088,10 @@
                 "margin": "3/4",
                 "popularity": 1,
                 "odds": 2.2,
-                "passing": null,
+                "passing": [
+                  2,
+                  1
+                ],
                 "horseId": "6"
               },
               {
@@ -27969,7 +29105,10 @@
                 "margin": "3",
                 "popularity": 6,
                 "odds": 21,
-                "passing": null,
+                "passing": [
+                  1,
+                  2
+                ],
                 "horseId": "2"
               },
               {
@@ -27983,7 +29122,10 @@
                 "margin": "1/2",
                 "popularity": 7,
                 "odds": 36.7,
-                "passing": null,
+                "passing": [
+                  4,
+                  4
+                ],
                 "horseId": "4"
               },
               {
@@ -27997,7 +29139,10 @@
                 "margin": "4",
                 "popularity": 9,
                 "odds": 307.5,
-                "passing": null,
+                "passing": [
+                  9,
+                  9
+                ],
                 "horseId": "8"
               },
               {
@@ -28011,7 +29156,10 @@
                 "margin": "大",
                 "popularity": 8,
                 "odds": 43.5,
-                "passing": null,
+                "passing": [
+                  6,
+                  8
+                ],
                 "horseId": "1"
               }
             ],
@@ -28374,7 +29522,7 @@
             }
           ],
           "result": {
-            "updatedAt": "2026-12-14T00:41:29.747Z",
+            "updatedAt": "2026-12-14T15:21:19.340Z",
             "winnerHorseId": "5",
             "winnerHorseName": "カエルム",
             "top3HorseIds": [
@@ -28399,7 +29547,12 @@
                 "margin": "",
                 "popularity": 8,
                 "odds": 122,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
                 "horseId": "5"
               },
               {
@@ -28413,7 +29566,12 @@
                 "margin": "1.1/2",
                 "popularity": 2,
                 "odds": 2.1,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  3,
+                  3
+                ],
                 "horseId": "6"
               },
               {
@@ -28427,7 +29585,12 @@
                 "margin": "3/4",
                 "popularity": 1,
                 "odds": 1.7,
-                "passing": null,
+                "passing": [
+                  9,
+                  5,
+                  5,
+                  5
+                ],
                 "horseId": "1"
               },
               {
@@ -28441,7 +29604,12 @@
                 "margin": "1",
                 "popularity": 6,
                 "odds": 63.2,
-                "passing": null,
+                "passing": [
+                  4,
+                  5,
+                  5,
+                  5
+                ],
                 "horseId": "8"
               },
               {
@@ -28455,7 +29623,12 @@
                 "margin": "1.3/4",
                 "popularity": 7,
                 "odds": 77.4,
-                "passing": null,
+                "passing": [
+                  6,
+                  7,
+                  7,
+                  7
+                ],
                 "horseId": "3"
               },
               {
@@ -28469,7 +29642,12 @@
                 "margin": "1/2",
                 "popularity": 5,
                 "odds": 33.8,
-                "passing": null,
+                "passing": [
+                  4,
+                  3,
+                  3,
+                  3
+                ],
                 "horseId": "2"
               },
               {
@@ -28483,7 +29661,12 @@
                 "margin": "1/2",
                 "popularity": 4,
                 "odds": 15.6,
-                "passing": null,
+                "passing": [
+                  6,
+                  7,
+                  7,
+                  7
+                ],
                 "horseId": "4"
               },
               {
@@ -28497,7 +29680,12 @@
                 "margin": "3/4",
                 "popularity": 9,
                 "odds": 138.2,
-                "passing": null,
+                "passing": [
+                  8,
+                  9,
+                  9,
+                  9
+                ],
                 "horseId": "7"
               },
               {
@@ -28511,7 +29699,12 @@
                 "margin": "3.1/2",
                 "popularity": 3,
                 "odds": 13,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2,
+                  2
+                ],
                 "horseId": "9"
               }
             ],
@@ -28971,7 +30164,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-14T00:41:29.923Z",
+            "updatedAt": "2026-12-14T15:21:19.654Z",
             "winnerHorseId": "10",
             "winnerHorseName": "ボクマダネムイヨ",
             "top3HorseIds": [
@@ -28996,7 +30189,12 @@
                 "margin": "",
                 "popularity": 1,
                 "odds": 3.3,
-                "passing": null,
+                "passing": [
+                  7,
+                  8,
+                  8,
+                  6
+                ],
                 "horseId": "10"
               },
               {
@@ -29010,7 +30208,12 @@
                 "margin": "ハナ",
                 "popularity": 5,
                 "odds": 7.3,
-                "passing": null,
+                "passing": [
+                  4,
+                  4,
+                  4,
+                  3
+                ],
                 "horseId": "4"
               },
               {
@@ -29024,7 +30227,12 @@
                 "margin": "1/2",
                 "popularity": 7,
                 "odds": 23.5,
-                "passing": null,
+                "passing": [
+                  10,
+                  8,
+                  11,
+                  8
+                ],
                 "horseId": "6"
               },
               {
@@ -29038,7 +30246,12 @@
                 "margin": "クビ",
                 "popularity": 4,
                 "odds": 6.7,
-                "passing": null,
+                "passing": [
+                  7,
+                  6,
+                  8,
+                  8
+                ],
                 "horseId": "7"
               },
               {
@@ -29052,7 +30265,12 @@
                 "margin": "3.1/2",
                 "popularity": 2,
                 "odds": 3.6,
-                "passing": null,
+                "passing": [
+                  6,
+                  6,
+                  6,
+                  4
+                ],
                 "horseId": "9"
               },
               {
@@ -29066,7 +30284,12 @@
                 "margin": "3.1/2",
                 "popularity": 6,
                 "odds": 23.1,
-                "passing": null,
+                "passing": [
+                  3,
+                  3,
+                  4,
+                  4
+                ],
                 "horseId": "8"
               },
               {
@@ -29080,7 +30303,12 @@
                 "margin": "1/2",
                 "popularity": 12,
                 "odds": 176.6,
-                "passing": null,
+                "passing": [
+                  10,
+                  11,
+                  1,
+                  1
+                ],
                 "horseId": "11"
               },
               {
@@ -29094,7 +30322,12 @@
                 "margin": "クビ",
                 "popularity": 3,
                 "odds": 4,
-                "passing": null,
+                "passing": [
+                  9,
+                  8,
+                  8,
+                  8
+                ],
                 "horseId": "5"
               },
               {
@@ -29108,7 +30341,12 @@
                 "margin": "ハナ",
                 "popularity": 9,
                 "odds": 80.3,
-                "passing": null,
+                "passing": [
+                  4,
+                  4,
+                  6,
+                  6
+                ],
                 "horseId": "2"
               },
               {
@@ -29122,7 +30360,12 @@
                 "margin": "クビ",
                 "popularity": 8,
                 "odds": 44.8,
-                "passing": null,
+                "passing": [
+                  12,
+                  12,
+                  11,
+                  12
+                ],
                 "horseId": "1"
               },
               {
@@ -29136,7 +30379,12 @@
                 "margin": "1",
                 "popularity": 10,
                 "odds": 85.9,
-                "passing": null,
+                "passing": [
+                  1,
+                  1,
+                  2,
+                  2
+                ],
                 "horseId": "12"
               },
               {
@@ -29150,7 +30398,12 @@
                 "margin": "大",
                 "popularity": 11,
                 "odds": 89.1,
-                "passing": null,
+                "passing": [
+                  2,
+                  2,
+                  2,
+                  8
+                ],
                 "horseId": "3"
               }
             ],
@@ -29802,7 +31055,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-14T00:41:30.857Z",
+            "updatedAt": "2026-12-14T15:21:19.857Z",
             "winnerHorseId": "1",
             "winnerHorseName": "ジーティーマイカ",
             "top3HorseIds": [
@@ -29827,7 +31080,10 @@
                 "margin": "",
                 "popularity": 1,
                 "odds": 2.7,
-                "passing": null,
+                "passing": [
+                  7,
+                  7
+                ],
                 "horseId": "1"
               },
               {
@@ -29841,7 +31097,10 @@
                 "margin": "1/2",
                 "popularity": 6,
                 "odds": 17,
-                "passing": null,
+                "passing": [
+                  14,
+                  13
+                ],
                 "horseId": "5"
               },
               {
@@ -29855,7 +31114,10 @@
                 "margin": "1.1/2",
                 "popularity": 2,
                 "odds": 3.2,
-                "passing": null,
+                "passing": [
+                  5,
+                  5
+                ],
                 "horseId": "9"
               },
               {
@@ -29869,7 +31131,10 @@
                 "margin": "3/4",
                 "popularity": 3,
                 "odds": 7.9,
-                "passing": null,
+                "passing": [
+                  1,
+                  1
+                ],
                 "horseId": "7"
               },
               {
@@ -29883,7 +31148,10 @@
                 "margin": "アタマ",
                 "popularity": 15,
                 "odds": 149,
-                "passing": null,
+                "passing": [
+                  13,
+                  13
+                ],
                 "horseId": "2"
               },
               {
@@ -29897,7 +31165,10 @@
                 "margin": "クビ",
                 "popularity": 12,
                 "odds": 69.7,
-                "passing": null,
+                "passing": [
+                  16,
+                  15
+                ],
                 "horseId": "8"
               },
               {
@@ -29911,7 +31182,10 @@
                 "margin": "3/4",
                 "popularity": 10,
                 "odds": 57.1,
-                "passing": null,
+                "passing": [
+                  7,
+                  9
+                ],
                 "horseId": "6"
               },
               {
@@ -29925,7 +31199,10 @@
                 "margin": "ハナ",
                 "popularity": 18,
                 "odds": 284.4,
-                "passing": null,
+                "passing": [
+                  15,
+                  15
+                ],
                 "horseId": "10"
               },
               {
@@ -29939,7 +31216,10 @@
                 "margin": "ハナ",
                 "popularity": 14,
                 "odds": 113.7,
-                "passing": null,
+                "passing": [
+                  3,
+                  3
+                ],
                 "horseId": "4"
               },
               {
@@ -29953,7 +31233,10 @@
                 "margin": "クビ",
                 "popularity": 5,
                 "odds": 10.8,
-                "passing": null,
+                "passing": [
+                  11,
+                  12
+                ],
                 "horseId": "12"
               },
               {
@@ -29967,7 +31250,10 @@
                 "margin": "1/2",
                 "popularity": 8,
                 "odds": 26.4,
-                "passing": null,
+                "passing": [
+                  2,
+                  2
+                ],
                 "horseId": "13"
               },
               {
@@ -29981,7 +31267,10 @@
                 "margin": "クビ",
                 "popularity": 17,
                 "odds": 239.6,
-                "passing": null,
+                "passing": [
+                  17,
+                  18
+                ],
                 "horseId": "11"
               },
               {
@@ -29995,7 +31284,10 @@
                 "margin": "クビ",
                 "popularity": 7,
                 "odds": 21.6,
-                "passing": null,
+                "passing": [
+                  17,
+                  15
+                ],
                 "horseId": "3"
               },
               {
@@ -30009,7 +31301,10 @@
                 "margin": "1.1/2",
                 "popularity": 4,
                 "odds": 9.3,
-                "passing": null,
+                "passing": [
+                  5,
+                  5
+                ],
                 "horseId": "17"
               },
               {
@@ -30023,7 +31318,10 @@
                 "margin": "1.3/4",
                 "popularity": 11,
                 "odds": 63.4,
-                "passing": null,
+                "passing": [
+                  11,
+                  9
+                ],
                 "horseId": "16"
               },
               {
@@ -30037,7 +31335,10 @@
                 "margin": "1.1/2",
                 "popularity": 16,
                 "odds": 151.5,
-                "passing": null,
+                "passing": [
+                  7,
+                  7
+                ],
                 "horseId": "14"
               },
               {
@@ -30051,7 +31352,10 @@
                 "margin": "1.1/4",
                 "popularity": 13,
                 "odds": 72.7,
-                "passing": null,
+                "passing": [
+                  7,
+                  9
+                ],
                 "horseId": "18"
               },
               {
@@ -30065,7 +31369,10 @@
                 "margin": "5",
                 "popularity": 9,
                 "odds": 44.3,
-                "passing": null,
+                "passing": [
+                  3,
+                  3
+                ],
                 "horseId": "15"
               }
             ],
@@ -30461,7 +31768,7 @@
           ],
           "excludedReason": "INCORRECT_RACE_ID",
           "result": {
-            "updatedAt": "2026-12-14T00:41:31.099Z",
+            "updatedAt": "2026-12-14T15:21:20.044Z",
             "winnerHorseId": "6",
             "winnerHorseName": "アイガーリー",
             "top3HorseIds": [
@@ -30486,7 +31793,10 @@
                 "margin": "",
                 "popularity": 2,
                 "odds": 3,
-                "passing": null,
+                "passing": [
+                  8,
+                  7
+                ],
                 "horseId": "6"
               },
               {
@@ -30500,7 +31810,10 @@
                 "margin": "1/2",
                 "popularity": 1,
                 "odds": 2.6,
-                "passing": null,
+                "passing": [
+                  1,
+                  1
+                ],
                 "horseId": "3"
               },
               {
@@ -30514,7 +31827,10 @@
                 "margin": "1.1/2",
                 "popularity": 4,
                 "odds": 6.3,
-                "passing": null,
+                "passing": [
+                  4,
+                  4
+                ],
                 "horseId": "5"
               },
               {
@@ -30528,7 +31844,10 @@
                 "margin": "2.1/2",
                 "popularity": 8,
                 "odds": 30.4,
-                "passing": null,
+                "passing": [
+                  9,
+                  9
+                ],
                 "horseId": "4"
               },
               {
@@ -30542,7 +31861,10 @@
                 "margin": "1/2",
                 "popularity": 6,
                 "odds": 21.2,
-                "passing": null,
+                "passing": [
+                  4,
+                  4
+                ],
                 "horseId": "9"
               },
               {
@@ -30556,7 +31878,10 @@
                 "margin": "2.1/2",
                 "popularity": 10,
                 "odds": 106.3,
-                "passing": null,
+                "passing": [
+                  10,
+                  10
+                ],
                 "horseId": "8"
               },
               {
@@ -30570,7 +31895,10 @@
                 "margin": "ハナ",
                 "popularity": 5,
                 "odds": 13.9,
-                "passing": null,
+                "passing": [
+                  6,
+                  6
+                ],
                 "horseId": "2"
               },
               {
@@ -30584,7 +31912,10 @@
                 "margin": "1/2",
                 "popularity": 3,
                 "odds": 5.9,
-                "passing": null,
+                "passing": [
+                  2,
+                  2
+                ],
                 "horseId": "7"
               },
               {
@@ -30598,7 +31929,10 @@
                 "margin": "クビ",
                 "popularity": 7,
                 "odds": 21.2,
-                "passing": null,
+                "passing": [
+                  2,
+                  3
+                ],
                 "horseId": "10"
               },
               {
@@ -30612,7 +31946,10 @@
                 "margin": "1.1/2",
                 "popularity": 9,
                 "odds": 53.2,
-                "passing": null,
+                "passing": [
+                  7,
+                  7
+                ],
                 "horseId": "1"
               }
             ],

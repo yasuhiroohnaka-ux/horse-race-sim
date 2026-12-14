@@ -1,7 +1,7 @@
 {
-  "lastMondayRollover": "2026-12-07T09:32:54.391Z",
+  "lastMondayRollover": "2026-12-14T15:21:30.365Z",
   "fieldConfirmedAt": "2026-12-10T22:00:33.953Z",
-  "drawConfirmedAt": "2026-12-12T21:51:30.000Z",
+  "drawConfirmedAt": null,
   "performance": {
     "weekly": {
       "weekOf": "2026-12-07",
