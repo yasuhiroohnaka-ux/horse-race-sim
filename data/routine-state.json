@@ -4,25 +4,25 @@
   "drawConfirmedAt": "2026-12-18T07:04:38.415Z",
   "performance": {
     "weekly": {
-      "weekOf": "2026-12-07",
-      "bets": 0,
-      "tanHits": 0,
-      "fukuHits": 0,
-      "tanStake": 0,
-      "tanPayout": 0,
-      "fukuStake": 0,
-      "fukuPayout": 0
+      "weekOf": "2026-12-14",
+      "bets": 4,
+      "tanHits": 1,
+      "fukuHits": 1,
+      "tanStake": 400,
+      "tanPayout": 210,
+      "fukuStake": 400,
+      "fukuPayout": 120
     },
     "total": {
-      "bets": 42,
-      "tanHits": 9,
-      "fukuHits": 19,
-      "tanStake": 4200,
-      "tanPayout": 1840,
-      "fukuStake": 4200,
-      "fukuPayout": 3090
+      "bets": 46,
+      "tanHits": 10,
+      "fukuHits": 20,
+      "tanStake": 4600,
+      "tanPayout": 2050,
+      "fukuStake": 4600,
+      "fukuPayout": 3210
     },
-    "updatedAt": "2026-12-14T00:41:31.575Z"
+    "updatedAt": "2026-12-20T15:10:13.658Z"
   },
   "tanpukuRecommendations": [
     {
@@ -5895,7 +5895,7 @@
       "settledAt": "2026-06-28T09:55:40.526Z",
       "tanHit": true,
       "fukuHit": true,
-      "sourceStatus": "retrospective",
+      "sourceStatus": "unknown",
       "livePreRaceEligible": false,
       "lineageInvalidReason": "posted_at_or_after_race_start"
     },
@@ -5956,7 +5956,7 @@
       "settledAt": "2026-06-28T09:55:40.526Z",
       "tanHit": false,
       "fukuHit": false,
-      "sourceStatus": "retrospective",
+      "sourceStatus": "unknown",
       "livePreRaceEligible": false,
       "lineageInvalidReason": "posted_at_or_after_race_start"
     },
@@ -6021,7 +6021,7 @@
       "settledAt": "2026-07-05T09:40:02.063Z",
       "tanHit": true,
       "fukuHit": true,
-      "sourceStatus": "retrospective",
+      "sourceStatus": "unknown",
       "livePreRaceEligible": false,
       "lineageInvalidReason": "posted_at_or_after_race_start"
     },
@@ -6082,7 +6082,7 @@
       "settledAt": "2026-07-05T09:40:02.063Z",
       "tanHit": false,
       "fukuHit": false,
-      "sourceStatus": "retrospective",
+      "sourceStatus": "unknown",
       "livePreRaceEligible": false,
       "lineageInvalidReason": "posted_at_or_after_race_start"
     },
@@ -9741,14 +9741,23 @@
       "runnerUpPlaceScore": 0.579,
       "runnerUpPlaceProb": 0.69,
       "overbetLabel": null,
-      "settlementStatus": "pending_result",
-      "tanOutcome": "not_settled",
-      "fukuOutcome": "not_settled",
-      "actualWinnerHorseId": null,
-      "actualTop3HorseIds": [],
-      "tanPayoutSource": "missing",
-      "fukuPayoutSource": "missing",
-      "resolved": false
+      "settlementStatus": "settled",
+      "tanOutcome": "miss",
+      "fukuOutcome": "miss",
+      "actualWinnerHorseId": "1",
+      "actualTop3HorseIds": [
+        "1",
+        "3",
+        "2"
+      ],
+      "tanPayoutSource": "official",
+      "fukuPayoutSource": "official",
+      "resolved": true,
+      "tanPayout": 0,
+      "fukuPayout": 0,
+      "settledAt": "2026-12-20T15:10:13.657Z",
+      "tanHit": false,
+      "fukuHit": false
     },
     {
       "weekOf": "2026-12-14",
@@ -9797,14 +9806,23 @@
       "runnerUpPlaceScore": 0.475,
       "runnerUpPlaceProb": 0.595,
       "overbetLabel": null,
-      "settlementStatus": "pending_result",
-      "tanOutcome": "not_settled",
-      "fukuOutcome": "not_settled",
-      "actualWinnerHorseId": null,
-      "actualTop3HorseIds": [],
-      "tanPayoutSource": "missing",
-      "fukuPayoutSource": "missing",
-      "resolved": false
+      "settlementStatus": "settled",
+      "tanOutcome": "miss",
+      "fukuOutcome": "miss",
+      "actualWinnerHorseId": "1",
+      "actualTop3HorseIds": [
+        "1",
+        "3",
+        "2"
+      ],
+      "tanPayoutSource": "official",
+      "fukuPayoutSource": "official",
+      "resolved": true,
+      "tanPayout": 0,
+      "fukuPayout": 0,
+      "settledAt": "2026-12-20T15:10:13.657Z",
+      "tanHit": false,
+      "fukuHit": false
     },
     {
       "weekOf": "2026-12-14",
@@ -9861,14 +9879,23 @@
       "runnerUpPlaceScore": 0.468,
       "runnerUpPlaceProb": 0.572,
       "overbetLabel": "overbet_moderate",
-      "settlementStatus": "pending_result",
-      "tanOutcome": "not_settled",
-      "fukuOutcome": "not_settled",
-      "actualWinnerHorseId": null,
-      "actualTop3HorseIds": [],
-      "tanPayoutSource": "missing",
-      "fukuPayoutSource": "missing",
-      "resolved": false
+      "settlementStatus": "settled",
+      "tanOutcome": "hit",
+      "fukuOutcome": "hit",
+      "actualWinnerHorseId": "16",
+      "actualTop3HorseIds": [
+        "16",
+        "5",
+        "12"
+      ],
+      "tanPayoutSource": "official",
+      "fukuPayoutSource": "official",
+      "resolved": true,
+      "tanPayout": 210,
+      "fukuPayout": 120,
+      "settledAt": "2026-12-20T15:10:13.657Z",
+      "tanHit": true,
+      "fukuHit": true
     },
     {
       "weekOf": "2026-12-14",
@@ -9917,14 +9944,23 @@
       "runnerUpPlaceScore": 0.417,
       "runnerUpPlaceProb": 0.539,
       "overbetLabel": null,
-      "settlementStatus": "pending_result",
-      "tanOutcome": "not_settled",
-      "fukuOutcome": "not_settled",
-      "actualWinnerHorseId": null,
-      "actualTop3HorseIds": [],
-      "tanPayoutSource": "missing",
-      "fukuPayoutSource": "missing",
-      "resolved": false
+      "settlementStatus": "settled",
+      "tanOutcome": "miss",
+      "fukuOutcome": "miss",
+      "actualWinnerHorseId": "16",
+      "actualTop3HorseIds": [
+        "16",
+        "5",
+        "12"
+      ],
+      "tanPayoutSource": "official",
+      "fukuPayoutSource": "official",
+      "resolved": true,
+      "tanPayout": 0,
+      "fukuPayout": 0,
+      "settledAt": "2026-12-20T15:10:13.658Z",
+      "tanHit": false,
+      "fukuHit": false
     }
   ],
   "reviewPosts": {
