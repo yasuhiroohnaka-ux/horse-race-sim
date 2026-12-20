@@ -1,7 +1,7 @@
 {
   "currentWeek": {
     "weekOf": "2026-12-14",
-    "updatedAt": "2026-12-20T00:18:32.384Z",
+    "updatedAt": "2026-12-20T04:36:42.992Z",
     "races": [
       {
         "courseId": "nakayama-turf-1600-202606050509",
@@ -282,7 +282,180 @@
             "lastRaceDistance": 1600,
             "distanceChange": 0
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:38.742Z",
+          "winnerHorseId": "5",
+          "winnerHorseName": "レッドシーカー",
+          "top3HorseIds": [
+            "5",
+            "1",
+            "7"
+          ],
+          "top3HorseNames": [
+            "レッドシーカー",
+            "アヴィアトーレ",
+            "サトノフルーク"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 5,
+              "horseNumber": 5,
+              "externalHorseId": "2024106473",
+              "name": "レッドシーカー",
+              "jockey": "マーカ",
+              "finishTime": "1:34.3",
+              "margin": "",
+              "popularity": 2,
+              "odds": 3.7,
+              "passing": null,
+              "horseId": "5"
+            },
+            {
+              "position": 2,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2024105890",
+              "name": "アヴィアトーレ",
+              "jockey": "津村",
+              "finishTime": "1:34.6",
+              "margin": "1.3/4",
+              "popularity": 7,
+              "odds": 34.2,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 3,
+              "gateNumber": 7,
+              "horseNumber": 7,
+              "externalHorseId": "2024108279",
+              "name": "サトノフルーク",
+              "jockey": "西村淳",
+              "finishTime": "1:34.6",
+              "margin": "ハナ",
+              "popularity": 3,
+              "odds": 8.8,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 4,
+              "gateNumber": 4,
+              "horseNumber": 4,
+              "externalHorseId": "2024106538",
+              "name": "フィリオソラーレ",
+              "jockey": "ルメー",
+              "finishTime": "1:34.7",
+              "margin": "アタマ",
+              "popularity": 1,
+              "odds": 1.5,
+              "passing": null,
+              "horseId": "4"
+            },
+            {
+              "position": 5,
+              "gateNumber": 8,
+              "horseNumber": 8,
+              "externalHorseId": "2024105305",
+              "name": "スパリエーラ",
+              "jockey": "横山和",
+              "finishTime": "1:34.7",
+              "margin": "アタマ",
+              "popularity": 5,
+              "odds": 18.5,
+              "passing": null,
+              "horseId": "8"
+            },
+            {
+              "position": 6,
+              "gateNumber": 3,
+              "horseNumber": 3,
+              "externalHorseId": "2024106404",
+              "name": "トゥザファイナル",
+              "jockey": "Ｍデム",
+              "finishTime": "1:35.7",
+              "margin": "6",
+              "popularity": 6,
+              "odds": 19,
+              "passing": null,
+              "horseId": "3"
+            },
+            {
+              "position": 7,
+              "gateNumber": 6,
+              "horseNumber": 6,
+              "externalHorseId": "2024103538",
+              "name": "ラードンチェイス",
+              "jockey": "武豊",
+              "finishTime": "1:36.0",
+              "margin": "2",
+              "popularity": 4,
+              "odds": 13.7,
+              "passing": null,
+              "horseId": "6"
+            },
+            {
+              "position": 8,
+              "gateNumber": 2,
+              "horseNumber": 2,
+              "externalHorseId": "2024107053",
+              "name": "モンビスキュイ",
+              "jockey": "矢野貴",
+              "finishTime": "1:36.5",
+              "margin": "3",
+              "popularity": 8,
+              "odds": 180.1,
+              "passing": null,
+              "horseId": "2"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                5
+              ],
+              "payouts": [
+                370
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                5,
+                1,
+                7
+              ],
+              "payouts": [
+                340,
+                1250,
+                570
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  1,
+                  5
+                ],
+                [
+                  5,
+                  7
+                ],
+                [
+                  1,
+                  7
+                ]
+              ],
+              "payouts": [
+                1120,
+                510,
+                1360
+              ]
+            }
+          },
+          "groundCondition": "Firm"
+        }
       },
       {
         "courseId": "nakayama-dirt-2400-202606050510",
@@ -595,7 +768,194 @@
             "lastRaceDistance": 1800,
             "distanceChange": 600
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:38.913Z",
+          "winnerHorseId": "7",
+          "winnerHorseName": "タケルムサシ",
+          "top3HorseIds": [
+            "7",
+            "1",
+            "9"
+          ],
+          "top3HorseNames": [
+            "タケルムサシ",
+            "シャローファースト",
+            "ホークライト"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 7,
+              "horseNumber": 7,
+              "externalHorseId": "2023105177",
+              "name": "タケルムサシ",
+              "jockey": "岩田康",
+              "finishTime": "2:33.4",
+              "margin": "",
+              "popularity": 1,
+              "odds": 1.9,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 2,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2023107258",
+              "name": "シャローファースト",
+              "jockey": "横山和",
+              "finishTime": "2:33.4",
+              "margin": "ハナ",
+              "popularity": 2,
+              "odds": 2.6,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 3,
+              "gateNumber": 8,
+              "horseNumber": 9,
+              "externalHorseId": "2022105258",
+              "name": "ホークライト",
+              "jockey": "佐々木",
+              "finishTime": "2:33.7",
+              "margin": "2",
+              "popularity": 3,
+              "odds": 8.3,
+              "passing": null,
+              "horseId": "9"
+            },
+            {
+              "position": 4,
+              "gateNumber": 2,
+              "horseNumber": 2,
+              "externalHorseId": "2022102956",
+              "name": "エンマ",
+              "jockey": "石橋脩",
+              "finishTime": "2:33.8",
+              "margin": "1/2",
+              "popularity": 7,
+              "odds": 49.5,
+              "passing": null,
+              "horseId": "2"
+            },
+            {
+              "position": 5,
+              "gateNumber": 5,
+              "horseNumber": 5,
+              "externalHorseId": "2022103518",
+              "name": "リラゲイル",
+              "jockey": "木幡巧",
+              "finishTime": "2:34.0",
+              "margin": "1.1/4",
+              "popularity": 5,
+              "odds": 14.7,
+              "passing": null,
+              "horseId": "5"
+            },
+            {
+              "position": 6,
+              "gateNumber": 6,
+              "horseNumber": 6,
+              "externalHorseId": "2022101476",
+              "name": "ジェーケーボンバー",
+              "jockey": "永野猛",
+              "finishTime": "2:34.9",
+              "margin": "5",
+              "popularity": 6,
+              "odds": 26.3,
+              "passing": null,
+              "horseId": "6"
+            },
+            {
+              "position": 7,
+              "gateNumber": 8,
+              "horseNumber": 8,
+              "externalHorseId": "2018100961",
+              "name": "スカイドゥエラー",
+              "jockey": "田口",
+              "finishTime": "2:35.1",
+              "margin": "1",
+              "popularity": 9,
+              "odds": 83.1,
+              "passing": null,
+              "horseId": "8"
+            },
+            {
+              "position": 8,
+              "gateNumber": 3,
+              "horseNumber": 3,
+              "externalHorseId": "2021105321",
+              "name": "エーデル",
+              "jockey": "丹内",
+              "finishTime": "2:35.3",
+              "margin": "1.1/4",
+              "popularity": 8,
+              "odds": 60.8,
+              "passing": null,
+              "horseId": "3"
+            },
+            {
+              "position": 9,
+              "gateNumber": 4,
+              "horseNumber": 4,
+              "externalHorseId": "2019103728",
+              "name": "トクシースタローン",
+              "jockey": "Ｍデム",
+              "finishTime": "2:36.8",
+              "margin": "9",
+              "popularity": 4,
+              "odds": 14,
+              "passing": null,
+              "horseId": "4"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                7
+              ],
+              "payouts": [
+                190
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                7,
+                1,
+                9
+              ],
+              "payouts": [
+                110,
+                110,
+                140
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  1,
+                  7
+                ],
+                [
+                  7,
+                  9
+                ],
+                [
+                  1,
+                  9
+                ]
+              ],
+              "payouts": [
+                140,
+                270,
+                290
+              ]
+            }
+          },
+          "groundCondition": "Good"
+        }
       },
       {
         "courseId": "nakayama-turf-1600-202606050511",
@@ -1132,7 +1492,292 @@
             "lastRaceDistance": 1800,
             "distanceChange": -200
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:39.489Z",
+          "winnerHorseId": "12",
+          "winnerHorseName": "ジョイフルニュース",
+          "top3HorseIds": [
+            "12",
+            "15",
+            "2"
+          ],
+          "top3HorseNames": [
+            "ジョイフルニュース",
+            "ワタシマツワ",
+            "エリカエクスプレス"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 6,
+              "horseNumber": 12,
+              "externalHorseId": "2022105369",
+              "name": "ジョイフルニュース",
+              "jockey": "ルメー",
+              "finishTime": "1:32.3",
+              "margin": "",
+              "popularity": 1,
+              "odds": 1.9,
+              "passing": null,
+              "horseId": "12"
+            },
+            {
+              "position": 2,
+              "gateNumber": 8,
+              "horseNumber": 15,
+              "externalHorseId": "2022101412",
+              "name": "ワタシマツワ",
+              "jockey": "小林美",
+              "finishTime": "1:33.1",
+              "margin": "5",
+              "popularity": 11,
+              "odds": 49.8,
+              "passing": null,
+              "horseId": "15"
+            },
+            {
+              "position": 3,
+              "gateNumber": 1,
+              "horseNumber": 2,
+              "externalHorseId": "2022103205",
+              "name": "エリカエクスプレス",
+              "jockey": "武豊",
+              "finishTime": "1:33.3",
+              "margin": "1.1/4",
+              "popularity": 2,
+              "odds": 5.3,
+              "passing": null,
+              "horseId": "2"
+            },
+            {
+              "position": 4,
+              "gateNumber": 3,
+              "horseNumber": 6,
+              "externalHorseId": "2021103519",
+              "name": "リラボニート",
+              "jockey": "丹内",
+              "finishTime": "1:33.3",
+              "margin": "クビ",
+              "popularity": 13,
+              "odds": 60.6,
+              "passing": null,
+              "horseId": "6"
+            },
+            {
+              "position": 5,
+              "gateNumber": 3,
+              "horseNumber": 5,
+              "externalHorseId": "2022105291",
+              "name": "ランフォーヴァウ",
+              "jockey": "石川",
+              "finishTime": "1:33.4",
+              "margin": "クビ",
+              "popularity": 15,
+              "odds": 76.7,
+              "passing": null,
+              "horseId": "5"
+            },
+            {
+              "position": 6,
+              "gateNumber": 8,
+              "horseNumber": 16,
+              "externalHorseId": "2022105157",
+              "name": "ルージュソリテール",
+              "jockey": "横山武",
+              "finishTime": "1:33.4",
+              "margin": "ハナ",
+              "popularity": 4,
+              "odds": 11.7,
+              "passing": null,
+              "horseId": "16"
+            },
+            {
+              "position": 7,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2021105801",
+              "name": "ミアネーロ",
+              "jockey": "マーカ",
+              "finishTime": "1:33.5",
+              "margin": "3/4",
+              "popularity": 6,
+              "odds": 14.4,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 8,
+              "gateNumber": 6,
+              "horseNumber": 11,
+              "externalHorseId": "2022106232",
+              "name": "ウイントワイライト",
+              "jockey": "横山典",
+              "finishTime": "1:33.5",
+              "margin": "クビ",
+              "popularity": 9,
+              "odds": 32.4,
+              "passing": null,
+              "horseId": "11"
+            },
+            {
+              "position": 9,
+              "gateNumber": 4,
+              "horseNumber": 7,
+              "externalHorseId": "2023104470",
+              "name": "サキドリトッケン",
+              "jockey": "永野猛",
+              "finishTime": "1:33.7",
+              "margin": "1",
+              "popularity": 16,
+              "odds": 155.2,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 10,
+              "gateNumber": 2,
+              "horseNumber": 3,
+              "externalHorseId": "2021104434",
+              "name": "ワイドラトゥール",
+              "jockey": "荻野極",
+              "finishTime": "1:33.7",
+              "margin": "クビ",
+              "popularity": 14,
+              "odds": 66.7,
+              "passing": null,
+              "horseId": "3"
+            },
+            {
+              "position": 11,
+              "gateNumber": 7,
+              "horseNumber": 14,
+              "externalHorseId": "2023106810",
+              "name": "マスターソアラ",
+              "jockey": "大野",
+              "finishTime": "1:33.7",
+              "margin": "ハナ",
+              "popularity": 3,
+              "odds": 11.5,
+              "passing": null,
+              "horseId": "14"
+            },
+            {
+              "position": 12,
+              "gateNumber": 2,
+              "horseNumber": 4,
+              "externalHorseId": "2023106900",
+              "name": "タイセイボーグ",
+              "jockey": "西村淳",
+              "finishTime": "1:34.0",
+              "margin": "1.3/4",
+              "popularity": 5,
+              "odds": 13,
+              "passing": null,
+              "horseId": "4"
+            },
+            {
+              "position": 13,
+              "gateNumber": 4,
+              "horseNumber": 8,
+              "externalHorseId": "2020102836",
+              "name": "セフィロ",
+              "jockey": "三浦",
+              "finishTime": "1:34.0",
+              "margin": "アタマ",
+              "popularity": 10,
+              "odds": 40.6,
+              "passing": null,
+              "horseId": "8"
+            },
+            {
+              "position": 14,
+              "gateNumber": 7,
+              "horseNumber": 13,
+              "externalHorseId": "2019105806",
+              "name": "ドロップオブライト",
+              "jockey": "岩田康",
+              "finishTime": "1:34.0",
+              "margin": "アタマ",
+              "popularity": 7,
+              "odds": 20.5,
+              "passing": null,
+              "horseId": "13"
+            },
+            {
+              "position": 15,
+              "gateNumber": 5,
+              "horseNumber": 10,
+              "externalHorseId": "2022105467",
+              "name": "マピュース",
+              "jockey": "戸崎圭",
+              "finishTime": "1:34.1",
+              "margin": "クビ",
+              "popularity": 8,
+              "odds": 31.1,
+              "passing": null,
+              "horseId": "10"
+            },
+            {
+              "position": 16,
+              "gateNumber": 5,
+              "horseNumber": 9,
+              "externalHorseId": "2023106227",
+              "name": "ナムラコスモス",
+              "jockey": "田口",
+              "finishTime": "1:34.6",
+              "margin": "3",
+              "popularity": 12,
+              "odds": 53.5,
+              "passing": null,
+              "horseId": "9"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                12
+              ],
+              "payouts": [
+                190
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                12,
+                15,
+                2
+              ],
+              "payouts": [
+                110,
+                920,
+                170
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  2,
+                  12
+                ],
+                [
+                  2,
+                  15
+                ]
+              ],
+              "payouts": [
+                2130,
+                300,
+                3320
+              ]
+            }
+          },
+          "groundCondition": "Firm"
+        }
       },
       {
         "courseId": "nakayama-dirt-1200-202606050512",
@@ -1669,7 +2314,292 @@
             "lastRaceDistance": 1400,
             "distanceChange": -200
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:39.685Z",
+          "winnerHorseId": "3",
+          "winnerHorseName": "エコロシード",
+          "top3HorseIds": [
+            "3",
+            "7",
+            "10"
+          ],
+          "top3HorseNames": [
+            "エコロシード",
+            "タイセイディアマン",
+            "エンプレスフレーム"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 2,
+              "horseNumber": 3,
+              "externalHorseId": "2023110104",
+              "name": "エコロシード",
+              "jockey": "ルメー",
+              "finishTime": "1:10.4",
+              "margin": "",
+              "popularity": 1,
+              "odds": 1.8,
+              "passing": null,
+              "horseId": "3"
+            },
+            {
+              "position": 2,
+              "gateNumber": 4,
+              "horseNumber": 7,
+              "externalHorseId": "2022107082",
+              "name": "タイセイディアマン",
+              "jockey": "田口",
+              "finishTime": "1:10.5",
+              "margin": "クビ",
+              "popularity": 2,
+              "odds": 3.5,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 3,
+              "gateNumber": 5,
+              "horseNumber": 10,
+              "externalHorseId": "2022107254",
+              "name": "エンプレスフレーム",
+              "jockey": "矢野貴",
+              "finishTime": "1:10.9",
+              "margin": "2.1/2",
+              "popularity": 14,
+              "odds": 280,
+              "passing": null,
+              "horseId": "10"
+            },
+            {
+              "position": 4,
+              "gateNumber": 8,
+              "horseNumber": 16,
+              "externalHorseId": "2021101468",
+              "name": "アリエスキング",
+              "jockey": "西村淳",
+              "finishTime": "1:10.9",
+              "margin": "クビ",
+              "popularity": 4,
+              "odds": 9.7,
+              "passing": null,
+              "horseId": "16"
+            },
+            {
+              "position": 5,
+              "gateNumber": 1,
+              "horseNumber": 2,
+              "externalHorseId": "2021106066",
+              "name": "メッエフアパラ",
+              "jockey": "大野",
+              "finishTime": "1:11.0",
+              "margin": "1/2",
+              "popularity": 13,
+              "odds": 245.9,
+              "passing": null,
+              "horseId": "2"
+            },
+            {
+              "position": 6,
+              "gateNumber": 4,
+              "horseNumber": 8,
+              "externalHorseId": "2021103706",
+              "name": "アルジェンタージョ",
+              "jockey": "永野猛",
+              "finishTime": "1:11.2",
+              "margin": "1.1/4",
+              "popularity": 12,
+              "odds": 188.2,
+              "passing": null,
+              "horseId": "8"
+            },
+            {
+              "position": 7,
+              "gateNumber": 5,
+              "horseNumber": 9,
+              "externalHorseId": "2022105158",
+              "name": "チャロ",
+              "jockey": "菅原明",
+              "finishTime": "1:11.4",
+              "margin": "1.1/4",
+              "popularity": 8,
+              "odds": 37.3,
+              "passing": null,
+              "horseId": "9"
+            },
+            {
+              "position": 8,
+              "gateNumber": 3,
+              "horseNumber": 5,
+              "externalHorseId": "2023103810",
+              "name": "キャッチアシーフ",
+              "jockey": "マーカ",
+              "finishTime": "1:11.5",
+              "margin": "1/2",
+              "popularity": 5,
+              "odds": 16.3,
+              "passing": null,
+              "horseId": "5"
+            },
+            {
+              "position": 9,
+              "gateNumber": 6,
+              "horseNumber": 11,
+              "externalHorseId": "2022106261",
+              "name": "タッカージーティー",
+              "jockey": "横山典",
+              "finishTime": "1:11.6",
+              "margin": "1/2",
+              "popularity": 9,
+              "odds": 48.8,
+              "passing": null,
+              "horseId": "11"
+            },
+            {
+              "position": 10,
+              "gateNumber": 8,
+              "horseNumber": 15,
+              "externalHorseId": "2023103860",
+              "name": "フィールマイプラン",
+              "jockey": "横山武",
+              "finishTime": "1:11.7",
+              "margin": "1/2",
+              "popularity": 7,
+              "odds": 34.4,
+              "passing": null,
+              "horseId": "15"
+            },
+            {
+              "position": 11,
+              "gateNumber": 7,
+              "horseNumber": 13,
+              "externalHorseId": "2023100095",
+              "name": "ビップムーラン",
+              "jockey": "戸崎圭",
+              "finishTime": "1:11.8",
+              "margin": "3/4",
+              "popularity": 3,
+              "odds": 8.6,
+              "passing": null,
+              "horseId": "13"
+            },
+            {
+              "position": 12,
+              "gateNumber": 6,
+              "horseNumber": 12,
+              "externalHorseId": "2022106568",
+              "name": "ドナカルナバル",
+              "jockey": "江田照",
+              "finishTime": "1:12.0",
+              "margin": "1.1/4",
+              "popularity": 11,
+              "odds": 101.1,
+              "passing": null,
+              "horseId": "12"
+            },
+            {
+              "position": 13,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2021106298",
+              "name": "モリノレッドスター",
+              "jockey": "◇小林美",
+              "finishTime": "1:12.1",
+              "margin": "クビ",
+              "popularity": 6,
+              "odds": 28,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 14,
+              "gateNumber": 7,
+              "horseNumber": 14,
+              "externalHorseId": "2022106999",
+              "name": "ニシノクードクール",
+              "jockey": "武藤",
+              "finishTime": "1:12.1",
+              "margin": "ハナ",
+              "popularity": 15,
+              "odds": 462.7,
+              "passing": null,
+              "horseId": "14"
+            },
+            {
+              "position": 15,
+              "gateNumber": 3,
+              "horseNumber": 6,
+              "externalHorseId": "2021107173",
+              "name": "オオナミコナミ",
+              "jockey": "プーシ",
+              "finishTime": "1:12.1",
+              "margin": "ハナ",
+              "popularity": 10,
+              "odds": 73.8,
+              "passing": null,
+              "horseId": "6"
+            },
+            {
+              "position": 16,
+              "gateNumber": 2,
+              "horseNumber": 4,
+              "externalHorseId": "2023101542",
+              "name": "サザンウォリアー",
+              "jockey": "▲佐藤",
+              "finishTime": "1:15.8",
+              "margin": "大",
+              "popularity": 16,
+              "odds": 652.7,
+              "passing": null,
+              "horseId": "4"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                3
+              ],
+              "payouts": [
+                180
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                3,
+                7,
+                10
+              ],
+              "payouts": [
+                140,
+                130,
+                2160
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  3,
+                  7
+                ],
+                [
+                  3,
+                  10
+                ],
+                [
+                  7,
+                  10
+                ]
+              ],
+              "payouts": [
+                190,
+                3430,
+                4200
+              ]
+            }
+          },
+          "groundCondition": "Good"
+        }
       },
       {
         "courseId": "nakayama-turf-2000-202606050609",
@@ -4034,7 +4964,222 @@
             "lastRaceDistance": 1200,
             "distanceChange": 0
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:39.944Z",
+          "winnerHorseId": "11",
+          "winnerHorseName": "ジャスパートレノ",
+          "top3HorseIds": [
+            "11",
+            "7",
+            "1"
+          ],
+          "top3HorseNames": [
+            "ジャスパートレノ",
+            "ダイシンドラゴン",
+            "タイフーンナイン"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 8,
+              "horseNumber": 11,
+              "externalHorseId": "2024108325",
+              "name": "ジャスパートレノ",
+              "jockey": "松本",
+              "finishTime": "1:08.8",
+              "margin": "",
+              "popularity": 1,
+              "odds": 2.4,
+              "passing": null,
+              "horseId": "11"
+            },
+            {
+              "position": 2,
+              "gateNumber": 6,
+              "horseNumber": 7,
+              "externalHorseId": "2024103288",
+              "name": "ダイシンドラゴン",
+              "jockey": "富田暁",
+              "finishTime": "1:09.0",
+              "margin": "1.1/4",
+              "popularity": 3,
+              "odds": 4.5,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 3,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2024105166",
+              "name": "タイフーンナイン",
+              "jockey": "酒井",
+              "finishTime": "1:09.4",
+              "margin": "2.1/2",
+              "popularity": 6,
+              "odds": 21,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 4,
+              "gateNumber": 2,
+              "horseNumber": 2,
+              "externalHorseId": "2024102354",
+              "name": "ダイメイビッグボス",
+              "jockey": "石神道",
+              "finishTime": "1:09.6",
+              "margin": "1.1/4",
+              "popularity": 8,
+              "odds": 50.9,
+              "passing": null,
+              "horseId": "2"
+            },
+            {
+              "position": 5,
+              "gateNumber": 4,
+              "horseNumber": 4,
+              "externalHorseId": "2024106248",
+              "name": "ショウナンカノア",
+              "jockey": "田山",
+              "finishTime": "1:09.6",
+              "margin": "ハナ",
+              "popularity": 5,
+              "odds": 10.5,
+              "passing": null,
+              "horseId": "4"
+            },
+            {
+              "position": 6,
+              "gateNumber": 3,
+              "horseNumber": 3,
+              "externalHorseId": "2024103691",
+              "name": "ミラクルサリチャン",
+              "jockey": "吉原寛",
+              "finishTime": "1:09.7",
+              "margin": "1/2",
+              "popularity": 7,
+              "odds": 48,
+              "passing": null,
+              "horseId": "3"
+            },
+            {
+              "position": 7,
+              "gateNumber": 5,
+              "horseNumber": 5,
+              "externalHorseId": "2024108226",
+              "name": "シグレ",
+              "jockey": "高倉",
+              "finishTime": "1:09.8",
+              "margin": "3/4",
+              "popularity": 2,
+              "odds": 3.8,
+              "passing": null,
+              "horseId": "5"
+            },
+            {
+              "position": 8,
+              "gateNumber": 6,
+              "horseNumber": 6,
+              "externalHorseId": "2024104860",
+              "name": "コパノアクション",
+              "jockey": "柴田裕",
+              "finishTime": "1:09.9",
+              "margin": "1/2",
+              "popularity": 9,
+              "odds": 51.9,
+              "passing": null,
+              "horseId": "6"
+            },
+            {
+              "position": 9,
+              "gateNumber": 7,
+              "horseNumber": 8,
+              "externalHorseId": "2024101174",
+              "name": "タナコクシテンホウ",
+              "jockey": "国分優",
+              "finishTime": "1:09.9",
+              "margin": "ハナ",
+              "popularity": 10,
+              "odds": 230.2,
+              "passing": null,
+              "horseId": "8"
+            },
+            {
+              "position": 10,
+              "gateNumber": 7,
+              "horseNumber": 9,
+              "externalHorseId": "2024102264",
+              "name": "ベニーバローズ",
+              "jockey": "河原田",
+              "finishTime": "1:10.7",
+              "margin": "5",
+              "popularity": 4,
+              "odds": 6.3,
+              "passing": null,
+              "horseId": "9"
+            },
+            {
+              "position": 11,
+              "gateNumber": 8,
+              "horseNumber": 10,
+              "externalHorseId": "2024102682",
+              "name": "ベルメサージュ",
+              "jockey": "秋山稔",
+              "finishTime": "1:11.9",
+              "margin": "7",
+              "popularity": 11,
+              "odds": 445.7,
+              "passing": null,
+              "horseId": "10"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                11
+              ],
+              "payouts": [
+                240
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                11,
+                7,
+                1
+              ],
+              "payouts": [
+                130,
+                130,
+                300
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  7,
+                  11
+                ],
+                [
+                  1,
+                  11
+                ],
+                [
+                  1,
+                  7
+                ]
+              ],
+              "payouts": [
+                230,
+                750,
+                820
+              ]
+            }
+          },
+          "groundCondition": "Firm"
+        }
       },
       {
         "courseId": "chukyo-dirt-1400-202607040510",
@@ -4571,7 +5716,292 @@
             "lastRaceDistance": 1400,
             "distanceChange": 0
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:40.200Z",
+          "winnerHorseId": "5",
+          "winnerHorseName": "ピコテンダー",
+          "top3HorseIds": [
+            "5",
+            "16",
+            "1"
+          ],
+          "top3HorseNames": [
+            "ピコテンダー",
+            "ダイシンリンク",
+            "サンコンクエスト"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 3,
+              "horseNumber": 5,
+              "externalHorseId": "2022110132",
+              "name": "ピコテンダー",
+              "jockey": "水沼",
+              "finishTime": "1:24.3",
+              "margin": "",
+              "popularity": 2,
+              "odds": 3.9,
+              "passing": null,
+              "horseId": "5"
+            },
+            {
+              "position": 2,
+              "gateNumber": 8,
+              "horseNumber": 16,
+              "externalHorseId": "2022106699",
+              "name": "ダイシンリンク",
+              "jockey": "大久保",
+              "finishTime": "1:25.2",
+              "margin": "5",
+              "popularity": 1,
+              "odds": 2.9,
+              "passing": null,
+              "horseId": "16"
+            },
+            {
+              "position": 3,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2022104970",
+              "name": "サンコンクエスト",
+              "jockey": "藤田駕",
+              "finishTime": "1:25.3",
+              "margin": "3/4",
+              "popularity": 11,
+              "odds": 36.1,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 4,
+              "gateNumber": 1,
+              "horseNumber": 2,
+              "externalHorseId": "2019102163",
+              "name": "フォーワンセルフ",
+              "jockey": "石神道",
+              "finishTime": "1:25.5",
+              "margin": "1.1/4",
+              "popularity": 15,
+              "odds": 215,
+              "passing": null,
+              "horseId": "2"
+            },
+            {
+              "position": 5,
+              "gateNumber": 2,
+              "horseNumber": 4,
+              "externalHorseId": "2021106119",
+              "name": "タイセイピューマ",
+              "jockey": "加藤雄",
+              "finishTime": "1:25.6",
+              "margin": "クビ",
+              "popularity": 14,
+              "odds": 165.2,
+              "passing": null,
+              "horseId": "4"
+            },
+            {
+              "position": 6,
+              "gateNumber": 7,
+              "horseNumber": 14,
+              "externalHorseId": "2022103619",
+              "name": "タマモジャスミン",
+              "jockey": "新庄海",
+              "finishTime": "1:25.6",
+              "margin": "ハナ",
+              "popularity": 4,
+              "odds": 9.2,
+              "passing": null,
+              "horseId": "14"
+            },
+            {
+              "position": 7,
+              "gateNumber": 8,
+              "horseNumber": 15,
+              "externalHorseId": "2023102841",
+              "name": "ショコラキュイ",
+              "jockey": "松本一",
+              "finishTime": "1:25.8",
+              "margin": "1",
+              "popularity": 5,
+              "odds": 10.3,
+              "passing": null,
+              "horseId": "15"
+            },
+            {
+              "position": 8,
+              "gateNumber": 3,
+              "horseNumber": 6,
+              "externalHorseId": "2022104479",
+              "name": "フェデルミエール",
+              "jockey": "田山",
+              "finishTime": "1:25.9",
+              "margin": "1/2",
+              "popularity": 10,
+              "odds": 30.2,
+              "passing": null,
+              "horseId": "6"
+            },
+            {
+              "position": 9,
+              "gateNumber": 5,
+              "horseNumber": 9,
+              "externalHorseId": "2021104205",
+              "name": "プチブール",
+              "jockey": "河原田",
+              "finishTime": "1:26.0",
+              "margin": "1/2",
+              "popularity": 3,
+              "odds": 8.7,
+              "passing": null,
+              "horseId": "9"
+            },
+            {
+              "position": 10,
+              "gateNumber": 6,
+              "horseNumber": 11,
+              "externalHorseId": "2022103704",
+              "name": "アスゴッド",
+              "jockey": "高橋優",
+              "finishTime": "1:26.2",
+              "margin": "1.1/4",
+              "popularity": 12,
+              "odds": 82.1,
+              "passing": null,
+              "horseId": "11"
+            },
+            {
+              "position": 11,
+              "gateNumber": 6,
+              "horseNumber": 12,
+              "externalHorseId": "2022102380",
+              "name": "シュレン",
+              "jockey": "中山遥",
+              "finishTime": "1:26.2",
+              "margin": "クビ",
+              "popularity": 7,
+              "odds": 12.7,
+              "passing": null,
+              "horseId": "12"
+            },
+            {
+              "position": 12,
+              "gateNumber": 2,
+              "horseNumber": 3,
+              "externalHorseId": "2021104464",
+              "name": "テンクウジョー",
+              "jockey": "長谷蓮",
+              "finishTime": "1:26.3",
+              "margin": "クビ",
+              "popularity": 13,
+              "odds": 109.3,
+              "passing": null,
+              "horseId": "3"
+            },
+            {
+              "position": 13,
+              "gateNumber": 4,
+              "horseNumber": 7,
+              "externalHorseId": "2023104372",
+              "name": "セレーノ",
+              "jockey": "遠藤",
+              "finishTime": "1:26.5",
+              "margin": "1.1/4",
+              "popularity": 6,
+              "odds": 11.7,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 14,
+              "gateNumber": 7,
+              "horseNumber": 13,
+              "externalHorseId": "2022102929",
+              "name": "ザハント",
+              "jockey": "長浜",
+              "finishTime": "1:26.7",
+              "margin": "1.1/4",
+              "popularity": 9,
+              "odds": 24.5,
+              "passing": null,
+              "horseId": "13"
+            },
+            {
+              "position": 15,
+              "gateNumber": 5,
+              "horseNumber": 10,
+              "externalHorseId": "2022103609",
+              "name": "モカラマーズ",
+              "jockey": "近藤翔",
+              "finishTime": "1:26.9",
+              "margin": "1.1/2",
+              "popularity": 8,
+              "odds": 24.3,
+              "passing": null,
+              "horseId": "10"
+            },
+            {
+              "position": 16,
+              "gateNumber": 4,
+              "horseNumber": 8,
+              "externalHorseId": "2017106722",
+              "name": "サイモンルモンド",
+              "jockey": "柴田裕",
+              "finishTime": "1:28.8",
+              "margin": "大",
+              "popularity": 16,
+              "odds": 243,
+              "passing": null,
+              "horseId": "8"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                5
+              ],
+              "payouts": [
+                390
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                5,
+                16,
+                1
+              ],
+              "payouts": [
+                150,
+                160,
+                570
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  5,
+                  16
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  1,
+                  16
+                ]
+              ],
+              "payouts": [
+                370,
+                1760,
+                1700
+              ]
+            }
+          },
+          "groundCondition": "Good"
+        }
       },
       {
         "courseId": "chukyo-dirt-1800-202607040511",
@@ -4980,7 +6410,236 @@
             "lastRaceDistance": 1800,
             "distanceChange": 0
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:40.905Z",
+          "winnerHorseId": "2",
+          "winnerHorseName": "ミスタージーティー",
+          "top3HorseIds": [
+            "2",
+            "1",
+            "5"
+          ],
+          "top3HorseNames": [
+            "ミスタージーティー",
+            "アラレタバシル",
+            "タマモキャリコ"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 2,
+              "horseNumber": 2,
+              "externalHorseId": "2021105856",
+              "name": "ミスタージーティー",
+              "jockey": "富田",
+              "finishTime": "1:51.0",
+              "margin": "",
+              "popularity": 9,
+              "odds": 21.9,
+              "passing": null,
+              "horseId": "2"
+            },
+            {
+              "position": 2,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2021107192",
+              "name": "アラレタバシル",
+              "jockey": "丸山",
+              "finishTime": "1:51.9",
+              "margin": "5",
+              "popularity": 2,
+              "odds": 4.7,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 3,
+              "gateNumber": 5,
+              "horseNumber": 5,
+              "externalHorseId": "2021103197",
+              "name": "タマモキャリコ",
+              "jockey": "秋山稔",
+              "finishTime": "1:51.9",
+              "margin": "クビ",
+              "popularity": 7,
+              "odds": 15.9,
+              "passing": null,
+              "horseId": "5"
+            },
+            {
+              "position": 4,
+              "gateNumber": 5,
+              "horseNumber": 6,
+              "externalHorseId": "2023104733",
+              "name": "タガノアバンドーネ",
+              "jockey": "吉原寛",
+              "finishTime": "1:52.4",
+              "margin": "3",
+              "popularity": 1,
+              "odds": 2.2,
+              "passing": null,
+              "horseId": "6"
+            },
+            {
+              "position": 5,
+              "gateNumber": 4,
+              "horseNumber": 4,
+              "externalHorseId": "2021106054",
+              "name": "ケーヴァラ",
+              "jockey": "柴田裕",
+              "finishTime": "1:52.4",
+              "margin": "クビ",
+              "popularity": 12,
+              "odds": 59.3,
+              "passing": null,
+              "horseId": "4"
+            },
+            {
+              "position": 6,
+              "gateNumber": 6,
+              "horseNumber": 8,
+              "externalHorseId": "2020100771",
+              "name": "ジョータルマエ",
+              "jockey": "鮫島良",
+              "finishTime": "1:52.8",
+              "margin": "2",
+              "popularity": 6,
+              "odds": 14,
+              "passing": null,
+              "horseId": "8"
+            },
+            {
+              "position": 7,
+              "gateNumber": 7,
+              "horseNumber": 9,
+              "externalHorseId": "2022105439",
+              "name": "ドラゴン",
+              "jockey": "松本",
+              "finishTime": "1:52.8",
+              "margin": "ハナ",
+              "popularity": 8,
+              "odds": 21.5,
+              "passing": null,
+              "horseId": "9"
+            },
+            {
+              "position": 8,
+              "gateNumber": 8,
+              "horseNumber": 12,
+              "externalHorseId": "2022105738",
+              "name": "ロフティストーリー",
+              "jockey": "亀田",
+              "finishTime": "1:52.9",
+              "margin": "3/4",
+              "popularity": 10,
+              "odds": 52.6,
+              "passing": null,
+              "horseId": "12"
+            },
+            {
+              "position": 9,
+              "gateNumber": 7,
+              "horseNumber": 10,
+              "externalHorseId": "2022102131",
+              "name": "ショウサンジョージ",
+              "jockey": "国分優",
+              "finishTime": "1:52.9",
+              "margin": "アタマ",
+              "popularity": 3,
+              "odds": 6.5,
+              "passing": null,
+              "horseId": "10"
+            },
+            {
+              "position": 10,
+              "gateNumber": 8,
+              "horseNumber": 11,
+              "externalHorseId": "2020106635",
+              "name": "メイショウシナノ",
+              "jockey": "今村聖",
+              "finishTime": "1:53.0",
+              "margin": "1/2",
+              "popularity": 11,
+              "odds": 55.2,
+              "passing": null,
+              "horseId": "11"
+            },
+            {
+              "position": 11,
+              "gateNumber": 6,
+              "horseNumber": 7,
+              "externalHorseId": "2022106644",
+              "name": "ロカヒ",
+              "jockey": "酒井",
+              "finishTime": "1:53.2",
+              "margin": "1.1/2",
+              "popularity": 4,
+              "odds": 11.7,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 12,
+              "gateNumber": 3,
+              "horseNumber": 3,
+              "externalHorseId": "2022101821",
+              "name": "ロードヴォイジャー",
+              "jockey": "田山",
+              "finishTime": "1:53.9",
+              "margin": "4",
+              "popularity": 5,
+              "odds": 13.9,
+              "passing": null,
+              "horseId": "3"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                2
+              ],
+              "payouts": [
+                2190
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                2,
+                1,
+                5
+              ],
+              "payouts": [
+                680,
+                180,
+                430
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  1,
+                  5
+                ]
+              ],
+              "payouts": [
+                2130,
+                3900,
+                890
+              ]
+            }
+          },
+          "groundCondition": "Good"
+        }
       },
       {
         "courseId": "chukyo-turf-1400-202607040512",
@@ -5581,7 +7240,320 @@
             "lastRaceDistance": 1400,
             "distanceChange": 0
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:41.124Z",
+          "winnerHorseId": "14",
+          "winnerHorseName": "フロンティエール",
+          "top3HorseIds": [
+            "14",
+            "11",
+            "7"
+          ],
+          "top3HorseNames": [
+            "フロンティエール",
+            "ベルサ",
+            "ホーリーステップ"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 7,
+              "horseNumber": 14,
+              "externalHorseId": "2022105012",
+              "name": "フロンティエール",
+              "jockey": "吉原寛",
+              "finishTime": "1:21.2",
+              "margin": "",
+              "popularity": 2,
+              "odds": 4.8,
+              "passing": null,
+              "horseId": "14"
+            },
+            {
+              "position": 2,
+              "gateNumber": 6,
+              "horseNumber": 11,
+              "externalHorseId": "2022103473",
+              "name": "ベルサ",
+              "jockey": "◇今村",
+              "finishTime": "1:21.3",
+              "margin": "1/2",
+              "popularity": 1,
+              "odds": 4.8,
+              "passing": null,
+              "horseId": "11"
+            },
+            {
+              "position": 3,
+              "gateNumber": 4,
+              "horseNumber": 7,
+              "externalHorseId": "2023102145",
+              "name": "ホーリーステップ",
+              "jockey": "藤懸",
+              "finishTime": "1:21.3",
+              "margin": "クビ",
+              "popularity": 7,
+              "odds": 11.2,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 4,
+              "gateNumber": 8,
+              "horseNumber": 18,
+              "externalHorseId": "2023105000",
+              "name": "モンシーク",
+              "jockey": "秋山稔",
+              "finishTime": "1:21.3",
+              "margin": "ハナ",
+              "popularity": 4,
+              "odds": 7.4,
+              "passing": null,
+              "horseId": "18"
+            },
+            {
+              "position": 5,
+              "gateNumber": 2,
+              "horseNumber": 3,
+              "externalHorseId": "2022103729",
+              "name": "セクシーマージュ",
+              "jockey": "酒井",
+              "finishTime": "1:21.4",
+              "margin": "1/2",
+              "popularity": 12,
+              "odds": 54.5,
+              "passing": null,
+              "horseId": "3"
+            },
+            {
+              "position": 6,
+              "gateNumber": 1,
+              "horseNumber": 2,
+              "externalHorseId": "2023100894",
+              "name": "ペプチドドリーム",
+              "jockey": "丸山",
+              "finishTime": "1:21.4",
+              "margin": "ハナ",
+              "popularity": 6,
+              "odds": 11,
+              "passing": null,
+              "horseId": "2"
+            },
+            {
+              "position": 7,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2022103155",
+              "name": "タイキオーベロン",
+              "jockey": "▲河原田",
+              "finishTime": "1:21.4",
+              "margin": "ハナ",
+              "popularity": 16,
+              "odds": 136.4,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 8,
+              "gateNumber": 2,
+              "horseNumber": 4,
+              "externalHorseId": "2023104357",
+              "name": "ヤマニンアレシス",
+              "jockey": "鮫島良",
+              "finishTime": "1:21.4",
+              "margin": "アタマ",
+              "popularity": 3,
+              "odds": 5.3,
+              "passing": null,
+              "horseId": "4"
+            },
+            {
+              "position": 9,
+              "gateNumber": 5,
+              "horseNumber": 10,
+              "externalHorseId": "2022104817",
+              "name": "ペールノエル",
+              "jockey": "亀田",
+              "finishTime": "1:21.5",
+              "margin": "クビ",
+              "popularity": 8,
+              "odds": 16.5,
+              "passing": null,
+              "horseId": "10"
+            },
+            {
+              "position": 10,
+              "gateNumber": 7,
+              "horseNumber": 15,
+              "externalHorseId": "2022105496",
+              "name": "ソリスディエス",
+              "jockey": "富田",
+              "finishTime": "1:21.6",
+              "margin": "1",
+              "popularity": 15,
+              "odds": 104.1,
+              "passing": null,
+              "horseId": "15"
+            },
+            {
+              "position": 11,
+              "gateNumber": 8,
+              "horseNumber": 16,
+              "externalHorseId": "2023102694",
+              "name": "トワニ",
+              "jockey": "☆田山",
+              "finishTime": "1:21.6",
+              "margin": "アタマ",
+              "popularity": 10,
+              "odds": 25,
+              "passing": null,
+              "horseId": "16"
+            },
+            {
+              "position": 12,
+              "gateNumber": 5,
+              "horseNumber": 9,
+              "externalHorseId": "2023102494",
+              "name": "スリラーナイト",
+              "jockey": "松本",
+              "finishTime": "1:21.6",
+              "margin": "アタマ",
+              "popularity": 13,
+              "odds": 68.9,
+              "passing": null,
+              "horseId": "9"
+            },
+            {
+              "position": 13,
+              "gateNumber": 4,
+              "horseNumber": 8,
+              "externalHorseId": "2022101445",
+              "name": "マテンロウカナロア",
+              "jockey": "◇永島",
+              "finishTime": "1:21.7",
+              "margin": "クビ",
+              "popularity": 5,
+              "odds": 10.8,
+              "passing": null,
+              "horseId": "8"
+            },
+            {
+              "position": 14,
+              "gateNumber": 7,
+              "horseNumber": 13,
+              "externalHorseId": "2023105561",
+              "name": "シャインフォーミー",
+              "jockey": "☆長浜",
+              "finishTime": "1:21.8",
+              "margin": "1",
+              "popularity": 14,
+              "odds": 103.6,
+              "passing": null,
+              "horseId": "13"
+            },
+            {
+              "position": 15,
+              "gateNumber": 3,
+              "horseNumber": 6,
+              "externalHorseId": "2023103733",
+              "name": "ラプランセス",
+              "jockey": "丸田",
+              "finishTime": "1:22.3",
+              "margin": "3",
+              "popularity": 11,
+              "odds": 32.7,
+              "passing": null,
+              "horseId": "6"
+            },
+            {
+              "position": 16,
+              "gateNumber": 6,
+              "horseNumber": 12,
+              "externalHorseId": "2023104442",
+              "name": "カズノダイジョウ",
+              "jockey": "△石田",
+              "finishTime": "1:22.4",
+              "margin": "クビ",
+              "popularity": 9,
+              "odds": 21.3,
+              "passing": null,
+              "horseId": "12"
+            },
+            {
+              "position": 17,
+              "gateNumber": 8,
+              "horseNumber": 17,
+              "externalHorseId": "2022104919",
+              "name": "ベイリークロア",
+              "jockey": "荻野琢",
+              "finishTime": "1:22.8",
+              "margin": "2.1/2",
+              "popularity": 17,
+              "odds": 145.5,
+              "passing": null,
+              "horseId": "17"
+            },
+            {
+              "position": 18,
+              "gateNumber": 3,
+              "horseNumber": 5,
+              "externalHorseId": "2022101383",
+              "name": "コヴェナント",
+              "jockey": "▲水沼",
+              "finishTime": "1:23.2",
+              "margin": "2.1/2",
+              "popularity": 18,
+              "odds": 544.7,
+              "passing": null,
+              "horseId": "5"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                14
+              ],
+              "payouts": [
+                480
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                14,
+                11,
+                7
+              ],
+              "payouts": [
+                200,
+                180,
+                380
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  11,
+                  14
+                ],
+                [
+                  7,
+                  14
+                ],
+                [
+                  7,
+                  11
+                ]
+              ],
+              "payouts": [
+                570,
+                1170,
+                1250
+              ]
+            }
+          },
+          "groundCondition": "Firm"
+        }
       },
       {
         "courseId": "chukyo-dirt-1400-202607040609",
@@ -8138,7 +10110,236 @@
             "lastRaceDistance": 1600,
             "distanceChange": 200
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:41.790Z",
+          "winnerHorseId": "8",
+          "winnerHorseName": "エピドゥブレ",
+          "top3HorseIds": [
+            "8",
+            "12",
+            "7"
+          ],
+          "top3HorseNames": [
+            "エピドゥブレ",
+            "ユイノリュウギ",
+            "エコロヴァルド"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 6,
+              "horseNumber": 8,
+              "externalHorseId": "2024106275",
+              "name": "エピドゥブレ",
+              "jockey": "北村友",
+              "finishTime": "1:51.7",
+              "margin": "",
+              "popularity": 1,
+              "odds": 3.7,
+              "passing": null,
+              "horseId": "8"
+            },
+            {
+              "position": 2,
+              "gateNumber": 8,
+              "horseNumber": 12,
+              "externalHorseId": "2024100431",
+              "name": "ユイノリュウギ",
+              "jockey": "木幡初",
+              "finishTime": "1:52.4",
+              "margin": "4",
+              "popularity": 6,
+              "odds": 10,
+              "passing": null,
+              "horseId": "12"
+            },
+            {
+              "position": 3,
+              "gateNumber": 6,
+              "horseNumber": 7,
+              "externalHorseId": "2024107319",
+              "name": "エコロヴァルド",
+              "jockey": "菱田",
+              "finishTime": "1:52.4",
+              "margin": "アタマ",
+              "popularity": 10,
+              "odds": 26.4,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 4,
+              "gateNumber": 7,
+              "horseNumber": 9,
+              "externalHorseId": "2024103428",
+              "name": "ヤマニンガルブ",
+              "jockey": "坂井",
+              "finishTime": "1:53.0",
+              "margin": "3.1/2",
+              "popularity": 8,
+              "odds": 12.9,
+              "passing": null,
+              "horseId": "9"
+            },
+            {
+              "position": 5,
+              "gateNumber": 7,
+              "horseNumber": 10,
+              "externalHorseId": "2024106409",
+              "name": "デュランバローズ",
+              "jockey": "岩田望",
+              "finishTime": "1:53.1",
+              "margin": "クビ",
+              "popularity": 5,
+              "odds": 9.6,
+              "passing": null,
+              "horseId": "10"
+            },
+            {
+              "position": 6,
+              "gateNumber": 3,
+              "horseNumber": 3,
+              "externalHorseId": "2024102951",
+              "name": "ニシノマサムネ",
+              "jockey": "高杉",
+              "finishTime": "1:53.5",
+              "margin": "2.1/2",
+              "popularity": 11,
+              "odds": 59.3,
+              "passing": null,
+              "horseId": "3"
+            },
+            {
+              "position": 7,
+              "gateNumber": 4,
+              "horseNumber": 4,
+              "externalHorseId": "2024102598",
+              "name": "ワンダーマーベル",
+              "jockey": "横山琉",
+              "finishTime": "1:53.9",
+              "margin": "2.1/2",
+              "popularity": 7,
+              "odds": 10.1,
+              "passing": null,
+              "horseId": "4"
+            },
+            {
+              "position": 8,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2024107155",
+              "name": "サンライズレガシー",
+              "jockey": "吉村",
+              "finishTime": "1:54.0",
+              "margin": "1",
+              "popularity": 2,
+              "odds": 4.4,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 9,
+              "gateNumber": 5,
+              "horseNumber": 5,
+              "externalHorseId": "2024108214",
+              "name": "ストライクアロー",
+              "jockey": "鮫島駿",
+              "finishTime": "1:54.8",
+              "margin": "5",
+              "popularity": 4,
+              "odds": 8.6,
+              "passing": null,
+              "horseId": "5"
+            },
+            {
+              "position": 10,
+              "gateNumber": 5,
+              "horseNumber": 6,
+              "externalHorseId": "2024108321",
+              "name": "リーチツモドライチ",
+              "jockey": "川田",
+              "finishTime": "1:55.1",
+              "margin": "1.3/4",
+              "popularity": 9,
+              "odds": 14.9,
+              "passing": null,
+              "horseId": "6"
+            },
+            {
+              "position": 11,
+              "gateNumber": 8,
+              "horseNumber": 11,
+              "externalHorseId": "2024109095",
+              "name": "チュウワアーチ",
+              "jockey": "松山",
+              "finishTime": "1:55.5",
+              "margin": "2.1/2",
+              "popularity": 3,
+              "odds": 7.6,
+              "passing": null,
+              "horseId": "11"
+            },
+            {
+              "position": 12,
+              "gateNumber": 2,
+              "horseNumber": 2,
+              "externalHorseId": "2024104573",
+              "name": "ティエルニート",
+              "jockey": "幸",
+              "finishTime": "1:56.7",
+              "margin": "7",
+              "popularity": 12,
+              "odds": 156,
+              "passing": null,
+              "horseId": "2"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                8
+              ],
+              "payouts": [
+                370
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                8,
+                12,
+                7
+              ],
+              "payouts": [
+                160,
+                250,
+                690
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  8,
+                  12
+                ],
+                [
+                  7,
+                  8
+                ],
+                [
+                  7,
+                  12
+                ]
+              ],
+              "payouts": [
+                580,
+                1180,
+                2480
+              ]
+            }
+          },
+          "groundCondition": "Good"
+        }
       },
       {
         "courseId": "hanshin-turf-2400-202609050510",
@@ -8451,7 +10652,194 @@
             "lastRaceDistance": 2200,
             "distanceChange": 200
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:41.964Z",
+          "winnerHorseId": "1",
+          "winnerHorseName": "ニュークレド",
+          "top3HorseIds": [
+            "1",
+            "3",
+            "2"
+          ],
+          "top3HorseNames": [
+            "ニュークレド",
+            "メディテラニアン",
+            "シホノペルフェット"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2022101601",
+              "name": "ニュークレド",
+              "jockey": "川田",
+              "finishTime": "2:24.3",
+              "margin": "",
+              "popularity": 3,
+              "odds": 5.3,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 2,
+              "gateNumber": 3,
+              "horseNumber": 3,
+              "externalHorseId": "2022105068",
+              "name": "メディテラニアン",
+              "jockey": "松山",
+              "finishTime": "2:25.0",
+              "margin": "4",
+              "popularity": 2,
+              "odds": 3.3,
+              "passing": null,
+              "horseId": "3"
+            },
+            {
+              "position": 3,
+              "gateNumber": 2,
+              "horseNumber": 2,
+              "externalHorseId": "2022104627",
+              "name": "シホノペルフェット",
+              "jockey": "高杉",
+              "finishTime": "2:25.2",
+              "margin": "1.1/4",
+              "popularity": 5,
+              "odds": 26.9,
+              "passing": null,
+              "horseId": "2"
+            },
+            {
+              "position": 4,
+              "gateNumber": 5,
+              "horseNumber": 5,
+              "externalHorseId": "2021101554",
+              "name": "アルベリック",
+              "jockey": "角田和",
+              "finishTime": "2:25.7",
+              "margin": "3",
+              "popularity": 9,
+              "odds": 168.8,
+              "passing": null,
+              "horseId": "5"
+            },
+            {
+              "position": 5,
+              "gateNumber": 4,
+              "horseNumber": 4,
+              "externalHorseId": "2021102988",
+              "name": "スズカミエール",
+              "jockey": "坂井",
+              "finishTime": "2:26.0",
+              "margin": "1.3/4",
+              "popularity": 6,
+              "odds": 35.5,
+              "passing": null,
+              "horseId": "4"
+            },
+            {
+              "position": 6,
+              "gateNumber": 8,
+              "horseNumber": 8,
+              "externalHorseId": "2021105285",
+              "name": "ライフセービング",
+              "jockey": "古川吉",
+              "finishTime": "2:26.2",
+              "margin": "1.1/4",
+              "popularity": 7,
+              "odds": 102.4,
+              "passing": null,
+              "horseId": "8"
+            },
+            {
+              "position": 7,
+              "gateNumber": 7,
+              "horseNumber": 7,
+              "externalHorseId": "2023103906",
+              "name": "レイクラシック",
+              "jockey": "岩田望",
+              "finishTime": "2:26.3",
+              "margin": "クビ",
+              "popularity": 1,
+              "odds": 1.7,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 8,
+              "gateNumber": 8,
+              "horseNumber": 9,
+              "externalHorseId": "2023106560",
+              "name": "メイショウナルカミ",
+              "jockey": "幸",
+              "finishTime": "2:26.8",
+              "margin": "3",
+              "popularity": 4,
+              "odds": 8.2,
+              "passing": null,
+              "horseId": "9"
+            },
+            {
+              "position": 9,
+              "gateNumber": 6,
+              "horseNumber": 6,
+              "externalHorseId": "2021103821",
+              "name": "ハイディージェン",
+              "jockey": "松若",
+              "finishTime": "2:28.0",
+              "margin": "7",
+              "popularity": 8,
+              "odds": 150.6,
+              "passing": null,
+              "horseId": "6"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                1
+              ],
+              "payouts": [
+                530
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                1,
+                3,
+                2
+              ],
+              "payouts": [
+                230,
+                160,
+                760
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "payouts": [
+                280,
+                1200,
+                930
+              ]
+            }
+          },
+          "groundCondition": "Firm"
+        }
       },
       {
         "courseId": "hanshin-turf-1200-202609050511",
@@ -8988,7 +11376,292 @@
             "lastRaceDistance": 1600,
             "distanceChange": -400
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:42.285Z",
+          "winnerHorseId": "5",
+          "winnerHorseName": "ジャスパーディビネ",
+          "top3HorseIds": [
+            "5",
+            "16",
+            "8"
+          ],
+          "top3HorseNames": [
+            "ジャスパーディビネ",
+            "アクートゥス",
+            "ベイビーキッス"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 3,
+              "horseNumber": 5,
+              "externalHorseId": "2022110112",
+              "name": "ジャスパーディビネ",
+              "jockey": "川田",
+              "finishTime": "1:07.6",
+              "margin": "",
+              "popularity": 1,
+              "odds": 2.5,
+              "passing": null,
+              "horseId": "5"
+            },
+            {
+              "position": 2,
+              "gateNumber": 8,
+              "horseNumber": 16,
+              "externalHorseId": "2020102625",
+              "name": "アクートゥス",
+              "jockey": "鮫島駿",
+              "finishTime": "1:08.0",
+              "margin": "2.1/2",
+              "popularity": 12,
+              "odds": 39.7,
+              "passing": null,
+              "horseId": "16"
+            },
+            {
+              "position": 3,
+              "gateNumber": 4,
+              "horseNumber": 8,
+              "externalHorseId": "2022102514",
+              "name": "ベイビーキッス",
+              "jockey": "菊沢",
+              "finishTime": "1:08.0",
+              "margin": "アタマ",
+              "popularity": 4,
+              "odds": 10.3,
+              "passing": null,
+              "horseId": "8"
+            },
+            {
+              "position": 4,
+              "gateNumber": 3,
+              "horseNumber": 6,
+              "externalHorseId": "2020103061",
+              "name": "シュタールヴィント",
+              "jockey": "坂井",
+              "finishTime": "1:08.4",
+              "margin": "2.1/2",
+              "popularity": 8,
+              "odds": 22.4,
+              "passing": null,
+              "horseId": "6"
+            },
+            {
+              "position": 5,
+              "gateNumber": 5,
+              "horseNumber": 9,
+              "externalHorseId": "2017101423",
+              "name": "ウイングレイテスト",
+              "jockey": "松岡",
+              "finishTime": "1:08.5",
+              "margin": "3/4",
+              "popularity": 9,
+              "odds": 27.6,
+              "passing": null,
+              "horseId": "9"
+            },
+            {
+              "position": 6,
+              "gateNumber": 7,
+              "horseNumber": 14,
+              "externalHorseId": "2021105599",
+              "name": "シンバーシア",
+              "jockey": "池添",
+              "finishTime": "1:08.6",
+              "margin": "クビ",
+              "popularity": 7,
+              "odds": 19.9,
+              "passing": null,
+              "horseId": "14"
+            },
+            {
+              "position": 7,
+              "gateNumber": 7,
+              "horseNumber": 13,
+              "externalHorseId": "2021103092",
+              "name": "ナムラローズマリー",
+              "jockey": "吉田隼",
+              "finishTime": "1:08.6",
+              "margin": "クビ",
+              "popularity": 6,
+              "odds": 14.9,
+              "passing": null,
+              "horseId": "13"
+            },
+            {
+              "position": 8,
+              "gateNumber": 1,
+              "horseNumber": 2,
+              "externalHorseId": "2018104633",
+              "name": "テーオーダヴィンチ",
+              "jockey": "菱田",
+              "finishTime": "1:08.7",
+              "margin": "クビ",
+              "popularity": 13,
+              "odds": 48.5,
+              "passing": null,
+              "horseId": "2"
+            },
+            {
+              "position": 9,
+              "gateNumber": 6,
+              "horseNumber": 12,
+              "externalHorseId": "2023107020",
+              "name": "サンアントワーヌ",
+              "jockey": "松山",
+              "finishTime": "1:08.7",
+              "margin": "クビ",
+              "popularity": 2,
+              "odds": 4.2,
+              "passing": null,
+              "horseId": "12"
+            },
+            {
+              "position": 10,
+              "gateNumber": 4,
+              "horseNumber": 7,
+              "externalHorseId": "2021101924",
+              "name": "フィオライア",
+              "jockey": "小沢",
+              "finishTime": "1:08.7",
+              "margin": "ハナ",
+              "popularity": 10,
+              "odds": 28,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 11,
+              "gateNumber": 2,
+              "horseNumber": 3,
+              "externalHorseId": "2020110090",
+              "name": "ティニア",
+              "jockey": "松若",
+              "finishTime": "1:08.7",
+              "margin": "クビ",
+              "popularity": 5,
+              "odds": 14.9,
+              "passing": null,
+              "horseId": "3"
+            },
+            {
+              "position": 12,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2020103325",
+              "name": "プロトポロス",
+              "jockey": "北村友",
+              "finishTime": "1:08.7",
+              "margin": "ハナ",
+              "popularity": 3,
+              "odds": 8.3,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 13,
+              "gateNumber": 8,
+              "horseNumber": 15,
+              "externalHorseId": "2019110102",
+              "name": "デュガ",
+              "jockey": "古川吉",
+              "finishTime": "1:09.0",
+              "margin": "1.1/2",
+              "popularity": 15,
+              "odds": 77,
+              "passing": null,
+              "horseId": "15"
+            },
+            {
+              "position": 14,
+              "gateNumber": 6,
+              "horseNumber": 11,
+              "externalHorseId": "2019100214",
+              "name": "ウインモナーク",
+              "jockey": "横山琉",
+              "finishTime": "1:09.0",
+              "margin": "クビ",
+              "popularity": 14,
+              "odds": 53.3,
+              "passing": null,
+              "horseId": "11"
+            },
+            {
+              "position": 15,
+              "gateNumber": 5,
+              "horseNumber": 10,
+              "externalHorseId": "2019103714",
+              "name": "メイショウソラフネ",
+              "jockey": "幸",
+              "finishTime": "1:09.2",
+              "margin": "1.1/4",
+              "popularity": 11,
+              "odds": 35.2,
+              "passing": null,
+              "horseId": "10"
+            },
+            {
+              "position": 16,
+              "gateNumber": 2,
+              "horseNumber": 4,
+              "externalHorseId": "2020101419",
+              "name": "ブーケファロス",
+              "jockey": "木幡初",
+              "finishTime": "1:09.2",
+              "margin": "クビ",
+              "popularity": 16,
+              "odds": 209.3,
+              "passing": null,
+              "horseId": "4"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                5
+              ],
+              "payouts": [
+                250
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                5,
+                16,
+                8
+              ],
+              "payouts": [
+                160,
+                670,
+                270
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  5,
+                  16
+                ],
+                [
+                  5,
+                  8
+                ],
+                [
+                  8,
+                  16
+                ]
+              ],
+              "payouts": [
+                1490,
+                550,
+                4060
+              ]
+            }
+          },
+          "groundCondition": "Firm"
+        }
       },
       {
         "courseId": "hanshin-turf-1200-202609050512",
@@ -9525,7 +12198,292 @@
             "lastRaceDistance": 1200,
             "distanceChange": 0
           }
-        ]
+        ],
+        "result": {
+          "updatedAt": "2026-12-20T04:36:42.991Z",
+          "winnerHorseId": "3",
+          "winnerHorseName": "メランコリニスタ",
+          "top3HorseIds": [
+            "3",
+            "2",
+            "6"
+          ],
+          "top3HorseNames": [
+            "メランコリニスタ",
+            "マナボニート",
+            "グッドピース"
+          ],
+          "finishers": [
+            {
+              "position": 1,
+              "gateNumber": 2,
+              "horseNumber": 3,
+              "externalHorseId": "2023105210",
+              "name": "メランコリニスタ",
+              "jockey": "岩田望",
+              "finishTime": "1:08.3",
+              "margin": "",
+              "popularity": 2,
+              "odds": 5.6,
+              "passing": null,
+              "horseId": "3"
+            },
+            {
+              "position": 2,
+              "gateNumber": 1,
+              "horseNumber": 2,
+              "externalHorseId": "2023100617",
+              "name": "マナボニート",
+              "jockey": "菱田",
+              "finishTime": "1:08.5",
+              "margin": "1.1/2",
+              "popularity": 3,
+              "odds": 6,
+              "passing": null,
+              "horseId": "2"
+            },
+            {
+              "position": 3,
+              "gateNumber": 3,
+              "horseNumber": 6,
+              "externalHorseId": "2023110055",
+              "name": "グッドピース",
+              "jockey": "鮫島駿",
+              "finishTime": "1:08.6",
+              "margin": "クビ",
+              "popularity": 4,
+              "odds": 7.4,
+              "passing": null,
+              "horseId": "6"
+            },
+            {
+              "position": 4,
+              "gateNumber": 7,
+              "horseNumber": 13,
+              "externalHorseId": "2023100942",
+              "name": "マウンテンバローズ",
+              "jockey": "川田",
+              "finishTime": "1:08.6",
+              "margin": "クビ",
+              "popularity": 1,
+              "odds": 2.7,
+              "passing": null,
+              "horseId": "13"
+            },
+            {
+              "position": 5,
+              "gateNumber": 2,
+              "horseNumber": 4,
+              "externalHorseId": "2023107204",
+              "name": "デイトナチャンプ",
+              "jockey": "吉村",
+              "finishTime": "1:08.7",
+              "margin": "1/2",
+              "popularity": 6,
+              "odds": 10.3,
+              "passing": null,
+              "horseId": "4"
+            },
+            {
+              "position": 6,
+              "gateNumber": 6,
+              "horseNumber": 12,
+              "externalHorseId": "2021105584",
+              "name": "ツーネサーン",
+              "jockey": "坂井",
+              "finishTime": "1:09.0",
+              "margin": "1.1/2",
+              "popularity": 10,
+              "odds": 47.6,
+              "passing": null,
+              "horseId": "12"
+            },
+            {
+              "position": 7,
+              "gateNumber": 4,
+              "horseNumber": 7,
+              "externalHorseId": "2020103632",
+              "name": "スイミーユニバンス",
+              "jockey": "浜中",
+              "finishTime": "1:09.0",
+              "margin": "ハナ",
+              "popularity": 9,
+              "odds": 43.4,
+              "passing": null,
+              "horseId": "7"
+            },
+            {
+              "position": 8,
+              "gateNumber": 5,
+              "horseNumber": 9,
+              "externalHorseId": "2022102594",
+              "name": "ミキノバカラ",
+              "jockey": "太宰",
+              "finishTime": "1:09.0",
+              "margin": "アタマ",
+              "popularity": 16,
+              "odds": 178.4,
+              "passing": null,
+              "horseId": "9"
+            },
+            {
+              "position": 9,
+              "gateNumber": 5,
+              "horseNumber": 10,
+              "externalHorseId": "2023102661",
+              "name": "タナスーペルノーバ",
+              "jockey": "高杉",
+              "finishTime": "1:09.0",
+              "margin": "クビ",
+              "popularity": 5,
+              "odds": 8.1,
+              "passing": null,
+              "horseId": "10"
+            },
+            {
+              "position": 10,
+              "gateNumber": 1,
+              "horseNumber": 1,
+              "externalHorseId": "2022100962",
+              "name": "クイーンズデイ",
+              "jockey": "国分恭",
+              "finishTime": "1:09.1",
+              "margin": "クビ",
+              "popularity": 7,
+              "odds": 18.5,
+              "passing": null,
+              "horseId": "1"
+            },
+            {
+              "position": 11,
+              "gateNumber": 4,
+              "horseNumber": 8,
+              "externalHorseId": "2022103039",
+              "name": "スネーフリンガ",
+              "jockey": "幸",
+              "finishTime": "1:09.4",
+              "margin": "1.3/4",
+              "popularity": 11,
+              "odds": 72.7,
+              "passing": null,
+              "horseId": "8"
+            },
+            {
+              "position": 12,
+              "gateNumber": 7,
+              "horseNumber": 14,
+              "externalHorseId": "2023105300",
+              "name": "スウィッチインラヴ",
+              "jockey": "北村友",
+              "finishTime": "1:09.4",
+              "margin": "クビ",
+              "popularity": 8,
+              "odds": 21.7,
+              "passing": null,
+              "horseId": "14"
+            },
+            {
+              "position": 13,
+              "gateNumber": 8,
+              "horseNumber": 15,
+              "externalHorseId": "2021105873",
+              "name": "シュブロンレーヴル",
+              "jockey": "小沢",
+              "finishTime": "1:09.6",
+              "margin": "1",
+              "popularity": 15,
+              "odds": 176.6,
+              "passing": null,
+              "horseId": "15"
+            },
+            {
+              "position": 14,
+              "gateNumber": 6,
+              "horseNumber": 11,
+              "externalHorseId": "2023103721",
+              "name": "ルージュサウダージ",
+              "jockey": "角田和",
+              "finishTime": "1:09.7",
+              "margin": "3/4",
+              "popularity": 14,
+              "odds": 131.3,
+              "passing": null,
+              "horseId": "11"
+            },
+            {
+              "position": 15,
+              "gateNumber": 3,
+              "horseNumber": 5,
+              "externalHorseId": "2023100214",
+              "name": "シーグルロス",
+              "jockey": "◇古川奈",
+              "finishTime": "1:10.0",
+              "margin": "2",
+              "popularity": 13,
+              "odds": 112.5,
+              "passing": null,
+              "horseId": "5"
+            },
+            {
+              "position": 16,
+              "gateNumber": 8,
+              "horseNumber": 16,
+              "externalHorseId": "2022104501",
+              "name": "パリコレジェンヌ",
+              "jockey": "松山",
+              "finishTime": "1:10.0",
+              "margin": "ハナ",
+              "popularity": 12,
+              "odds": 83.6,
+              "passing": null,
+              "horseId": "16"
+            }
+          ],
+          "payouts": {
+            "tansho": {
+              "resultNumbers": [
+                3
+              ],
+              "payouts": [
+                560
+              ]
+            },
+            "fukusho": {
+              "resultNumbers": [
+                3,
+                2,
+                6
+              ],
+              "payouts": [
+                250,
+                270,
+                220
+              ]
+            },
+            "wide": {
+              "resultNumbers": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  2,
+                  6
+                ]
+              ],
+              "payouts": [
+                820,
+                1090,
+                1130
+              ]
+            }
+          },
+          "groundCondition": "Firm"
+        }
       },
       {
         "courseId": "hanshin-dirt-1400-202609050609",
