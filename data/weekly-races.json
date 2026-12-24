@@ -730,7 +730,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "nakayama-turf-2000-202606050711",
@@ -1427,7 +1428,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "nakayama-turf-2500-202606050712",
@@ -2060,7 +2062,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "nakayama-turf-2500-202606050809",
@@ -2083,7 +2086,7 @@
         "hasRace": true,
         "raceDate": "2026-12-27",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 14,
         "horses": [
           {
             "id": "1",
@@ -3102,7 +3105,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "nakayama-turf-2500-202606050811",
@@ -3799,7 +3803,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "nakayama-turf-1600-202606050812",
@@ -4464,7 +4469,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "hanshin-turf-1400-202609050709",
@@ -4809,7 +4815,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "hanshin-dirt-1800-202609050710",
@@ -5250,7 +5257,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "hanshin-turf-1400-202609050711",
@@ -5787,7 +5795,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "hanshin-turf-1800-202609050712",
@@ -6445,7 +6454,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "hanshin-turf-2000-202609050810",
@@ -6886,7 +6896,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "hanshin-dirt-1400-202609050811",
@@ -7455,7 +7466,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       },
       {
         "courseId": "hanshin-turf-1200-202609050812",
@@ -7896,7 +7908,8 @@
             "lastRaceDistance": 0,
             "distanceChange": 0
           }
-        ]
+        ],
+        "excludedReason": "INCORRECT_RACE_ID"
       }
     ]
   },
