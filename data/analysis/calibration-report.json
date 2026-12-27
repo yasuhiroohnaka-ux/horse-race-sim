@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T15:10:14.732Z",
-  "sampleSize": 615,
+  "generatedAt": "2026-12-27T15:58:43.460Z",
+  "sampleSize": 616,
   "dataQualityExcludedCount": 7,
   "dateRange": {
     "from": "2026-03-06",
-    "to": "2026-12-19"
+    "to": "2026-12-26"
   },
   "winCalibration": {
     "coef": {
-      "a": -0.7939,
-      "b": 3.2191
+      "a": -0.796,
+      "b": 3.2238
     },
     "deployedCoef": {
       "a": -0.7442,
@@ -39,23 +39,23 @@
         "brier": 0.2385
       },
       "rawMarket": {
-        "logLoss": 0.5751,
-        "brier": 0.1937
+        "logLoss": 0.5746,
+        "brier": 0.1935
       },
       "calibrated": {
-        "logLoss": 0.5748,
-        "brier": 0.1939
+        "logLoss": 0.5744,
+        "brier": 0.1937
       },
       "deployed": {
-        "logLoss": 0.5751,
-        "brier": 0.1941
+        "logLoss": 0.5747,
+        "brier": 0.1939
       }
     }
   },
   "placeCalibration": {
     "coef": {
-      "a": -0.867,
-      "b": 1.2873
+      "a": -0.86,
+      "b": 1.2834
     },
     "deployedCoef": {
       "a": -0.7165,
@@ -81,23 +81,23 @@
     },
     "metrics": {
       "rawModel": {
-        "logLoss": 0.6855,
-        "brier": 0.2451
+        "logLoss": 0.6849,
+        "brier": 0.2449
       },
       "calibrated": {
-        "logLoss": 0.6461,
-        "brier": 0.2276
+        "logLoss": 0.646,
+        "brier": 0.2275
       },
       "deployed": {
-        "logLoss": 0.6473,
-        "brier": 0.2282
+        "logLoss": 0.6471,
+        "brier": 0.2281
       }
     }
   },
   "placeOddsModel": {
-    "slope": 0.1723,
-    "intercept": 0.8668,
-    "sampleSize": 370
+    "slope": 0.173,
+    "intercept": 0.8659,
+    "sampleSize": 371
   },
   "marketGapBands": [
     {
@@ -112,13 +112,13 @@
     },
     {
       "band": "fair_priced (±5pt一致)",
-      "n": 281,
+      "n": 282,
       "tanHit": "23.8%",
-      "fukuHit": "56.9%",
-      "wideHit": "24.2%",
-      "tanRoi": "71.9%",
-      "fukuRoi": "83.5%",
-      "wideRoi": "80.5%"
+      "fukuHit": "57.1%",
+      "wideHit": "24.5%",
+      "tanRoi": "71.6%",
+      "fukuRoi": "83.9%",
+      "wideRoi": "82.9%"
     },
     {
       "band": "overbet_moderate (市場5-15pt高い)",
@@ -146,14 +146,14 @@
       "band": "0.3-0.45",
       "n": 92,
       "avgRaw": "43.3%",
-      "avgCalibrated": "16.2%",
+      "avgCalibrated": "16.1%",
       "actual": "22.8%"
     },
     {
       "band": "0.45-0.5",
-      "n": 321,
+      "n": 322,
       "avgRaw": "47.6%",
-      "avgCalibrated": "25.1%",
+      "avgCalibrated": "25.0%",
       "actual": "22.4%"
     },
     {
@@ -167,7 +167,7 @@
       "band": "0.6-1.0",
       "n": 3,
       "avgRaw": "62.4%",
-      "avgCalibrated": "69.6%",
+      "avgCalibrated": "69.7%",
       "actual": "100.0%"
     }
   ],
@@ -176,21 +176,21 @@
       "band": "0-0.6",
       "n": 3,
       "avgRaw": "59.1%",
-      "avgCalibrated": "40.3%",
+      "avgCalibrated": "40.4%",
       "actual": "66.7%"
     },
     {
       "band": "0.6-0.7",
-      "n": 245,
+      "n": 246,
       "avgRaw": "66.5%",
-      "avgCalibrated": "50.4%",
-      "actual": "49.4%"
+      "avgCalibrated": "50.5%",
+      "actual": "49.6%"
     },
     {
       "band": "0.7-0.8",
       "n": 264,
       "avgRaw": "74.1%",
-      "avgCalibrated": "62.0%",
+      "avgCalibrated": "62.1%",
       "actual": "62.1%"
     },
     {
@@ -202,23 +202,23 @@
     }
   ],
   "overall": {
-    "n": 615,
-    "tanHit": "28.8%",
+    "n": 616,
+    "tanHit": "28.7%",
     "fukuHit": "60.2%",
-    "wideHit": "27.3%",
-    "tanRoi": "74.5%",
-    "fukuRoi": "85.5%",
-    "wideRoi": "81.7%"
+    "wideHit": "27.4%",
+    "tanRoi": "74.4%",
+    "fukuRoi": "85.7%",
+    "wideRoi": "82.8%"
   },
   "classificationBacktest": {
     "skip": {
-      "n": 197,
-      "tanHit": "14.2%",
-      "fukuHit": "49.2%",
-      "wideHit": "16.2%",
-      "tanRoi": "61.3%",
-      "fukuRoi": "84.0%",
-      "wideRoi": "68.6%"
+      "n": 198,
+      "tanHit": "14.1%",
+      "fukuHit": "49.5%",
+      "wideHit": "16.7%",
+      "tanRoi": "61.0%",
+      "fukuRoi": "84.6%",
+      "wideRoi": "72.0%"
     },
     "win": {
       "n": 239,
@@ -241,43 +241,34 @@
   },
   "candidateClassificationBacktest": {
     "skip": {
-      "n": 210,
-      "tanHit": "15.7%",
-      "fukuHit": "50.5%",
-      "wideHit": "16.7%",
-      "tanRoi": "64.6%",
-      "fukuRoi": "86.7%",
-      "wideRoi": "68.7%"
+      "n": 211,
+      "tanHit": "15.6%",
+      "fukuHit": "50.7%",
+      "wideHit": "17.1%",
+      "tanRoi": "64.3%",
+      "fukuRoi": "87.3%",
+      "wideRoi": "71.9%"
     },
     "win": {
-      "n": 213,
+      "n": 208,
       "tanHit": "41.8%",
-      "fukuHit": "73.2%",
-      "wideHit": "38.5%",
-      "tanRoi": "83.8%",
-      "fukuRoi": "88.8%",
-      "wideRoi": "88.7%"
+      "fukuHit": "73.1%",
+      "wideHit": "38.9%",
+      "tanRoi": "83.0%",
+      "fukuRoi": "88.0%",
+      "wideRoi": "89.9%"
     },
     "place": {
-      "n": 192,
-      "tanHit": "28.6%",
-      "fukuHit": "56.3%",
-      "wideHit": "26.6%",
-      "tanRoi": "74.9%",
-      "fukuRoi": "80.7%",
-      "wideRoi": "88.3%"
+      "n": 197,
+      "tanHit": "28.9%",
+      "fukuHit": "56.9%",
+      "wideHit": "26.4%",
+      "tanRoi": "76.0%",
+      "fukuRoi": "81.8%",
+      "wideRoi": "87.1%"
     }
   },
   "recentClassificationBacktest": {
-    "skip": {
-      "n": 18,
-      "tanHit": "11.1%",
-      "fukuHit": "61.1%",
-      "wideHit": "11.1%",
-      "tanRoi": "58.3%",
-      "fukuRoi": "107.2%",
-      "wideRoi": "41.7%"
-    },
     "win": {
       "n": 13,
       "tanHit": "46.2%",
@@ -286,6 +277,15 @@
       "tanRoi": "86.9%",
       "fukuRoi": "107.7%",
       "wideRoi": "77.7%"
+    },
+    "skip": {
+      "n": 18,
+      "tanHit": "11.1%",
+      "fukuHit": "66.7%",
+      "wideHit": "16.7%",
+      "tanRoi": "58.3%",
+      "fukuRoi": "118.9%",
+      "wideRoi": "83.3%"
     },
     "place": {
       "n": 19,
@@ -298,55 +298,55 @@
     }
   },
   "marketBaseline": {
-    "eligibleLiveCount": 502,
-    "unavailableCount": 216,
+    "eligibleLiveCount": 503,
+    "unavailableCount": 240,
     "overall": {
-      "n": 286,
-      "honmeiHitRate": 27.972027972027973,
-      "honmeiRoi": 70.5944055944056,
-      "favoriteHitRate": 28.67132867132867,
-      "favoriteRoi": 72.58741258741259,
-      "hitRateDelta": -0.6993006993006965,
-      "roiDelta": -1.9930069930069862
+      "n": 263,
+      "honmeiHitRate": 25.85551330798479,
+      "honmeiRoi": 67.14828897338403,
+      "favoriteHitRate": 26.61596958174905,
+      "favoriteRoi": 69.31558935361217,
+      "hitRateDelta": -0.7604562737642588,
+      "roiDelta": -2.1673003802281414
     },
     "byClassification": {
       "win": {
-        "n": 103,
-        "honmeiHitRate": 36.89320388349515,
-        "honmeiRoi": 69.22330097087378,
-        "favoriteHitRate": 37.86407766990291,
-        "favoriteRoi": 71.55339805825243,
-        "hitRateDelta": -0.9708737864077648,
-        "roiDelta": -2.330097087378647
+        "n": 92,
+        "honmeiHitRate": 32.608695652173914,
+        "honmeiRoi": 60.65217391304348,
+        "favoriteHitRate": 33.69565217391305,
+        "favoriteRoi": 63.26086956521739,
+        "hitRateDelta": -1.0869565217391326,
+        "roiDelta": -2.608695652173914
       },
       "place": {
-        "n": 88,
-        "honmeiHitRate": 30.681818181818183,
-        "honmeiRoi": 80.9090909090909,
-        "favoriteHitRate": 30.681818181818183,
-        "favoriteRoi": 80.9090909090909,
+        "n": 83,
+        "honmeiHitRate": 28.91566265060241,
+        "honmeiRoi": 77.71084337349397,
+        "favoriteHitRate": 28.91566265060241,
+        "favoriteRoi": 77.71084337349397,
         "hitRateDelta": 0,
         "roiDelta": 0
       },
       "skip": {
-        "n": 95,
-        "honmeiHitRate": 15.789473684210526,
-        "honmeiRoi": 62.526315789473685,
-        "favoriteHitRate": 16.842105263157894,
-        "favoriteRoi": 66,
-        "hitRateDelta": -1.0526315789473681,
-        "roiDelta": -3.473684210526315
+        "n": 88,
+        "honmeiHitRate": 15.909090909090908,
+        "honmeiRoi": 63.97727272727273,
+        "favoriteHitRate": 17.045454545454547,
+        "favoriteRoi": 67.72727272727273,
+        "hitRateDelta": -1.1363636363636385,
+        "roiDelta": -3.750000000000007
       }
     },
     "disagreement": {
       "overall": {
-        "n": 31,
-        "honmeiHitRate": 16.129032258064516,
-        "honmeiRoi": 70.64516129032258,
-        "favoriteHitRate": 22.580645161290324,
-        "favoriteRoi": 89.03225806451613,
-        "hitRateDelta": -6.451612903225808,
-        "roiDelta": -18.38709677419355
+        "n": 29,
+        "honmeiHitRate": 17.24137931034483,
+        "honmeiRoi": 75.51724137931035,
+        "favoriteHitRate": 24.137931034482758,
+        "favoriteRoi": 95.17241379310344,
+        "hitRateDelta": -6.896551724137929,
+        "roiDelta": -19.655172413793096
       },
       "byClassification": {
         "win": {
@@ -368,13 +368,13 @@
           "roiDelta": 0
         },
         "skip": {
-          "n": 28,
-          "honmeiHitRate": 17.857142857142858,
-          "honmeiRoi": 78.21428571428571,
-          "favoriteHitRate": 21.428571428571427,
-          "favoriteRoi": 90,
-          "hitRateDelta": -3.5714285714285694,
-          "roiDelta": -11.785714285714292
+          "n": 26,
+          "honmeiHitRate": 19.23076923076923,
+          "honmeiRoi": 84.23076923076923,
+          "favoriteHitRate": 23.076923076923077,
+          "favoriteRoi": 96.92307692307692,
+          "hitRateDelta": -3.8461538461538467,
+          "roiDelta": -12.692307692307693
         }
       }
     }
@@ -382,15 +382,15 @@
   "monitoring": {
     "recordComposition": {
       "livePreRace": {
-        "n": 502,
+        "n": 503,
         "overall": {
-          "n": 502,
-          "tanHit": "29.1%",
+          "n": 503,
+          "tanHit": "29.0%",
           "fukuHit": "59.8%",
-          "wideHit": "26.3%",
-          "tanRoi": "72.9%",
-          "fukuRoi": "84.5%",
-          "wideRoi": "76.1%"
+          "wideHit": "26.4%",
+          "tanRoi": "72.8%",
+          "fukuRoi": "84.7%",
+          "wideRoi": "77.4%"
         },
         "classification": {
           "win": {
@@ -403,13 +403,13 @@
             "wideRoi": "82.9%"
           },
           "skip": {
-            "n": 162,
-            "tanHit": "14.2%",
-            "fukuHit": "46.9%",
-            "wideHit": "13.6%",
-            "tanRoi": "58.9%",
-            "fukuRoi": "80.2%",
-            "wideRoi": "53.6%"
+            "n": 163,
+            "tanHit": "14.1%",
+            "fukuHit": "47.2%",
+            "wideHit": "14.1%",
+            "tanRoi": "58.5%",
+            "fukuRoi": "81.0%",
+            "wideRoi": "57.9%"
           },
           "place": {
             "n": 149,
@@ -466,21 +466,21 @@
     },
     "postCalibrationHoldout": {
       "cutoffDate": "2026-06-07",
-      "n": 360,
+      "n": 361,
       "dateRange": {
         "from": "2026-06-13",
-        "to": "2026-12-19"
+        "to": "2026-12-26"
       },
       "win": {
         "rawModel": 0.6693,
-        "rawMarket": 0.5551,
-        "deployed": 0.5697,
-        "candidate": 0.5692
+        "rawMarket": 0.5544,
+        "deployed": 0.569,
+        "candidate": 0.5685
       },
       "place": {
-        "rawModel": 0.7007,
-        "deployed": 0.6562,
-        "candidate": 0.6538
+        "rawModel": 0.6998,
+        "deployed": 0.656,
+        "candidate": 0.6537
       },
       "deployedClassification": {
         "win": {
@@ -493,13 +493,13 @@
           "wideRoi": "72.0%"
         },
         "skip": {
-          "n": 118,
-          "tanHit": "13.6%",
-          "fukuHit": "45.8%",
-          "wideHit": "14.4%",
-          "tanRoi": "53.6%",
-          "fukuRoi": "79.6%",
-          "wideRoi": "58.9%"
+          "n": 119,
+          "tanHit": "13.4%",
+          "fukuHit": "46.2%",
+          "wideHit": "15.1%",
+          "tanRoi": "53.1%",
+          "fukuRoi": "80.7%",
+          "wideRoi": "64.7%"
         },
         "place": {
           "n": 109,
@@ -513,77 +513,68 @@
       },
       "candidateClassification": {
         "win": {
-          "n": 118,
-          "tanHit": "39.8%",
-          "fukuHit": "71.2%",
-          "wideHit": "37.3%",
-          "tanRoi": "74.6%",
-          "fukuRoi": "86.4%",
-          "wideRoi": "81.2%"
+          "n": 115,
+          "tanHit": "40.0%",
+          "fukuHit": "71.3%",
+          "wideHit": "37.4%",
+          "tanRoi": "73.4%",
+          "fukuRoi": "86.3%",
+          "wideRoi": "81.5%"
         },
         "skip": {
-          "n": 126,
-          "tanHit": "15.1%",
-          "fukuHit": "46.8%",
-          "wideHit": "15.1%",
-          "tanRoi": "57.1%",
-          "fukuRoi": "81.5%",
-          "wideRoi": "60.9%"
+          "n": 127,
+          "tanHit": "15.0%",
+          "fukuHit": "47.2%",
+          "wideHit": "15.7%",
+          "tanRoi": "56.7%",
+          "fukuRoi": "82.5%",
+          "wideRoi": "66.3%"
         },
         "place": {
-          "n": 116,
-          "tanHit": "30.2%",
-          "fukuHit": "58.6%",
-          "wideHit": "25.0%",
-          "tanRoi": "74.9%",
-          "fukuRoi": "80.9%",
+          "n": 119,
+          "tanHit": "30.3%",
+          "fukuHit": "58.8%",
+          "wideHit": "25.2%",
+          "tanRoi": "76.1%",
+          "fukuRoi": "81.2%",
           "wideRoi": "67.6%"
         }
       }
     },
     "rollingRefitValidation": {
       "train": {
-        "n": 565,
+        "n": 566,
         "dateRange": {
           "from": "2026-03-06",
           "to": "2026-11-08"
         },
         "winCoef": {
-          "a": -0.79,
-          "b": 3.0727
+          "a": -0.7916,
+          "b": 3.0845
         },
         "placeCoef": {
-          "a": -0.8312,
-          "b": 1.2459
+          "a": -0.8457,
+          "b": 1.257
         }
       },
       "test": {
         "n": 50,
         "dateRange": {
           "from": "2026-11-08",
-          "to": "2026-12-19"
+          "to": "2026-12-26"
         },
         "win": {
-          "rawModel": 0.6584,
-          "rawMarket": 0.515,
-          "deployed": 0.5285,
-          "candidate": 0.5279
+          "rawModel": 0.6593,
+          "rawMarket": 0.5169,
+          "deployed": 0.53,
+          "candidate": 0.5292
         },
         "place": {
-          "rawModel": 0.6677,
-          "deployed": 0.6298,
-          "candidate": 0.6297
+          "rawModel": 0.6543,
+          "deployed": 0.6268,
+          "candidate": 0.6287
         },
         "deployedClassification": {
-          "skip": {
-            "n": 18,
-            "tanHit": "11.1%",
-            "fukuHit": "61.1%",
-            "wideHit": "11.1%",
-            "tanRoi": "58.3%",
-            "fukuRoi": "107.2%",
-            "wideRoi": "41.7%"
-          },
           "win": {
             "n": 13,
             "tanHit": "46.2%",
@@ -592,6 +583,15 @@
             "tanRoi": "86.9%",
             "fukuRoi": "107.7%",
             "wideRoi": "77.7%"
+          },
+          "skip": {
+            "n": 18,
+            "tanHit": "11.1%",
+            "fukuHit": "66.7%",
+            "wideHit": "16.7%",
+            "tanRoi": "58.3%",
+            "fukuRoi": "118.9%",
+            "wideRoi": "83.3%"
           },
           "place": {
             "n": 19,
@@ -604,15 +604,6 @@
           }
         },
         "candidateClassification": {
-          "skip": {
-            "n": 20,
-            "tanHit": "10.0%",
-            "fukuHit": "60.0%",
-            "wideHit": "10.0%",
-            "tanRoi": "52.5%",
-            "fukuRoi": "108.0%",
-            "wideRoi": "37.5%"
-          },
           "win": {
             "n": 12,
             "tanHit": "50.0%",
@@ -630,67 +621,76 @@
             "tanRoi": "70.6%",
             "fukuRoi": "56.7%",
             "wideRoi": "44.4%"
+          },
+          "skip": {
+            "n": 20,
+            "tanHit": "10.0%",
+            "fukuHit": "65.0%",
+            "wideHit": "15.0%",
+            "tanRoi": "52.5%",
+            "fukuRoi": "118.5%",
+            "wideRoi": "75.0%"
           }
         }
       },
       "adoptionGate": {
         "candidateWinBeatsMarket": false,
         "candidateWinNoWorseThanDeployed": true,
-        "candidatePlaceNoWorseThanDeployed": true,
+        "candidatePlaceNoWorseThanDeployed": false,
         "shouldWriteCoefficients": false
       }
     }
   },
   "splitValidation": {
     "train": {
-      "n": 307,
+      "n": 308,
       "winCoef": {
-        "a": -0.7636,
-        "b": 3.2665
+        "a": -0.7522,
+        "b": 3.248
       },
       "placeCoef": {
-        "a": -0.6755,
-        "b": 1.1573
+        "a": -0.673,
+        "b": 1.1601
       }
     },
     "testWinLogLoss": {
-      "rawModel": 0.6688,
-      "rawMarket": 0.5551,
-      "deployed": 0.5669,
-      "trainFitCalibrated": 0.5666
+      "rawModel": 0.6686,
+      "rawMarket": 0.5528,
+      "deployed": 0.5639,
+      "trainFitCalibrated": 0.5637
     },
     "testPlaceLogLoss": {
-      "rawModel": 0.7008,
-      "deployed": 0.6539,
-      "trainFitCalibrated": 0.6532
+      "rawModel": 0.701,
+      "deployed": 0.6543,
+      "trainFitCalibrated": 0.6537
     },
     "testClassification": {
-      "place": {
-        "n": 102,
-        "tanHit": "29.4%",
-        "fukuHit": "58.8%",
-        "wideHit": "25.5%",
-        "tanRoi": "76.7%",
-        "fukuRoi": "85.3%",
-        "wideRoi": "67.4%"
-      },
       "win": {
-        "n": 106,
-        "tanHit": "37.7%",
-        "fukuHit": "67.9%",
-        "wideHit": "36.8%",
-        "tanRoi": "70.8%",
-        "fukuRoi": "82.2%",
-        "wideRoi": "76.4%"
+        "n": 109,
+        "tanHit": "36.7%",
+        "fukuHit": "67.0%",
+        "wideHit": "35.8%",
+        "tanRoi": "68.9%",
+        "fukuRoi": "81.3%",
+        "wideRoi": "74.3%"
+      },
+      "place": {
+        "n": 98,
+        "tanHit": "29.6%",
+        "fukuHit": "59.2%",
+        "wideHit": "26.5%",
+        "tanRoi": "77.0%",
+        "fukuRoi": "85.9%",
+        "wideRoi": "70.1%"
       },
       "skip": {
-        "n": 100,
-        "tanHit": "15.0%",
-        "fukuHit": "47.0%",
-        "wideHit": "16.0%",
-        "tanRoi": "59.4%",
-        "fukuRoi": "81.3%",
-        "wideRoi": "64.3%"
+        "n": 101,
+        "tanHit": "14.9%",
+        "fukuHit": "47.5%",
+        "wideHit": "16.8%",
+        "tanRoi": "58.8%",
+        "fukuRoi": "82.6%",
+        "wideRoi": "71.1%"
       }
     }
   }
