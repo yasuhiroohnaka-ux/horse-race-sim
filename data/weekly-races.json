@@ -24,7 +24,7 @@
         "hasRace": true,
         "raceDate": "2027-01-04",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 18,
         "horses": [
           {
             "id": "1",
@@ -625,7 +625,7 @@
         "hasRace": true,
         "raceDate": "2027-01-04",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 15,
         "horses": [
           {
             "id": "1",
@@ -1130,7 +1130,7 @@
         "hasRace": true,
         "raceDate": "2027-01-04",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 21,
         "horses": [
           {
             "id": "1",
@@ -1827,7 +1827,7 @@
         "hasRace": true,
         "raceDate": "2027-01-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 17,
         "horses": [
           {
             "id": "1",
@@ -2396,7 +2396,7 @@
         "hasRace": true,
         "raceDate": "2027-01-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 16,
         "horses": [
           {
             "id": "1",
@@ -2933,7 +2933,7 @@
         "hasRace": true,
         "raceDate": "2027-01-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 20,
         "horses": [
           {
             "id": "1",
@@ -3598,7 +3598,7 @@
         "hasRace": true,
         "raceDate": "2027-01-04",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 11,
         "horses": [
           {
             "id": "1",
@@ -3975,7 +3975,7 @@
         "hasRace": true,
         "raceDate": "2027-01-04",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 13,
         "horses": [
           {
             "id": "1",
@@ -4416,7 +4416,7 @@
         "hasRace": true,
         "raceDate": "2027-01-04",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 20,
         "horses": [
           {
             "id": "1",
@@ -5081,7 +5081,7 @@
         "hasRace": true,
         "raceDate": "2027-01-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 12,
         "horses": [
           {
             "id": "1",
@@ -5490,7 +5490,7 @@
         "hasRace": true,
         "raceDate": "2027-01-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 18,
         "horses": [
           {
             "id": "1",
@@ -6091,7 +6091,7 @@
         "hasRace": true,
         "raceDate": "2027-01-05",
         "oddsSource": "forecast",
-        "expectedFieldSize": null,
+        "expectedFieldSize": 20,
         "horses": [
           {
             "id": "1",
