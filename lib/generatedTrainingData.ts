@@ -3,7 +3,7 @@
 
 import type { TrainingInsight } from "./trainingInsights";
 
-export const TRAINING_DATA_GENERATED_AT = "2027-01-01T02:21:13.226Z";
+export const TRAINING_DATA_GENERATED_AT = "2027-01-01T08:39:07.749Z";
 
 export const GENERATED_TRAINING_INSIGHTS: TrainingInsight[] = [
   {
